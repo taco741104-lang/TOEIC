@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>多益快速成長互動講義 · 國中程度衝刺系統</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/app.js"></script>
+</head>
+<body>
+  <div id="progress-bar"></div>
+  <div class="hub-wrap">
+    <div class="top">
+      <span class="kicker">TOEIC · 國中程度快速成長互動平台</span>
+      <div class="side-tools" style="padding:0">
+        <button class="pill-btn" data-fs-btn="s" title="小字">A-</button>
+        <button class="pill-btn" data-fs-btn="m" title="中字">A</button>
+        <button class="pill-btn" data-fs-btn="l" title="大字">A+</button>
+        <button class="pill-btn" data-toggle-theme>☀️ 淺色</button>
+      </div>
+    </div>
+
+    <h1>多益（TOEIC）互動自學講義</h1>
+    <p class="sub">專為「國中英文程度」設計 · 整合文法急救、高頻字彙、擬真刷題、家教班 F/G 教材與網路免費資源</p>
+
+    <div class="note">
+      <b>使用方式：</b>所有學習進度、單字掌握狀態、錯題本與個人筆記皆自動儲存在你這台裝置的瀏覽器裡（離線也能複習文法、單字與模擬題）。頁面中帶有 <span class="term" data-term="互動術語提示" data-desc="滑鼠移過去或點一下，就會立刻跳出白話中文解釋，不用一直查字典！">虛線底線</span> 的術語都可以滑過或點擊看白話解釋。
+    </div>
+
+    <!-- 即時學習儀表板 -->
+    <div class="stats-strip" id="hub-stats">
+      <div class="stat-box">
+        <div class="stat-label">文法核心單元</div>
+        <div class="stat-val" id="st-grammar">0 / 8</div>
+        <div class="stat-sub">已完成章末測驗</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-label">多益高頻字彙</div>
+        <div class="stat-val" id="st-vocab">0%</div>
+        <div class="stat-sub" id="st-vocab-sub">已掌握 0 字</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-label">模擬試題紀錄</div>
+        <div class="stat-val" id="st-mock">尚未作答</div>
+        <div class="stat-sub" id="st-mock-sub">含自動錯題本</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-label">家教班 F / G 進度</div>
+        <div class="stat-val" id="st-course">0%</div>
+        <div class="stat-sub" id="st-course-sub">尚未勾選課程任務</div>
+      </div>
+    </div>
+
+    <!-- 五大互動模組目錄 -->
+    <div class="grid">
+      <article class="card live">
+        <div class="meta"><span class="wk">U1 · 文法教學</span><span class="badge ok">已上線</span></div>
+        <div class="ttl">國中銜接多益：8 大必考核心文法</div>
+        <div class="alt">鎖定 Part 5/6 佔分超過 75% 的文法題：詞性黃金公式、時態時間線、被動語態、to V / V-ing、分詞、連接詞 vs 介系詞、關代與假設語氣。每章附互動判斷題。</div>
+        <div class="meta"><span>8 章互動講義 + 章末測驗</span></div>
+        <div class="acts">
+          <a class="btn pri" href="grammar.html">開啟文法講義</a>
+        </div>
+      </article>
+
+      <article class="card live">
+        <div class="meta"><span class="wk">U2 · 常考字彙</span><span class="badge ok">已納入 E+F 25堂筆記</span></div>
+        <div class="ttl">多益高頻字彙（204 字）＋ 38 組易混淆字對決</div>
+        <div class="alt">整合基礎 96 字與尚老師多益 E（13 堂）＋多益 F（12 堂）Word 筆記必考一字多義、高頻替換與 38 組易混淆字。支援發音、詞性家族、獨立資料檔可隨時更新。</div>
+        <div class="meta"><span>翻卡背誦 + 易混淆字對決 + 速測</span></div>
+        <div class="acts">
+          <a class="btn pri" href="vocab.html">開始背單字</a>
+        </div>
+      </article>
+
+      <article class="card live">
+        <div class="meta"><span class="wk">U3 · 模擬試題</span><span class="badge ok">已上線</span></div>
+        <div class="ttl">擬真互動刷題（聽力 + Part 5/6/7）</div>
+        <div class="alt">內建語音聽力暖身（Part 1/2）、Part 5 單句填空、Part 6 段落填空、Part 7 商務雙篇閱讀。提供計時器、白話詳解、考點回連文法單元與自動錯題本。</div>
+        <div class="meta"><span>36 題精選實戰 + 錯題複習</span></div>
+        <div class="acts">
+          <a class="btn pri" href="mock.html">開始模擬測驗</a>
+        </div>
+      </article>
+
+      <article class="card live">
+        <div class="meta"><span class="wk">U4 · 個人家教班</span><span class="badge accent">專屬整合</span></div>
+        <div class="ttl">多益 F（二期）& 多益 G（三期）資源中心</div>
+        <div class="alt">一站式整理你的 Google Drive 講義、上課影片、CD1/CD2 音檔，並直接內嵌「尚老師英文教室」4 份 TEST1 / TEST2 YouTube 解題播放清單與進度清單。</div>
+        <div class="meta"><span>8 個雲端資料夾 + 4 份 YT 清單</span></div>
+        <div class="acts">
+          <a class="btn pri" href="courses.html">進入家教班教材</a>
+        </div>
+      </article>
+
+      <article class="card live">
+        <div class="meta"><span class="wk">U5 · 免費資源庫</span><span class="badge purple">精選整理</span></div>
+        <div class="ttl">YouTube 免費頻道、模考網站與 60 天計畫</div>
+        <div class="alt">針對國中程度嚴選免費資源：雪薇英文、怕渴英文、英文易開罐、均一文法、CLN / TibaMe / Corodomo / Parroto / 4Tests 免費模考網站，附可勾選 60 天衝刺表。</div>
+        <div class="meta"><span>YouTube + 免費網站 + 讀書計畫</span></div>
+        <div class="acts">
+          <a class="btn pri" href="resources.html">查看免費資源與計畫</a>
+        </div>
+      </article>
+    </div>
+
+    <!-- 國中程度快速提分路線圖 -->
+    <section class="note ok" style="margin-top:26px">
+      <h2 style="margin:0 0 8px;border:none;padding:0;font-size:1.12rem">🚀 國中程度 → 多益 550~700+ 三階段快速成長策略</h2>
+      <div class="grid-2" style="margin-top:10px">
+        <div class="card" style="padding:14px">
+          <div class="meta"><span class="wk">階段 1（第 1–2 週）</span><span class="badge accent">打通任督二脈</span></div>
+          <div class="ttl">先搶「詞性」與「高頻 300 字」</div>
+          <div class="alt">每天讀 1 章 <b>U1 文法教學</b>（先看詞性位置與時態），搭配 <b>U2 常考字彙</b> 每天聽發音刷 20 字。文法不靠語感，靠結構一眼秒殺。</div>
+        </div>
+        <div class="card" style="padding:14px">
+          <div class="meta"><span class="wk">階段 2（第 3–5 週）</span><span class="badge ok">聽讀實戰起飛</span></div>
+          <div class="ttl">刷「家教班 F/G」＋ 聽力跟讀</div>
+          <div class="alt">打開 <b>U4 家教班中心</b>，先聽 CD1/CD2 做題，再看尚老師 YT 解題影片對講義。每週刷 2 次 <b>U3 模擬試題</b>並把錯題全部清零。</div>
+        </div>
+        <div class="card" style="padding:14px">
+          <div class="meta"><span class="wk">階段 3（第 6–8 週）</span><span class="badge warn">考前全真衝刺</span></div>
+          <div class="ttl">免費 200 題全真計時模考</div>
+          <div class="alt">利用 <b>U5 免費資源庫</b> 中的 Corodomo / Parroto / CLN 進行 2 小時不間斷計時模考，訓練閱讀速度與 120 分鐘專注力。</div>
+        </div>
+      </div>
+    </section>
+
+    <div style="margin-top:20px;display:flex;justify-content:flex-end">
+      <button class="btn sm" id="reset-all-btn" title="清除本機瀏覽器中的所有學習紀錄">🗑️ 重置所有學習進度</button>
+    </div>
+
+    <footer>多益快速成長互動學習系統 · 離線本機儲存進度 · 可直接部署至 GitHub Pages</footer>
+  </div>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const S = window.TOEICStore;
+      // Grammar stats
+      const gDone = S.get("grammar_done", {});
+      const gCount = Object.values(gDone).filter(Boolean).length;
+      document.getElementById("st-grammar").textContent = `${gCount} / 8`;
+
+      // Vocab stats
+      const vMaster = S.get("vocab_mastered", {});
+      const vTotal = S.get("vocab_total", 204);
+      const vCount = Object.values(vMaster).filter(Boolean).length;
+      const vPct = vTotal ? Math.round((vCount / vTotal) * 100) : 0;
+      const confDone = Object.values(S.get("conf_mastered", {})).filter(Boolean).length;
+      const confTotal = S.get("conf_total", 38);
+      document.getElementById("st-vocab").textContent = `${vPct}%`;
+      document.getElementById("st-vocab-sub").textContent = `單字 ${vCount}/${vTotal} · 易混淆 ${confDone}/${confTotal}`;
+
+      // Mock stats
+      const mockHist = S.get("mock_history", []);
+      const mistakes = S.get("mock_mistakes", []);
+      if (mockHist.length) {
+        const best = Math.max(...mockHist.map(h => h.pct));
+        document.getElementById("st-mock").textContent = `最高 ${best}%`;
+        document.getElementById("st-mock-sub").textContent = `已測 ${mockHist.length} 次 · 錯題本 ${mistakes.length} 題`;
+      } else {
+        document.getElementById("st-mock-sub").textContent = `錯題本 ${mistakes.length} 題`;
+      }
+
+      // Course stats
+      const cChecks = S.get("course_checks", {});
+      const cTotal = 16;
+      const cDone = Object.values(cChecks).filter(Boolean).length;
+      const cPct = Math.round((cDone / cTotal) * 100);
+      document.getElementById("st-course").textContent = `${cPct}%`;
+      document.getElementById("st-course-sub").textContent = `已完成 ${cDone} / ${cTotal} 項任務`;
+
+      document.getElementById("reset-all-btn").addEventListener("click", () => {
+        if (confirm("確定要清除所有文法、單字、模擬試題與課程進度嗎？此動作無法復原。")) {
+          ["grammar_done", "vocab_mastered", "conf_mastered", "mock_history", "mock_mistakes", "course_checks", "course_notes", "plan_checks"].forEach(k => S.remove(k));
+          location.reload();
+        }
+      });
+    });
+  </script>
+</body>
+</html>

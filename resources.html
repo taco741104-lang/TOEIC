@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>U5 · 免費 YouTube 課程、模考網站與 60 天衝刺計畫</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/app.js"></script>
+</head>
+<body>
+  <div id="progress-bar"></div>
+  <div class="mobile-bar">
+    <button class="pill-btn" data-toggle-side>☰ 資源分類</button>
+    <strong>U5 · 免費資源庫</strong>
+    <a class="pill-btn" href="index.html">回首頁</a>
+  </div>
+
+  <div class="lesson-wrap">
+    <nav class="side">
+      <div class="brand"><span class="dot"></span>U5 · 免費資源庫</div>
+      <div class="brandsub">專為國中程度精選的免費課程<br>YouTube + 模考網站 + 60 天計畫</div>
+      <div class="side-tools">
+        <a class="pill-btn" href="index.html">← 目錄</a>
+        <button class="pill-btn" data-toggle-theme>☀️ 淺色</button>
+        <button class="pill-btn" data-fs-btn="s">A-</button>
+        <button class="pill-btn" data-fs-btn="m">A</button>
+        <button class="pill-btn" data-fs-btn="l">A+</button>
+      </div>
+      <div class="progress-mini">
+        <div>60 天計畫完成度：<strong id="p-prog-text">0 / 12</strong></div>
+        <div class="track"><div class="fill" id="p-prog-fill"></div></div>
+      </div>
+
+      <div class="toc-group">本頁導覽</div>
+      <a class="toc-link" href="#yt-channels"><span>📺 免費 YouTube 頻道</span></a>
+      <a class="toc-link" href="#mock-sites"><span>📝 免費線上模考網站</span></a>
+      <a class="toc-link" href="#study-sites"><span>📚 免費文法/單字/聽力網</span></a>
+      <a class="toc-link" href="#plan-60"><span>🗓️ 國中程度 60 天衝刺表</span></a>
+
+      <div class="toc-group">回到實戰</div>
+      <a class="toc-link" href="courses.html"><span>→ U4 家教班 F & G</span></a>
+      <a class="toc-link" href="mock.html"><span>→ U3 站內模擬試題</span></a>
+    </nav>
+
+    <main class="content">
+      <div class="kicker">UNIT 5 · CURATED FREE RESOURCES & STUDY PLAN</div>
+      <h1>免費 YouTube 頻道、模考網站與 60 天衝刺計畫</h1>
+      <p class="sub">網路資源太多容易眼花撩亂。這裡幫你過濾出最適合「國中英文底子」起步的免費高品質資源，直接點開就能用！</p>
+
+      <!-- 快速篩選 -->
+      <div class="tabs" id="res-filter">
+        <button class="tab-btn active" data-tag="all">全部顯示</button>
+        <button class="tab-btn" data-tag="yt">📺 YouTube 頻道</button>
+        <button class="tab-btn" data-tag="mock">📝 免費模擬考</button>
+        <button class="tab-btn" data-tag="base">📚 文法 / 單字 / 聽力打底</button>
+      </div>
+
+      <!-- YouTube -->
+      <section id="yt-channels" data-group="yt">
+        <h2>📺 免費 YouTube 必追頻道（國中程度友善）</h2>
+        <div class="grid">
+          <article class="card live">
+            <div class="meta"><span class="wk">你的家教班頻道</span><span class="badge ok">核心主軸</span></div>
+            <div class="ttl">尚老師英文教室 (@ShaunEnglishClassroom)</div>
+            <div class="alt">你原本家教班（多益 F / G）的官方 YouTube 頻道，內含多益 F & G 的 TEST1 / TEST2 詳解影片，與你的雲端講義完全對應。</div>
+            <div class="acts">
+              <a class="btn pri" href="https://www.youtube.com/@ShaunEnglishClassroom" target="_blank" rel="noopener">前往 YouTube 頻道 ↗</a>
+            </div>
+          </article>
+
+          <article class="card live">
+            <div class="meta"><span class="wk">多益滿分老師</span><span class="badge accent">全科技巧 / 千句</span></div>
+            <div class="ttl">雪薇英文 (SnoWei English)</div>
+            <div class="alt">多益 990 滿分名師，講解極有系統。必看「多益常考千句」、「多益單字」與 Part 3/4 聽力破解，非常適合跟讀練習！</div>
+            <div class="acts">
+              <a class="btn pri" href="https://www.youtube.com/results?search_query=%E9%9B%AA%E8%96%87%E8%8B%B1%E6%96%87+%E5%A4%9A%E7%9B%8A" target="_blank" rel="noopener">搜尋多益系列影片 ↗</a>
+            </div>
+          </article>
+
+          <article class="card live">
+            <div class="meta"><span class="wk">聽力特訓神頻</span><span class="badge accent">聽力 / 多國口音</span></div>
+            <div class="ttl">怕渴英文 (Parker English)</div>
+            <div class="alt">專門針對台灣考生的多益聽力痛點設計！內含「多益高分聽力訓練」系列，帶你適應美、英、澳口音與連音，每天聽 15 分鐘超有感。</div>
+            <div class="acts">
+              <a class="btn pri" href="https://www.youtube.com/results?search_query=%E6%80%95%E6%B8%B4%E8%8B%B1%E6%96%87+%E5%A4%9A%E7%9B%8A%E8%81%BD%E5%8A%9B" target="_blank" rel="noopener">搜尋聽力特訓影片 ↗</a>
+            </div>
+          </article>
+
+          <article class="card live">
+            <div class="meta"><span class="wk">白話文法急救</span><span class="badge purple">國中銜接必看</span></div>
+            <div class="ttl">英文易開罐 (Easy English)</div>
+            <div class="alt">風格幽默生動，擅長用最白話的方式講解「極簡文法」（時態、詞性、分詞、關代），非常適合國中程度快速補洞。</div>
+            <div class="acts">
+              <a class="btn pri" href="https://www.youtube.com/results?search_query=%E8%8B%B1%E6%96%87%E6%98%93%E9%96%8B%E7%BD%90+%E6%96%87%E6%B3%95" target="_blank" rel="noopener">搜尋基礎文法影片 ↗</a>
+            </div>
+          </article>
+
+          <article class="card live">
+            <div class="meta"><span class="wk">官方資訊最準</span><span class="badge warn">官方頻道</span></div>
+            <div class="ttl">多益官方 TOEIC Program（台灣）</div>
+            <div class="alt">多益台灣總代理官方頻道，收錄最新題型解析、應考規則與官方備考密技，考前必看避免踩雷。</div>
+            <div class="acts">
+              <a class="btn pri" href="https://www.youtube.com/results?search_query=TOEIC+Program+%E5%8F%B0%E7%81%A3" target="_blank" rel="noopener">前往官方影片 ↗</a>
+            </div>
+          </article>
+
+          <article class="card live">
+            <div class="meta"><span class="wk">學習方法論</span><span class="badge">心法與單字</span></div>
+            <div class="ttl">阿滴英文（多益與背單字技巧）</div>
+            <div class="alt">提供實用的背單字記憶法與聽力進步心法，適合在準備覺得卡關時觀看，重新調整學習節奏。</div>
+            <div class="acts">
+              <a class="btn pri" href="https://www.youtube.com/results?search_query=%E9%98%BF%E6%BB%B4%E8%8B%B1%E6%96%87+%E5%A4%9A%E7%9B%8A" target="_blank" rel="noopener">搜尋多益心法影片 ↗</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 免費模考網站 -->
+      <section id="mock-sites" data-group="mock">
+        <h2>📝 免費線上多益模擬試題網站</h2>
+        <div class="grid">
+          <article class="card live">
+            <div class="meta"><span class="wk">全真 200 題計時</span><span class="badge ok">強力推薦</span></div>
+            <div class="ttl">Corodomo TOEIC 模擬考</div>
+            <div class="alt">仿照正式考試的 200 題全真線上測驗（120 分鐘計時 + 連續音檔），考完自動估算 10–990 分數並附聽力逐字稿與解析。</div>
+            <div class="acts"><a class="btn pri" href="https://corodomo.com/" target="_blank" rel="noopener">前往 Corodomo ↗</a></div>
+          </article>
+
+          <article class="card live">
+            <div class="meta"><span class="wk">7 大題完整收錄</span><span class="badge ok">分項/全真皆可</span></div>
+            <div class="ttl">Parroto TOEIC Practice</div>
+            <div class="alt">多回完整涵蓋 Part 1–7 的免費擬真試題，介面流暢、支援自動評分與單項加強練習。</div>
+            <div class="acts"><a class="btn pri" href="https://parroto.app/" target="_blank" rel="noopener">前往 Parroto ↗</a></div>
+          </article>
+
+          <article class="card live">
+            <div class="meta"><span class="wk">免信用卡免費測</span><span class="badge accent">全真 + 30分迷你考</span></div>
+            <div class="ttl">TOEIC.ai</div>
+            <div class="alt">同時提供完整 200 題模考與 30 分鐘迷你測驗，考前想練手感或週末練 2 小時耐力都非常方便。</div>
+            <div class="acts"><a class="btn pri" href="https://toeic.ai/" target="_blank" rel="noopener">前往 TOEIC.ai ↗</a></div>
+          </article>
+
+          <article class="card live">
+            <div class="meta"><span class="wk">30 分鐘快速落點</span><span class="badge accent">台灣專業團隊</span></div>
+            <div class="ttl">CLN 免費多益線上模擬測驗</div>
+            <div class="alt">約 50 題精簡版測驗，作答完立刻提供預測多益分數區間與學習建議，最適合剛開始準備時先測一次起點分數！</div>
+            <div class="acts"><a class="btn pri" href="https://www.cln-asia.com/" target="_blank" rel="noopener">前往 CLN 官網 ↗</a></div>
+          </article>
+
+          <article class="card live">
+            <div class="meta"><span class="wk">國外老牌題庫</span><span class="badge">免費不限次</span></div>
+            <div class="ttl">4Tests Free TOEIC Exam</div>
+            <div class="alt">老牌免費檢定題庫網站，提供聽力與閱讀練習題，不限作答次數，適合考前大量刷題適應英文介面。</div>
+            <div class="acts"><a class="btn pri" href="https://www.4tests.com/toeic" target="_blank" rel="noopener">前往 4Tests ↗</a></div>
+          </article>
+
+          <article class="card live">
+            <div class="meta"><span class="wk">聽力附逐字稿</span><span class="badge">弱點檢討</span></div>
+            <div class="ttl">EnglishClub TOEIC Practice</div>
+            <div class="alt">最大優點是每題聽力練習皆附完整 Audioscript（逐字稿），聽不懂的地方可以立刻對照文字找出連音盲點。</div>
+            <div class="acts"><a class="btn pri" href="https://www.englishclub.com/esl-exams/ets-toeic-practice.php" target="_blank" rel="noopener">前往 EnglishClub ↗</a></div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 免費文法/單字/聽力打底網站 -->
+      <section id="study-sites" data-group="base">
+        <h2>📚 免費文法、單字與聽力打底網站</h2>
+        <div class="grid">
+          <article class="card live">
+            <div class="meta"><span class="wk">國中地基補強</span><span class="badge ok">完全免費</span></div>
+            <div class="ttl">均一教育平台（國中英文文法）</div>
+            <div class="alt">多益 Part 5 有七成是國高中基礎文法。如果對基本句型、be 動詞、時態還不穩，來均一免費看短片補基礎最快！</div>
+            <div class="acts"><a class="btn pri" href="https://www.junyiacademy.org/" target="_blank" rel="noopener">前往均一教育平台 ↗</a></div>
+          </article>
+
+          <article class="card live">
+            <div class="meta"><span class="wk">多國口音聽力</span><span class="badge accent">雙語字幕 + 查字</span></div>
+            <div class="ttl">VoiceTube 看影片學英語</div>
+            <div class="alt">每天看 1 部 3–5 分鐘短片練盲聽與跟讀，熟悉美、英、澳口音與自然語速，還能單句重複播放。</div>
+            <div class="acts"><a class="btn pri" href="https://tw.voicetube.com/" target="_blank" rel="noopener">前往 VoiceTube ↗</a></div>
+          </article>
+
+          <article class="card live">
+            <div class="meta"><span class="wk">遊戲化單字卡</span><span class="badge purple">免費字庫</span></div>
+            <div class="ttl">Quizlet（搜尋「多益 600 單」）</div>
+            <div class="alt">可免費使用網友整理好的多益高頻單字卡，透過配對、拼寫與聽寫小遊戲利用通勤碎片時間記憶。</div>
+            <div class="acts"><a class="btn pri" href="https://quizlet.com/" target="_blank" rel="noopener">前往 Quizlet ↗</a></div>
+          </article>
+
+          <article class="card live">
+            <div class="meta"><span class="wk">白話文法文章</span><span class="badge">圖解清楚</span></div>
+            <div class="ttl">英文庫 (English.cool)</div>
+            <div class="alt">台灣人氣超高的免費英文學習網站，文法解說超級白話、例句生活化，也提供多益各題型攻略文章。</div>
+            <div class="acts"><a class="btn pri" href="https://english.cool/" target="_blank" rel="noopener">前往英文庫 ↗</a></div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 60 天衝刺計畫 -->
+      <section id="plan-60">
+        <h2>🗓️ 國中程度 60 天多益衝刺計畫（可勾選追蹤）</h2>
+        <p class="sub">每天只要投入 <b>45–60 分鐘</b>，照著下面 12 個階段里程碑一步一步勾完，就能從國中基礎穩健躍升到多益實戰水準！</p>
+        <div class="chk-list" id="plan-list"></div>
+      </section>
+
+      <footer>U5 · 免費資源庫與 60 天衝刺計畫 · 勾選紀錄自動儲存在本機瀏覽器</footer>
+    </main>
+  </div>
+
+  <script>
+    const PLAN_STEPS = [
+      { id:"p1", label:"【第 1 週】用 CLN 免費 30 分鐘測驗摸底，記下目前起點分數（不用怕低分！）" },
+      { id:"p2", label:"【第 1 週】讀完本平台《U1 文法》第 1–4 章（詞性、時態、被動、to V/V-ing）並完成測驗" },
+      { id:"p3", label:"【第 2 週】讀完《U1 文法》第 5–8 章（分詞、連接詞/介系詞、關代、假設）並完成測驗" },
+      { id:"p4", label:"【第 2 週】刷完《U2 常考字彙》前 4 大主題（48 字）＋ 每天聽怕渴英文 15 分鐘" },
+      { id:"p5", label:"【第 3 週】刷完《U2 常考字彙》後 4 大主題（48 字）＋ 單字四選一速測達 80% 以上" },
+      { id:"p6", label:"【第 3 週】完成《U3 站內模擬試題》36 題，並把錯題本全部重新答對清零" },
+      { id:"p7", label:"【第 4 週】開啟《U4 家教班中心》完成 多益 F - TEST 1（CD1 + 尚老師 YT 解題）" },
+      { id:"p8", label:"【第 5 週】完成 多益 F - TEST 2（CD2 + 尚老師 YT 解題 + 跟讀聽力）" },
+      { id:"p9", label:"【第 6 週】完成 多益 G - TEST 1（CD1 + 尚老師 YT 解題 + 整理生字筆記）" },
+      { id:"p10", label:"【第 7 週】完成 多益 G - TEST 2（CD2 + 尚老師 YT 解題 + 複習所有筆記）" },
+      { id:"p11", label:"【第 8 週】在 Corodomo 或 Parroto 完整計時 120 分鐘做 2 回 200 題全真模考" },
+      { id:"p12", label:"【考前 3 天】不再寫新題！只複習《U3 錯題本》、《U2 未掌握字彙》與《U4 個人筆記》" }
+    ];
+
+    document.addEventListener("DOMContentLoaded", () => {
+      const S = window.TOEICStore;
+      const pChecks = S.get("plan_checks", {});
+
+      // Filter tabs
+      document.querySelectorAll("#res-filter .tab-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const tag = btn.dataset.tag;
+          document.querySelectorAll("#res-filter .tab-btn").forEach(b => b.classList.toggle("active", b === btn));
+          document.querySelectorAll("section[data-group]").forEach(sec => {
+            sec.style.display = (tag === "all" || sec.dataset.group === tag) ? "block" : "none";
+          });
+        });
+      });
+
+      function updatePlanProgress() {
+        const done = Object.values(pChecks).filter(Boolean).length;
+        document.getElementById("p-prog-text").textContent = `${done} / ${PLAN_STEPS.length}`;
+        document.getElementById("p-prog-fill").style.width = Math.round((done / PLAN_STEPS.length) * 100) + "%";
+      }
+
+      const list = document.getElementById("plan-list");
+      list.innerHTML = PLAN_STEPS.map(st => `
+        <label class="chk-item ${pChecks[st.id] ? "done" : ""}">
+          <input type="checkbox" data-pid="${st.id}" ${pChecks[st.id] ? "checked" : ""}>
+          <span class="chk-title">${st.label}</span>
+        </label>
+      `).join("");
+
+      list.addEventListener("change", e => {
+        const inp = e.target.closest("input[data-pid]");
+        if (!inp) return;
+        pChecks[inp.dataset.pid] = inp.checked;
+        S.set("plan_checks", pChecks);
+        inp.closest(".chk-item").classList.toggle("done", inp.checked);
+        updatePlanProgress();
+      });
+
+      updatePlanProgress();
+    });
+  </script>
+</body>
+</html>

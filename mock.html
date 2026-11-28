@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>U3 · 模擬試題（聽力 + Part 5/6/7 + 自動錯題本）</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/app.js"></script>
+</head>
+<body>
+  <div id="progress-bar"></div>
+  <div class="mobile-bar">
+    <button class="pill-btn" data-toggle-side>☰ 題型切換</button>
+    <strong>U3 · 模擬試題</strong>
+    <a class="pill-btn" href="index.html">回首頁</a>
+  </div>
+
+  <div class="lesson-wrap">
+    <nav class="side">
+      <div class="brand"><span class="dot"></span>U3 · 多益模擬試題</div>
+      <div class="brandsub">36 題精選實戰 + 語音聽力<br>即時詳解、文法回連與錯題本</div>
+      <div class="side-tools">
+        <a class="pill-btn" href="index.html">← 目錄</a>
+        <button class="pill-btn" data-toggle-theme>☀️ 淺色</button>
+        <button class="pill-btn" data-fs-btn="s">A-</button>
+        <button class="pill-btn" data-fs-btn="m">A</button>
+        <button class="pill-btn" data-fs-btn="l">A+</button>
+      </div>
+
+      <div class="progress-mini">
+        <div>本回已作答：<strong id="m-prog-text">0 / 36</strong></div>
+        <div class="track"><div class="fill" id="m-prog-fill"></div></div>
+        <div style="margin-top:8px;display:flex;justify-content:space-between;align-items:center">
+          <span>⏱️ 計時：<strong id="timer-display">00:00</strong></span>
+          <button class="btn sm" id="timer-toggle">暫停</button>
+        </div>
+      </div>
+
+      <div class="toc-group">選擇測驗大題</div>
+      <a class="toc-link active" href="javascript:void(0)" data-sec="part2"><span>🎧 Part 2 聽力應答 (6題)</span></a>
+      <a class="toc-link" href="javascript:void(0)" data-sec="part5"><span>✍️ Part 5 單句填空 (14題)</span></a>
+      <a class="toc-link" href="javascript:void(0)" data-sec="part6"><span>📄 Part 6 段落填空 (8題)</span></a>
+      <a class="toc-link" href="javascript:void(0)" data-sec="part7"><span>📖 Part 7 閱讀測驗 (8題)</span></a>
+      <a class="toc-link" href="javascript:void(0)" data-sec="mistakes"><span>📕 我的錯題本</span><span class="badge warn" id="mistake-count">0</span></a>
+
+      <div class="toc-group">外部全真模考</div>
+      <a class="toc-link" href="resources.html#mock-sites"><span>→ 免費 200 題模考網站</span></a>
+    </nav>
+
+    <main class="content">
+      <div class="kicker">UNIT 3 · TOEIC PRACTICE SIMULATOR</div>
+      <h1>多益擬真互動模擬試題</h1>
+      <p class="sub">專為國中程度起步設計：先「立即檢討模式」一題一題看詳解打底，熟練後再挑戰整回交卷計分。答錯的題目會自動收進左側「我的錯題本」！</p>
+
+      <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:space-between;margin:14px 0;padding:12px 14px;background:var(--surface);border:1px solid var(--border);border-radius:12px">
+        <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap">
+          <label class="pill-btn" style="user-select:none">
+            <input type="checkbox" id="instant-mode" checked style="accent-color:var(--accent)"> 立即顯示詳解（練習模式）
+          </label>
+          <span style="font-size:.85rem;color:var(--text-dim)">取消勾選＝擬真考場模式，最後按交卷一起看分數</span>
+        </div>
+        <div style="display:flex;gap:8px">
+          <button class="btn pri sm" id="btn-grade-all">📊 結算本回成績</button>
+          <button class="btn sm" id="btn-reset-exam">🔄 重新作答</button>
+        </div>
+      </div>
+
+      <div id="score-banner" class="note ok" style="display:none"></div>
+
+      <div id="exam-stage"></div>
+
+      <footer>U3 · 模擬試題 · 錯題本與歷史最高分自動儲存在本機瀏覽器</footer>
+    </main>
+  </div>
+
+  <script>
+    const PART2 = [
+      {
+        id: "p2-1",
+        part: "Part 2 聽力應答",
+        audioQ: "When is the quarterly budget meeting scheduled?",
+        audioOpts: [
+          "A. Next Tuesday at 10 AM.",
+          "B. In the main conference room.",
+          "C. Yes, the budget was approved."
+        ],
+        opts: ["(A)", "(B)", "(C)"],
+        ans: 0,
+        tag: "Wh-問句：When（時間）",
+        exp: "聽到開頭 <b>When</b>（何時），直接鎖定時間回答！(A) 下週二早上十點 正確；(B) 回答地點（Where）；(C) 是 Yes/No 陷阱（Wh-問句不可直接回 Yes/No）。"
+      },
+      {
+        id: "p2-2",
+        part: "Part 2 聽力應答",
+        audioQ: "Where should I leave these delivery boxes?",
+        audioOpts: [
+          "A. They arrived yesterday afternoon.",
+          "B. Put them near the back entrance.",
+          "C. About twenty dollars per box."
+        ],
+        opts: ["(A)", "(B)", "(C)"],
+        ans: 1,
+        tag: "Wh-問句：Where（地點）",
+        exp: "聽到 <b>Where</b>（哪裡），答案必含地點介系詞！(B) 放在後門入口附近（near the back entrance）正確。(A) 答時間；(C) 答價錢。"
+      },
+      {
+        id: "p2-3",
+        part: "Part 2 聽力應答",
+        audioQ: "Who is responsible for updating the company website?",
+        audioOpts: [
+          "A. Sarah from the IT department.",
+          "B. Every Friday evening.",
+          "C. The website looks great."
+        ],
+        opts: ["(A)", "(B)", "(C)"],
+        ans: 0,
+        tag: "Wh-問句：Who（人名/職稱/部門）",
+        exp: "聽到 <b>Who</b>（誰），立刻找人名、職稱或部門！(A) IT 部門的 Sarah 正確。(C) 重複題目單字 website 是多益常見「重複字陷阱」。"
+      },
+      {
+        id: "p2-4",
+        part: "Part 2 聽力應答",
+        audioQ: "Would you like me to print out the handouts for the workshop?",
+        audioOpts: [
+          "A. The printer is on the third floor.",
+          "B. That would be very helpful, thanks.",
+          "C. Yes, I went to the shop."
+        ],
+        opts: ["(A)", "(B)", "(C)"],
+        ans: 1,
+        tag: "提議協助：Would you like me to...",
+        exp: "問句是客氣提議「要我幫你印講義嗎？」，(B)「那會很有幫助，謝謝」是最自然的回應。(A) printer 與 print、(C) shop 與 workshop 皆為「相似音/重複字陷阱」。"
+      },
+      {
+        id: "p2-5",
+        part: "Part 2 聽力應答",
+        audioQ: "Why was the flight to Tokyo delayed?",
+        audioOpts: [
+          "A. Because of a severe storm.",
+          "B. At Gate 14.",
+          "C. For three business days."
+        ],
+        opts: ["(A)", "(B)", "(C)"],
+        ans: 0,
+        tag: "Wh-問句：Why（原因）",
+        exp: "聽到 <b>Why</b>（為什麼），鎖定 Because / Due to / To V！(A)「因為一場強烈暴風雨」正解。"
+      },
+      {
+        id: "p2-6",
+        part: "Part 2 聽力應答",
+        audioQ: "Have you reviewed the revised contract yet?",
+        audioOpts: [
+          "A. I am planning to look at it this afternoon.",
+          "B. The view from the office is nice.",
+          "C. Yes, I contacted the client."
+        ],
+        opts: ["(A)", "(B)", "(C)"],
+        ans: 0,
+        tag: "多益高頻：間接回答",
+        exp: "新制多益 Part 2 很愛考「不講 Yes/No 的間接回答」。問「你看過修訂合約了嗎？」，(A)「我打算今天下午看」（＝還沒看）正解！(B) view 與 reviewed、(C) contacted 與 contract 皆為發音陷阱。"
+      }
+    ];
+
+    const PART5 = [
+      { id:"p5-1", part:"Part 5 單句填空", q:"1. All employees are required to attend the safety training session _______ next Monday.", opts:["A. hold","B. holding","C. held","D. holds"], ans:2, tag:"分詞修飾 (U1 第5章)", link:"grammar.html#ch5", exp:"session（課程）是「被舉辦」的，因此用過去分詞 (C) held 修飾前面的名詞（＝ which is held）。" },
+      { id:"p5-2", part:"Part 5 單句填空", q:"2. The customer service team responded _______ to the client's complaint.", opts:["A. prompt","B. promptly","C. promptness","D. prompted"], ans:1, tag:"詞性位置 (U1 第1章)", link:"grammar.html#ch1", exp:"空格修飾前面的動詞 responded（回應），需要【副詞】，故選 (B) promptly（迅速地）。" },
+      { id:"p5-3", part:"Part 5 單句填空", q:"3. Mr. Tanaka _______ as the branch manager in Osaka for over ten years.", opts:["A. works","B. is working","C. has worked","D. will work"], ans:2, tag:"現在完成式 (U1 第2章)", link:"grammar.html#ch2", exp:"句尾有「for + 一段時間（for over ten years）」，表示從過去持續至今，必選現在完成式 (C) has worked。" },
+      { id:"p5-4", part:"Part 5 單句填空", q:"4. _______ the high cost of raw materials, the factory maintained its product prices.", opts:["A. Although","B. Even though","C. Despite","D. Because"], ans:2, tag:"連接詞 vs 介系詞 (U1 第6章)", link:"grammar.html#ch6", exp:"the high cost of raw materials 是名詞片語（無動詞），且前後語意轉折（原物料貴 vs 維持售價），選介系詞 (C) Despite。" },
+      { id:"p5-5", part:"Part 5 單句填空", q:"5. Please notify the reception desk _______ your arrival so we can prepare your visitor pass.", opts:["A. prior to","B. while","C. although","D. unless"], ans:0, tag:"高頻介系詞 (U2 陷阱字)", link:"vocab.html", exp:"your arrival 是名詞片語，選介系詞 (A) prior to（在…之前 ＝ before）。其餘皆為連接詞。" },
+      { id:"p5-6", part:"Part 5 單句填空", q:"6. The final draft of the annual report will _______ to all board members tomorrow.", opts:["A. distribute","B. distributing","C. be distributed","D. distributed"], ans:2, tag:"被動語態 (U1 第3章)", link:"grammar.html#ch3", exp:"主詞 final draft（定稿）不會自己分發，是「被分發」，且後面沒有名詞受詞（直接接 to），故選 (C) be distributed。" },
+      { id:"p5-7", part:"Part 5 單句填空", q:"7. We are seeking a detail-oriented candidate _______ has experience in digital marketing.", opts:["A. who","B. which","C. whose","D. whom"], ans:0, tag:"關係代名詞 (U1 第7章)", link:"grammar.html#ch7", exp:"先行詞 candidate 是「人」，空格後面直接接動詞 has（缺主詞），故選 (A) who。" },
+      { id:"p5-8", part:"Part 5 單句填空", q:"8. _______ you have any questions about the invoice, please contact our accounting department.", opts:["A. Would","B. Should","C. Must","D. Might"], ans:1, tag:"假設語氣倒裝 (U1 第8章)", link:"grammar.html#ch8", exp:"商業信件必考倒裝：Should you have... ＝ If you should have...（若您有任何疑問），選 (B) Should。" },
+      { id:"p5-9", part:"Part 5 單句填空", q:"9. The company is committed to _______ eco-friendly packaging for all shipments.", opts:["A. use","B. using","C. used","D. useful"], ans:1, tag:"介系詞 to + V-ing (U1 第4章)", link:"grammar.html#ch4", exp:"be committed to 的 to 是介系詞，後面必須接 V-ing！故選 (B) using。" },
+      { id:"p5-10", part:"Part 5 單句填空", q:"10. Hotel guests are entitled to _______ Wi-Fi and breakfast during their stay.", opts:["A. complimentary","B. defective","C. vacant","D. reluctant"], ans:0, tag:"多益高頻單字 (U2 差旅)", link:"vocab.html", exp:"語意為「飯店房客可享有免費的 Wi-Fi 與早餐」，選 (A) complimentary（免費招待的）。" },
+      { id:"p5-11", part:"Part 5 單句填空", q:"11. Once the renovation _______, the cafeteria will seat twice as many people.", opts:["A. will finish","B. is finished","C. finished","D. finishing"], ans:1, tag:"時間子句現在代未來 (U1 第2章)", link:"grammar.html#ch2", exp:"Once（一旦…）引導時間子句，用現在式代替未來式；且 renovation（翻修）是「被完成」，故選 (B) is finished。" },
+      { id:"p5-12", part:"Part 5 單句填空", q:"12. The new software update operates _______ more efficiently than the old version.", opts:["A. very","B. much","C. so","D. too"], ans:1, tag:"比較級修飾 (U1 第8章)", link:"grammar.html#ch8", exp:"more efficiently 是比較級，修飾比較級要用 much / far / significantly，不可用 very，選 (B)。" },
+      { id:"p5-13", part:"Part 5 單句填空", q:"13. Full-time employees who have worked here for one year are _______ for health benefits.", opts:["A. eligible","B. available","C. timely","D. costly"], ans:0, tag:"固定搭配字彙 (U2 陷阱字)", link:"vocab.html", exp:"固定片語 be eligible for + N（符合…資格），語意為「任職滿一年的全職員工符合健康福利資格」，選 (A)。" },
+      { id:"p5-14", part:"Part 5 單句填空", q:"14. Please attach all original _______ when submitting your travel reimbursement form.", opts:["A. schedules","B. receipts","C. agendas","D. vacancies"], ans:1, tag:"職場字彙 (U2 財務)", link:"vocab.html", exp:"提交「差旅報銷單 (travel reimbursement form)」時要附上原始「收據」，故選 (B) receipts。" }
+    ];
+
+    const PART6_PASSAGES = [
+      {
+        title: "Passage 1 · 內部公告（辦公大樓電梯維修通知）",
+        text: `<b>MEMO</b><br>
+        To: All Staff<br>
+        From: Building Management<br>
+        Subject: Scheduled Elevator Maintenance<br><br>
+        Please be advised that the main elevators in Building A will undergo routine maintenance this Saturday, April 12, from 8:00 AM to 4:00 PM. <b>[1]</b> this time, the elevators will be completely out of service. Employees who need to visit the office on Saturday are asked to use the service elevator near the loading dock. <b>[2]</b>.<br><br>
+        We apologize for any <b>[3]</b> this may cause and appreciate your cooperation. If you have heavy equipment to move, please contact the security desk in advance so our staff can <b>[4]</b> you.`,
+        questions: [
+          { id:"p6-1", part:"Part 6 段落填空", q:"[1] 空格應填入：", opts:["A. While","B. During","C. Since","D. Although"], ans:1, tag:"介系詞 During", link:"grammar.html#ch6", exp:"空格後面接名詞片語 this time（無動詞），表示「在此期間」選介系詞 (B) During。" },
+          { id:"p6-2", part:"Part 6 段落填空", q:"[2] 句型插入題（選出最符合上下文的句子）：", opts:[
+            "A. The new cafeteria menu will be posted next week.",
+            "B. Clear signs will be placed in the lobby to guide you there.",
+            "C. All parking permits must be renewed by Friday.",
+            "D. Elevator speeds have increased by twenty percent."
+          ], ans:1, tag:"上下文語意連貫", exp:"前一句請員工改搭「卸貨區附近的貨梯」，下一句順接 (B)「大廳會放置清楚的標示引導您前往該處」，邏輯最連貫！" },
+          { id:"p6-3", part:"Part 6 段落填空", q:"[3] 空格應填入：", opts:["A. convenient","B. conveniently","C. inconvenience","D. inconvenient"], ans:2, tag:"詞性與語意", link:"grammar.html#ch1", exp:"any 後面接名詞，且商業信件固定用法 apologize for any inconvenience（對造成的不便深表歉意），選 (C)。" },
+          { id:"p6-4", part:"Part 6 段落填空", q:"[4] 空格應填入：", opts:["A. assist","B. assistance","C. assistant","D. assisted"], ans:0, tag:"助動詞 + 原形動詞", link:"grammar.html#ch1", exp:"助動詞 can 後面必須接原形動詞，故選 (A) assist（協助）。" }
+        ]
+      },
+      {
+        title: "Passage 2 · 商務電子郵件（訂單延遲通知）",
+        text: `<b>Email</b><br>
+        Dear Ms. Lin,<br><br>
+        Thank you for your recent order (#4821) of fifty ergonomic office chairs from Apex Furnishings. We are writing to <b>[5]</b> you that your shipment will be delayed by two business days due to an unexpected shortage of parts at our warehouse.<br><br>
+        Your order is now expected to arrive on Thursday, May 8. <b>[6]</b>. As a gesture of apology, we have applied a 10 percent <b>[7]</b> to your invoice. Please reply to this email if the new delivery date is not <b>[8]</b> for your team.<br><br>
+        Sincerely,<br>David Chen, Customer Relations`,
+        questions: [
+          { id:"p6-5", part:"Part 6 段落填空", q:"[5] 空格應填入：", opts:["A. inform","B. apply","C. attend","D. resign"], ans:0, tag:"商業信件必考動詞", exp:"We are writing to inform you that...（我們寫信是為了通知您…），(A) inform（通知）最符合語意。" },
+          { id:"p6-6", part:"Part 6 段落填空", q:"[6] 句型插入題：", opts:[
+            "A. We will send you a tracking number as soon as the truck departs.",
+            "B. Our showroom is closed on national holidays.",
+            "C. You can apply for a sales position on our website.",
+            "D. The chairs are only available in blue."
+          ], ans:0, tag:"上下文語意連貫", exp:"前句說訂單預計 5/8 送達，接著 (A)「貨車一出發我們就會寄給您追蹤編號」最合理。" },
+          { id:"p6-7", part:"Part 6 段落填空", q:"[7] 空格應填入：", opts:["A. receipt","B. discount","C. deadline","D. warranty"], ans:1, tag:"職場字彙", link:"vocab.html", exp:"作為致歉表示，在帳單上提供 10% 的「折扣」，故選 (B) discount。" },
+          { id:"p6-8", part:"Part 6 段落填空", q:"[8] 空格應填入：", opts:["A. suitable","B. suit","C. suitably","D. suitability"], ans:0, tag:"be + 形容詞", link:"grammar.html#ch1", exp:"is not 後面需要形容詞當主詞補語，be suitable for（對…合適），選 (A) suitable。" }
+        ]
+      }
+    ];
+
+    const PART7_PASSAGES = [
+      {
+        title: "Reading 1 · 員工年度健康工作坊公告",
+        text: `<b>GreenLife Corp — Annual Wellness Workshop</b><br>
+        Date: Friday, June 20 | Time: 1:30 PM – 4:00 PM<br>
+        Location: Conference Hall B (4th Floor)<br><br>
+        GreenLife Corp is pleased to invite all full-time and part-time employees to our Annual Wellness Workshop. This year's theme is <i>"Managing Stress in a Fast-Paced Workplace."</i><br><br>
+        <b>Schedule:</b><br>
+        • 1:30 PM – 2:30 PM: Keynote Speech by Dr. Emily Brooks (Nutrition & Sleep)<br>
+        • 2:30 PM – 2:45 PM: Refreshment Break (Complimentary fruit & herbal tea)<br>
+        • 2:45 PM – 4:00 PM: Practical Desk-Stretching Session<br><br>
+        Registration is free, but space is limited to 60 participants. Please register on the company intranet by <b>Wednesday, June 18 at 5:00 PM</b>. Attendees will receive a complimentary water bottle upon check-in.`,
+        questions: [
+          { id:"p7-1", part:"Part 7 閱讀測驗", q:"1. What is the main purpose of this announcement?", opts:[
+            "A. To advertise a new health product",
+            "B. To invite staff to a workplace wellness event",
+            "C. To announce a change in office hours",
+            "D. To recruit a new company doctor"
+          ], ans:1, tag:"主旨題（看開頭第一段）", exp:"第一段直接寫明 invite all full-time and part-time employees to our Annual Wellness Workshop，故選 (B)。" },
+          { id:"p7-2", part:"Part 7 閱讀測驗", q:"2. Who is eligible to attend the workshop?", opts:[
+            "A. Only senior managers",
+            "B. Only full-time employees",
+            "C. Both full-time and part-time staff",
+            "D. Company clients and their families"
+          ], ans:2, tag:"細節題（關鍵字定位）", exp:"文中寫 all full-time and part-time employees，直接對應 (C)。" },
+          { id:"p7-3", part:"Part 7 閱讀測驗", q:"3. What is the deadline to sign up for the event?", opts:[
+            "A. June 18 at 5:00 PM",
+            "B. June 20 at 1:30 PM",
+            "C. June 20 at 2:45 PM",
+            "D. June 20 at 4:00 PM"
+          ], ans:0, tag:"時間細節題", exp:"最後一段粗體標示：Please register ... by Wednesday, June 18 at 5:00 PM，選 (A)。" },
+          { id:"p7-4", part:"Part 7 閱讀測驗", q:"4. What will participants get when they check in?", opts:[
+            "A. A gift card",
+            "B. A free lunch box",
+            "C. A water bottle",
+            "D. A printed textbook"
+          ], ans:2, tag:"細節題", exp:"最後一句：Attendees will receive a complimentary water bottle upon check-in（報到時會獲得免費水壺），選 (C)。" }
+        ]
+      },
+      {
+        title: "Reading 2 · 商務往來 Email（軟體升級問題回報）",
+        text: `<b>From:</b> Kevin Wu &lt;kwu@brighttech.com&gt;<br>
+        <b>To:</b> IT Support &lt;support@brighttech.com&gt;<br>
+        <b>Date:</b> October 5<br>
+        <b>Subject:</b> Issue with Accounting Software Update<br><br>
+        Hello IT Team,<br><br>
+        Yesterday evening, my computer automatically installed version 4.2 of our accounting software. Since this morning, I have been unable to export monthly financial reports to PDF format. Every time I click "Export," the program freezes and shuts down.<br><br>
+        I have a budget review meeting with our vice president tomorrow at 10:00 AM, so I urgently need these reports printed before then. Could someone come to my desk (Room 305) this afternoon, or show me how to switch back to version 4.1 temporarily?<br><br>
+        Thanks in advance for your quick help,<br>Kevin Wu, Senior Accountant`,
+        questions: [
+          { id:"p7-5", part:"Part 7 閱讀測驗", q:"5. Why did Kevin Wu write this email?", opts:[
+            "A. To request a new laptop",
+            "B. To report a software problem after an update",
+            "C. To reschedule a meeting with the vice president",
+            "D. To submit his monthly financial report"
+          ], ans:1, tag:"寫信目的題", exp:"主旨與第一段說明軟體更新至 4.2 版後無法匯出 PDF 檔，寫信向 IT 求助，選 (B)。" },
+          { id:"p7-6", part:"Part 7 閱讀測驗", q:"6. What happens when Kevin tries to export a report?", opts:[
+            "A. The file is sent to the wrong printer.",
+            "B. The computer asks for a password.",
+            "C. The software stops responding and closes.",
+            "D. The numbers in the report disappear."
+          ], ans:2, tag:"同義字替換（多益最愛！）", exp:"原文說 the program freezes and shuts down（當機並關閉），對應選項 (C) stops responding and closes！這就是多益 Part 7 最經典的同義替換。" },
+          { id:"p7-7", part:"Part 7 閱讀測驗", q:"7. When is Kevin's meeting with the vice president?", opts:[
+            "A. October 4",
+            "B. October 5 afternoon",
+            "C. October 6 at 10:00 AM",
+            "D. Next Monday morning"
+          ], ans:2, tag:"日期推算題", exp:"信件日期是 October 5，內文說 tomorrow at 10:00 AM，因此是 October 6 at 10:00 AM，選 (C)。" },
+          { id:"p7-8", part:"Part 7 閱讀測驗", q:"8. What alternative solution does Kevin suggest?", opts:[
+            "A. Borrowing a colleague's computer",
+            "B. Sending the files without PDF format",
+            "C. Returning temporarily to the previous software version",
+            "D. Canceling the budget review meeting"
+          ], ans:2, tag:"細節同義替換", exp:"原文寫 switch back to version 4.1 temporarily（暫時切回 4.1 版），對應 (C) Returning temporarily to the previous software version。" }
+        ]
+      }
+    ];
+
+    const ALL_QS = [
+      ...PART2,
+      ...PART5,
+      ...PART6_PASSAGES.flatMap(p => p.questions),
+      ...PART7_PASSAGES.flatMap(p => p.questions)
+    ];
+
+    document.addEventListener("DOMContentLoaded", () => {
+      const S = window.TOEICStore;
+      let currentSec = "part2";
+      let userAns = {};
+      let graded = false;
+      let mistakes = S.get("mock_mistakes", []);
+      let seconds = 0;
+      let timerRunning = true;
+
+      // Timer
+      setInterval(() => {
+        if (!timerRunning) return;
+        seconds++;
+        const m = String(Math.floor(seconds / 60)).padStart(2, "0");
+        const s = String(seconds % 60).padStart(2, "0");
+        document.getElementById("timer-display").textContent = `${m}:${s}`;
+      }, 1000);
+
+      document.getElementById("timer-toggle").addEventListener("click", e => {
+        timerRunning = !timerRunning;
+        e.target.textContent = timerRunning ? "暫停" : "繼續";
+      });
+
+      function updateSidebarStats() {
+        const answered = Object.keys(userAns).length;
+        document.getElementById("m-prog-text").textContent = `${answered} / ${ALL_QS.length}`;
+        document.getElementById("m-prog-fill").style.width = Math.round((answered / ALL_QS.length) * 100) + "%";
+        document.getElementById("mistake-count").textContent = mistakes.length;
+      }
+
+      function saveMistake(id, isCorrect) {
+        if (!isCorrect) {
+          if (!mistakes.includes(id)) mistakes.push(id);
+        } else {
+          mistakes = mistakes.filter(x => x !== id);
+        }
+        S.set("mock_mistakes", mistakes);
+        updateSidebarStats();
+      }
+
+      function renderQuestionCard(item, idxLabel) {
+        const picked = userAns[item.id];
+        const instant = document.getElementById("instant-mode").checked;
+        const showExp = graded || (instant && picked !== undefined);
+        const isPart2 = Boolean(item.audioQ);
+
+        let headerHtml = `<div class="meta" style="margin-bottom:8px">
+          <span class="wk">${item.part} · ${idxLabel}</span>
+          <span class="badge accent">${item.tag}</span>
+        </div>`;
+
+        let promptHtml = "";
+        if (isPart2) {
+          promptHtml = `
+            <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:10px">
+              <button class="btn pri sm" data-play-p2="${item.id}" data-rate="0.95">🔊 播放本題（正常語速）</button>
+              <button class="btn sm" data-play-p2="${item.id}" data-rate="0.78">🐢 慢速播放 (0.78x)</button>
+              <span style="font-size:.82rem;color:var(--text-faint)">請先盲聽，選完答案後會顯示完整聽力原文！</span>
+            </div>
+            ${showExp ? `<div class="note" style="margin:8px 0 12px;font-size:.88rem"><b>🎧 聽力原文：</b><br>Q: ${item.audioQ}<br>${item.audioOpts.join("<br>")}</div>` : ""}
+          `;
+        } else {
+          promptHtml = `<div class="quiz-q">${item.q}</div>`;
+        }
+
+        const optsHtml = `<div class="quiz-opts">
+          ${item.opts.map((o, oi) => {
+            let cls = "quiz-opt";
+            if (showExp) {
+              if (oi === item.ans) cls += " correct";
+              else if (picked === oi) cls += " wrong";
+            } else if (picked === oi) {
+              cls += " selected";
+            }
+            return `<button class="${cls}" data-qid="${item.id}" data-oi="${oi}">${o}</button>`;
+          }).join("")}
+        </div>`;
+
+        let expHtml = "";
+        if (showExp) {
+          const ok = picked === item.ans;
+          expHtml = `<div class="quiz-exp show ${ok ? "" : "wrong-exp"}">
+            <b>${picked === undefined ? "ℹ️ 正解解析：" : ok ? "✅ 答對了！" : "❌ 答錯了（已收入錯題本）："}</b>${item.exp}
+            ${item.link ? ` <a href="${item.link}" style="margin-left:6px;font-weight:700">→ 複習對應章節</a>` : ""}
+          </div>`;
+        }
+
+        return `<div class="quiz-box" id="box-${item.id}">${headerHtml}${promptHtml}${optsHtml}${expHtml}</div>`;
+      }
+
+      function renderSection() {
+        const stage = document.getElementById("exam-stage");
+        if (currentSec === "part2") {
+          stage.innerHTML = `<div class="note"><b>🎧 Part 2 聽力作答技巧：</b>按下「播放本題」後，系統會依序唸出 1 個問句與 (A)(B)(C) 三個選項。請特別抓緊開頭第一個字（Who / When / Where / Why / How）！</div>` +
+            PART2.map((q, i) => renderQuestionCard(q, `第 ${i + 1} 題`)).join("");
+        } else if (currentSec === "part5") {
+          stage.innerHTML = PART5.map((q, i) => renderQuestionCard(q, `第 ${i + 1} 題`)).join("");
+        } else if (currentSec === "part6") {
+          stage.innerHTML = PART6_PASSAGES.map(p => `
+            <div class="note" style="border-left-color:var(--purple)">
+              <h3 style="margin:0 0 8px">${p.title}</h3>
+              <div style="color:var(--text);line-height:1.8">${p.text}</div>
+            </div>
+            ${p.questions.map((q, i) => renderQuestionCard(q, `題組第 ${i + 1} 題`)).join("")}
+          `).join("");
+        } else if (currentSec === "part7") {
+          stage.innerHTML = PART7_PASSAGES.map(p => `
+            <div class="note" style="border-left-color:var(--ok)">
+              <h3 style="margin:0 0 8px">${p.title}</h3>
+              <div style="color:var(--text);line-height:1.8">${p.text}</div>
+            </div>
+            ${p.questions.map((q, i) => renderQuestionCard(q, `閱讀第 ${i + 1} 題`)).join("")}
+          `).join("");
+        } else if (currentSec === "mistakes") {
+          if (!mistakes.length) {
+            stage.innerHTML = `<div class="note ok">🎉 <b>你的錯題本目前是空的！</b>答錯任何題目都會自動收錄在這裡，答對後就會自動移出錯題本。</div>`;
+          } else {
+            const mQs = ALL_QS.filter(q => mistakes.includes(q.id));
+            stage.innerHTML = `<div class="note warn"><b>📕 錯題本共有 ${mQs.length} 題待消滅：</b>重新選對後，該題會自動移出錯題本！</div>` +
+              mQs.map((q, i) => renderQuestionCard(q, `錯題 #${i + 1}`)).join("");
+          }
+        }
+      }
+
+      // Click handlers
+      document.querySelectorAll("[data-sec]").forEach(a => {
+        a.addEventListener("click", () => {
+          currentSec = a.dataset.sec;
+          document.querySelectorAll("[data-sec]").forEach(el => el.classList.toggle("active", el.dataset.sec === currentSec));
+          renderSection();
+          window.scrollTo({ top: 0, behavior: "smooth" });
+          document.querySelector("nav.side").classList.remove("open");
+        });
+      });
+
+      document.getElementById("exam-stage").addEventListener("click", e => {
+        const playBtn = e.target.closest("[data-play-p2]");
+        if (playBtn) {
+          const item = PART2.find(x => x.id === playBtn.dataset.playP2);
+          if (item) {
+            const rate = Number(playBtn.dataset.rate || 0.95);
+            const fullText = `${item.audioQ} ... ${item.audioOpts[0]} ... ${item.audioOpts[1]} ... ${item.audioOpts[2]}`;
+            window.speakEnglish(fullText, rate);
+          }
+          return;
+        }
+        const optBtn = e.target.closest(".quiz-opt[data-qid]");
+        if (!optBtn) return;
+        const qid = optBtn.dataset.qid;
+        const oi = Number(optBtn.dataset.oi);
+        userAns[qid] = oi;
+        const item = ALL_QS.find(x => x.id === qid);
+        if (document.getElementById("instant-mode").checked || graded) {
+          saveMistake(qid, oi === item.ans);
+        }
+        updateSidebarStats();
+        renderSection();
+      });
+
+      document.getElementById("btn-grade-all").addEventListener("click", () => {
+        graded = true;
+        let correct = 0;
+        ALL_QS.forEach(q => {
+          const ok = userAns[q.id] === q.ans;
+          if (ok) correct++;
+          else if (userAns[q.id] !== undefined) saveMistake(q.id, false);
+        });
+        const pct = Math.round((correct / ALL_QS.length) * 100);
+        const est = Math.min(990, Math.max(250, Math.round(250 + (pct / 100) * 650)));
+        const hist = S.get("mock_history", []);
+        hist.push({ date: new Date().toLocaleDateString(), correct, total: ALL_QS.length, pct });
+        S.set("mock_history", hist);
+
+        const banner = document.getElementById("score-banner");
+        banner.style.display = "block";
+        banner.innerHTML = `<b>📊 本回結算：答對 ${correct} / ${ALL_QS.length} 題（正確率 ${pct}%）</b> · 預估多益落點約 <b>${est - 40} ~ ${est + 40} 分</b><br>
+          ${pct >= 80 ? "太強了！你的基礎已經很穩，建議前往 U5 挑戰 200 題全真模考！" : "進步空間很大！請點左側「📕 我的錯題本」，把錯題全部看懂重寫一次，分數會立刻往上跳！"}`;
+        renderSection();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+
+      document.getElementById("btn-reset-exam").addEventListener("click", () => {
+        userAns = {};
+        graded = false;
+        seconds = 0;
+        document.getElementById("score-banner").style.display = "none";
+        updateSidebarStats();
+        renderSection();
+      });
+
+      updateSidebarStats();
+      renderSection();
+    });
+  </script>
+</body>
+</html>

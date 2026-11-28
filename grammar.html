@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>U1 · 文法教學（國中銜接多益 8 大核心）</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/app.js"></script>
+</head>
+<body>
+  <div id="progress-bar"></div>
+  <div class="mobile-bar">
+    <button class="pill-btn" data-toggle-side>☰ 章節目錄</button>
+    <strong>U1 · 文法教學</strong>
+    <a class="pill-btn" href="index.html">回首頁</a>
+  </div>
+
+  <div class="lesson-wrap">
+    <nav class="side">
+      <div class="brand"><span class="dot"></span>U1 · 多益核心文法</div>
+      <div class="brandsub">國中程度無痛銜接 Part 5 / 6<br>把文法變成「公式」，5 秒破題</div>
+      <div class="side-tools">
+        <a class="pill-btn" href="index.html">← 目錄</a>
+        <button class="pill-btn" data-toggle-theme>☀️ 淺色</button>
+        <button class="pill-btn" data-fs-btn="s">A-</button>
+        <button class="pill-btn" data-fs-btn="m">A</button>
+        <button class="pill-btn" data-fs-btn="l">A+</button>
+      </div>
+      <div class="progress-mini">
+        <div>本章測驗完成度：<strong id="g-prog-text">0 / 8</strong></div>
+        <div class="track"><div class="fill" id="g-prog-fill"></div></div>
+      </div>
+
+      <div class="toc-group">八大必考章節</div>
+      <a class="toc-link" href="#ch1"><span>1. 詞性黃金位置公式</span><span class="chk" data-chk="ch1"></span></a>
+      <a class="toc-link" href="#ch2"><span>2. 動詞時態與時間線</span><span class="chk" data-chk="ch2"></span></a>
+      <a class="toc-link" href="#ch3"><span>3. 主動與被動語態</span><span class="chk" data-chk="ch3"></span></a>
+      <a class="toc-link" href="#ch4"><span>4. to V 與 V-ing</span><span class="chk" data-chk="ch4"></span></a>
+      <a class="toc-link" href="#ch5"><span>5. 分詞 (-ing / -ed)</span><span class="chk" data-chk="ch5"></span></a>
+      <a class="toc-link" href="#ch6"><span>6. 連接詞 vs 介系詞</span><span class="chk" data-chk="ch6"></span></a>
+      <a class="toc-link" href="#ch7"><span>7. 關係代名詞與子句</span><span class="chk" data-chk="ch7"></span></a>
+      <a class="toc-link" href="#ch8"><span>8. 假設語氣與比較級</span><span class="chk" data-chk="ch8"></span></a>
+
+      <div class="toc-group">下一步</div>
+      <a class="toc-link" href="vocab.html"><span>→ U2 常考字彙卡</span></a>
+      <a class="toc-link" href="mock.html"><span>→ U3 模擬試題實戰</span></a>
+    </nav>
+
+    <main class="content">
+      <div class="kicker">UNIT 1 · GRAMMAR FOUNDATION</div>
+      <h1>國中銜接多益：8 大必考核心文法</h1>
+      <p class="sub">多益閱讀 Part 5（30 題）中，有高達一半以上屬於「純文法結構題」。你不需要整句都看懂，只要掌握這 8 個核心規則，就能在 10 秒內選出正解！</p>
+
+      <div class="note ok">
+        <b>給國中程度同學的定心丸：</b>所有有 <span class="term" data-term="虛線底線術語" data-desc="滑過或點擊即可看到白話解釋，不怕被艱深文法名詞嚇到！">虛線底線</span> 的名詞都可以點開看白話說明。每一章最下方都有 2 題多益風格小測驗，答完即自動紀錄完成！
+      </div>
+
+      <!-- CH 1 -->
+      <section id="ch1">
+        <h2>第 1 章：詞性黃金位置公式（多益佔分最高！）</h2>
+        <p>當你看到四個選項長得很像、只有字尾不同（例如 <code>create / creation / creative / creatively</code>），這就是多益最愛考的「詞性題」。<strong>根本不用翻譯整句</strong>，只要看空格前後兩個字就能秒殺！</p>
+
+        <div class="formula">
+          <span class="hl-n">名詞 (N)</span>：常接在 <span class="term" data-term="冠詞" data-desc="就是 a、an、the 這三個字，看到它們後面幾乎一定有名詞。">冠詞 (a/an/the)</span>、<span class="term" data-term="所有格" data-desc="my, your, his, her, our, their, company's 等表示「…的」的字。">所有格</span>、<span class="term" data-term="介系詞" data-desc="in, on, at, of, for, with, by, to 等小字，後面必須接名詞或 V-ing。">介系詞</span> 後面<br>
+          <span class="hl-adj">形容詞 (Adj)</span>：放在 <b>名詞前面</b>（修飾名詞）或 <b>be 動詞後面</b><br>
+          <span class="hl-adv">副詞 (Adv)</span>：常以 <code>-ly</code> 結尾，修飾 <b>動詞、形容詞、或整個句子</b>（常夾在助動詞與動詞之間）<br>
+          <span class="hl-v">動詞 (V)</span>：每個完整句子一定有且只有一個主要動詞（接在主詞後面）
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>詞性</th><th>常見字尾（看字尾秒辨認）</th><th>多益必考範例</th></tr></thead>
+            <tbody>
+              <tr><td><span class="hl-n">名詞 (N)</span></td><td><code>-tion / -sion / -ment / -ness / -ity / -ance / -er / -ee</code></td><td>information, agreement, productivity, employee</td></tr>
+              <tr><td><span class="hl-adj">形容詞 (Adj)</span></td><td><code>-ive / -ous / -ful / -able / -al / -ic / -ent</code></td><td>effective, successful, available, financial</td></tr>
+              <tr><td><span class="hl-adv">副詞 (Adv)</span></td><td><code>-ly</code>（注意：friendly, timely, costly 是形容詞！）</td><td>effectively, significantly, recently, carefully</td></tr>
+              <tr><td><span class="hl-v">動詞 (V)</span></td><td><code>-ize / -ate / -ify / -en</code></td><td>organize, evaluate, notify, strengthen</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- 互動實驗室 -->
+        <div class="quiz-box" style="border-color:var(--accent)">
+          <div class="meta"><span class="wk">🧪 互動示範：詞性位置判斷器</span><span class="badge accent">點選句型看解析</span></div>
+          <p style="margin:6px 0 10px;color:var(--text-dim);font-size:.9rem">點選下方常見空格位置，立即確認該填什麼詞性：</p>
+          <div class="tabs" id="pos-lab-btns">
+            <button class="tab-btn active" data-pos="0">the ___ of</button>
+            <button class="tab-btn" data-pos="1">a ___ plan</button>
+            <button class="tab-btn" data-pos="2">will ___ review</button>
+            <button class="tab-btn" data-pos="3">is ___ important</button>
+            <button class="tab-btn" data-pos="4">The manager ___ the report.</button>
+          </div>
+          <div id="pos-lab-out" class="note" style="margin:8px 0 0"></div>
+        </div>
+
+        <div class="quiz-box" data-chapter-quiz="ch1"></div>
+      </section>
+
+      <!-- CH 2 -->
+      <section id="ch2">
+        <h2>第 2 章：動詞時態與時間線（抓出時間關鍵字）</h2>
+        <p>國中學過現在式、過去式、未來式，多益再多考一個最愛考的「<span class="term" data-term="現在完成式" data-desc="公式：have / has + 過去分詞 (p.p.)。強調從過去一直持續到現在，或已經完成的動作。">現在完成式</span>」。解題秘訣：<strong>找句子裡的時間副詞</strong>！</p>
+
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>時態</th><th>公式</th><th>多益必抓「時間關鍵字」</th></tr></thead>
+            <tbody>
+              <tr><td><strong>現在簡單式</strong></td><td>V / V-s</td><td>every day, usually, always, annually（以及公告/時刻表）</td></tr>
+              <tr><td><strong>過去簡單式</strong></td><td>V-ed（或不規則）</td><td>yesterday, last week/year, ago, in 2022, previously</td></tr>
+              <tr><td><strong>未來簡單式</strong></td><td>will + 原形 V</td><td>tomorrow, next month, soon, in the future, upcoming</td></tr>
+              <tr><td><strong>現在完成式</strong></td><td>have/has + p.p.</td><td><b>since + 過去時間點</b>, <b>for + 一段時間</b>, recently, already, yet, over the past five years</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="note warn">
+          <b>⚠️ 多益超級陷阱（時間/條件副詞子句）：</b>在 <code>if / when / before / after / until / as soon as</code> 引導的子句中，<strong>就算講未來的事，也要用「現在簡單式」代替未來式</strong>！<br>
+          ✅ When the package <b>arrives</b> tomorrow, please notify me.（❌ will arrive）
+        </div>
+
+        <div class="quiz-box" data-chapter-quiz="ch2"></div>
+      </section>
+
+      <!-- CH 3 -->
+      <section id="ch3">
+        <h2>第 3 章：主動與被動語態（看主詞是人還是物）</h2>
+        <p>當選項同時出現 <code>send / is sent / has sent / has been sent</code> 時，就是在考主動還是被動。只要用兩步驟判斷：</p>
+        <div class="formula">
+          Step 1：看主詞是「會自己做動作」還是「被做動作」？（物品、報告、會議、產品 90% 是 <b>被動</b>）<br>
+          Step 2：看空格後面有沒有 <span class="term" data-term="受詞" data-desc="動作的接受者（通常是名詞），例如 review [the report] 中的 the report。">受詞（名詞）</span>？<br>
+          &nbsp;&nbsp;• 有受詞 → 選 <b>主動</b>（The manager <b>approved</b> <u>the budget</u>.）<br>
+          &nbsp;&nbsp;• 沒受詞（直接接介系詞 by/in/on/to 或句點）→ 選 <b>被動 be + p.p.</b>（The budget <b>was approved</b> <u>by</u> the manager.）
+        </div>
+        <div class="quiz-box" data-chapter-quiz="ch3"></div>
+      </section>
+
+      <!-- CH 4 -->
+      <section id="ch4">
+        <h2>第 4 章：不定詞 (to V) 與動名詞 (V-ing)</h2>
+        <p>英文一句只能有一個主要動詞。當需要第二個動詞時，就要把它變成 <code>to V</code> 或 <code>V-ing</code>。多益最常考以下兩大黃金規則：</p>
+        <div class="grid-2">
+          <div class="card">
+            <div class="ttl">✅ 必接 V-ing 的情況</div>
+            <div class="alt">
+              1. <b>所有介系詞後面</b>（in, on, at, for, by, without, before, after）<br>
+              2. <b>含「介系詞 to」的必考片語</b>：<br>
+              • look forward to + <b>V-ing</b>（期待）<br>
+              • be dedicated / committed to + <b>V-ing</b>（致力於）<br>
+              • in addition to + <b>V-ing</b>（除了…之外）<br>
+              3. 常見動詞：<code>enjoy, finish, consider, avoid, suggest, recommend, postpone</code>
+            </div>
+          </div>
+          <div class="card">
+            <div class="ttl">✅ 必接 to V 的情況</div>
+            <div class="alt">
+              1. 表示「目的（為了…）」：in order <b>to</b> + 原形 V<br>
+              2. 常見動詞：<code>plan, decide, agree, expect, hope, offer, promise, fail, manage, afford</code><br>
+              3. <code>ask / allow / encourage / remind / require + 人 + to V</code>（多益超高頻！）
+            </div>
+          </div>
+        </div>
+        <div class="quiz-box" data-chapter-quiz="ch4"></div>
+      </section>
+
+      <!-- CH 5 -->
+      <section id="ch5">
+        <h2>第 5 章：分詞 (-ing 與 -ed 當形容詞用)</h2>
+        <p>多益常把動詞加上 <code>-ing</code> 或 <code>-ed</code> 當作形容詞，修飾後面的名詞或表達情緒：</p>
+        <div class="formula">
+          • <span class="hl-adj">V-ing（現在分詞）</span>＝「主動、進行、令人覺得…」→ an <b>exciting</b> event（令人興奮的活動）、<b>rising</b> costs（上升中的成本）<br>
+          • <span class="hl-v">V-ed（過去分詞）</span>＝「被動、已完成、感到…」→ <b>satisfied</b> customers（感到滿意的顧客）、the <b>attached</b> file（被附上的檔案）、the <b>updated</b> schedule（已更新的行程）
+        </div>
+        <div class="note">
+          <b>職場秒殺記憶：</b>看到 <code>attached file（附件）</code>、<code>enclosed document（隨函附上的文件）</code>、<code>revised budget（修訂後的預算）</code>、<code>qualified candidate（合格的候選人）</code>，全部都是 <b>-ed</b>！
+        </div>
+        <div class="quiz-box" data-chapter-quiz="ch5"></div>
+      </section>
+
+      <!-- CH 6 -->
+      <section id="ch6">
+        <h2>第 6 章：連接詞 vs 介系詞（Part 5 必考大魔王）</h2>
+        <p>這兩組字中文翻譯一模一樣，但文法用法完全不同！解題只要看「空格後面有沒有動詞」：</p>
+        <div class="formula">
+          • <b>連接詞</b> ＋ <span class="hl-n">主詞</span> ＋ <span class="hl-v">動詞</span>（完整子句）<br>
+          • <b>介系詞</b> ＋ <span class="hl-n">名詞 / 名詞片語 / V-ing</span>（沒有主要動詞）
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>中文意思</th><th>連接詞（後接 S + V）</th><th>介系詞（後接 N / V-ing）</th></tr></thead>
+            <tbody>
+              <tr><td><b>因為</b></td><td>because, since, as</td><td>because of, due to, owing to</td></tr>
+              <tr><td><b>雖然 / 儘管</b></td><td>although, though, even though</td><td>despite, in spite of</td></tr>
+              <tr><td><b>在…期間</b></td><td>while</td><td>during</td></tr>
+              <tr><td><b>如果 / 萬一</b></td><td>if, in case</td><td>in case of</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="quiz-box" data-chapter-quiz="ch6"></div>
+      </section>
+
+      <!-- CH 7 -->
+      <section id="ch7">
+        <h2>第 7 章：關係代名詞（who / which / that / whose）</h2>
+        <p><span class="term" data-term="關係代名詞" data-desc="用來連接兩個句子，並補充說明前面那個名詞（先行詞）的連接詞，就像中文的「…的」。">關係代名詞</span>就像一座橋，幫你把後面的說明接到前面的名詞上。只要看「前面的名詞」與「空格後面缺什麼」：</p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>關代</th><th>前面的名詞（先行詞）</th><th>空格後面接什麼？</th><th>範例</th></tr></thead>
+            <tbody>
+              <tr><td><code>who</code></td><td>人</td><td>動詞（當主詞）</td><td>employees <b>who work</b> here</td></tr>
+              <tr><td><code>which</code></td><td>物 / 事</td><td>動詞 或 主詞+動詞</td><td>the laptop <b>which was</b> repaired</td></tr>
+              <tr><td><code>that</code></td><td>人 / 物（但逗號後不能用！）</td><td>動詞 或 主詞+動詞</td><td>the policy <b>that</b> we discussed</td></tr>
+              <tr><td><code>whose</code></td><td>人 / 物（表示「…的」）</td><td><b>名詞</b>（最容易辨認！）</td><td>a company <b>whose products</b> sell well</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="quiz-box" data-chapter-quiz="ch7"></div>
+      </section>
+
+      <!-- CH 8 -->
+      <section id="ch8">
+        <h2>第 8 章：假設語氣與比較級（穩拿進階分數）</h2>
+        <p>國中學過比較級（<code>-er / more ... than</code>），多益除了考比較級修飾語（<code>much / far / significantly + 比較級</code>），還非常愛考「與現在/未來事實相反」及「倒裝省略 if」的假設語氣：</p>
+        <div class="formula">
+          1. <b>未來可能（真實條件）</b>：If + S + <span class="hl-v">現在式</span>, S + will + 原形 V<br>
+          2. <b>與現在相反</b>：If + S + <span class="hl-v">過去式 (were)</span>, S + would/could + 原形 V<br>
+          3. <b>多益商業信件神招（Should 倒裝）</b>：<code>Should you have any questions, please contact us.</code><br>
+          &nbsp;&nbsp;&nbsp;（＝ If you should have any questions... 只要看到句首空格 + 主詞 + 原形動詞，直接選 <b>Should</b>！）
+        </div>
+        <div class="quiz-box" data-chapter-quiz="ch8"></div>
+      </section>
+
+      <div class="note ok" style="margin-top:28px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px">
+        <div>
+          <b>文法打底完成？</b>下一步建議前往 <b>U2 常考字彙</b> 擴充職場單字，或直接到 <b>U3 模擬試題</b> 實戰檢驗！
+        </div>
+        <div style="display:flex;gap:8px">
+          <a class="btn pri" href="vocab.html">前往 U2 常考字彙 →</a>
+          <a class="btn" href="mock.html">前往 U3 模擬試題 →</a>
+        </div>
+      </div>
+
+      <footer>U1 · 文法教學 · 進度自動儲存在本機瀏覽器</footer>
+    </main>
+  </div>
+
+  <script>
+    // POS Interactive Lab
+    const posSamples = [
+      {
+        title: "the ___ of → 必填【名詞 (N)】",
+        desc: "前面有冠詞 <code>the</code>，後面是介系詞 <code>of</code>，中間一定夾著名詞！<br>例：the <b>completion</b> of the project（專案的完成）。"
+      },
+      {
+        title: "a ___ plan → 必填【形容詞 (Adj)】",
+        desc: "冠詞 <code>a</code> 和名詞 <code>plan</code> 之間，需要形容詞來修飾後面的名詞！<br>例：a <b>detailed</b> plan / a <b>comprehensive</b> plan（詳盡的計畫）。"
+      },
+      {
+        title: "will ___ review → 必填【副詞 (Adv)】",
+        desc: "助動詞 <code>will</code> 與原形動詞 <code>review</code> 之間，只能放副詞（-ly）來修飾動詞！<br>例：will <b>carefully</b> review（將仔細審閱）。"
+      },
+      {
+        title: "is ___ important → 必填【副詞 (Adv)】",
+        desc: "<code>important</code> 已經是形容詞了，修飾形容詞的一定是副詞！<br>例：is <b>extremely</b> important（極為重要）。"
+      },
+      {
+        title: "The manager ___ the report. → 必填【動詞 (V)】",
+        desc: "句子有主詞（The manager）和受詞（the report），缺少主要動詞！<br>例：The manager <b>approved</b> the report（經理核准了報告）。"
+      }
+    ];
+
+    function renderPosLab(idx) {
+      const s = posSamples[idx];
+      document.getElementById("pos-lab-out").innerHTML = `<b>${s.title}</b><br>${s.desc}`;
+      document.querySelectorAll("#pos-lab-btns .tab-btn").forEach(b => {
+        b.classList.toggle("active", Number(b.dataset.pos) === idx);
+      });
+    }
+
+    // Chapter Mini Quizzes
+    const chapterQuizzes = {
+      ch1: [
+        {
+          q: "1. The marketing team will _______ analyze the customer survey results next week.",
+          opts: ["A. careful", "B. carefully", "C. care", "D. carefulness"],
+          ans: 1,
+          exp: "空格夾在助動詞 will 與原形動詞 analyze 之間，需要【副詞】修飾動詞，故選 (B) carefully。"
+        },
+        {
+          q: "2. Please submit your final _______ to the human resources office by Friday.",
+          opts: ["A. apply", "B. applicant", "C. application", "D. applicable"],
+          ans: 2,
+          exp: "前面有所有格 your + 形容詞 final，需要【名詞】。語意為「提交最終申請表」，故選 (C) application（applicant 是申請人）。"
+        }
+      ],
+      ch2: [
+        {
+          q: "1. Ms. Lin _______ as the sales director at this company since 2019.",
+          opts: ["A. works", "B. worked", "C. has worked", "D. will work"],
+          ans: 2,
+          exp: "看到時間關鍵字「since + 過去時間點 (since 2019)」，直接鎖定【現在完成式 have/has + p.p.】，選 (C) has worked。"
+        },
+        {
+          q: "2. We will begin the presentation as soon as the client _______.",
+          opts: ["A. arrives", "B. will arrive", "C. arrived", "D. arriving"],
+          ans: 0,
+          exp: "as soon as（一…就…）屬於時間副詞子句，必須用「現在簡單式代替未來式」，主詞 client 為單數，選 (A) arrives。"
+        }
+      ],
+      ch3: [
+        {
+          q: "1. All safety regulations must _______ by employees at all times.",
+          opts: ["A. follow", "B. following", "C. be followed", "D. followed"],
+          ans: 2,
+          exp: "主詞 safety regulations（安全規定）是物品，會「被遵守」，且後面有 by employees，助動詞 must 後面配被動 be + p.p.，選 (C)。"
+        },
+        {
+          q: "2. The new software _______ productivity by 20 percent last quarter.",
+          opts: ["A. was increased", "B. increased", "C. increasing", "D. be increased"],
+          ans: 1,
+          exp: "空格後面直接有名詞受詞 productivity（生產力），且時間為 last quarter（過去式），故選主動過去式 (B) increased。"
+        }
+      ],
+      ch4: [
+        {
+          q: "1. We look forward to _______ from you regarding the partnership proposal.",
+          opts: ["A. hear", "B. hearing", "C. heard", "D. hears"],
+          ans: 1,
+          exp: "多益必考片語：look forward to 的 to 是「介系詞」，後面必須接 V-ing！故選 (B) hearing。"
+        },
+        {
+          q: "2. The supervisor reminded all staff _______ their ID badges before entering the lab.",
+          opts: ["A. wear", "B. wearing", "C. to wear", "D. worn"],
+          ans: 2,
+          exp: "固定用法：remind + 人 + to V（提醒某人去做某事），故選 (C) to wear。"
+        }
+      ],
+      ch5: [
+        {
+          q: "1. Please review the _______ document carefully before signing the contract.",
+          opts: ["A. attach", "B. attaching", "C. attached", "D. attachment"],
+          ans: 2,
+          exp: "document（文件）是「被附上」的，需要過去分詞當形容詞修飾名詞，attached document＝附件，選 (C)。"
+        },
+        {
+          q: "2. Most customers were very _______ with the fast delivery service.",
+          opts: ["A. satisfy", "B. satisfying", "C. satisfied", "D. satisfaction"],
+          ans: 2,
+          exp: "主詞是人（customers），表達人「感到滿意」用過去分詞 satisfied（be satisfied with），選 (C)。"
+        }
+      ],
+      ch6: [
+        {
+          q: "1. _______ the heavy rain, the outdoor company picnic was not canceled.",
+          opts: ["A. Although", "B. Because", "C. Despite", "D. While"],
+          ans: 2,
+          exp: "the heavy rain 是名詞片語（沒有動詞），需要【介系詞】；加上前後語意轉折（大雨 vs 沒有取消），故選 (C) Despite（儘管）。"
+        },
+        {
+          q: "2. The flight was delayed _______ a technical problem with the engine.",
+          opts: ["A. because", "B. due to", "C. since", "D. although"],
+          ans: 1,
+          exp: "a technical problem... 是名詞片語（無動詞），表示原因的介系詞片語為 (B) due to（＝ because of）。"
+        }
+      ],
+      ch7: [
+        {
+          q: "1. We are looking for a candidate _______ has at least three years of experience.",
+          opts: ["A. who", "B. which", "C. whose", "D. whom"],
+          ans: 0,
+          exp: "先行詞 candidate（候選人）是「人」，空格後面直接接動詞 has（缺主詞），故選 (A) who。"
+        },
+        {
+          q: "2. The company _______ headquarters are in Taipei plans to expand to Japan.",
+          opts: ["A. who", "B. which", "C. that", "D. whose"],
+          ans: 3,
+          exp: "空格後面緊接名詞 headquarters（總部），表達「它的總部在台北（所有格關係）」，故選 (D) whose。"
+        }
+      ],
+      ch8: [
+        {
+          q: "1. _______ you need any further assistance, please call our customer service desk.",
+          opts: ["A. Should", "B. Would", "C. Could", "D. Might"],
+          ans: 0,
+          exp: "多益商用信件超高頻倒裝句：Should you + 原形 V ＝ If you should + 原形 V（萬一您需要任何協助…），選 (A) Should。"
+        },
+        {
+          q: "2. The new printer operates _______ faster than the previous model.",
+          opts: ["A. very", "B. more", "C. much", "D. so"],
+          ans: 2,
+          exp: "faster 已經是比較級，修飾比較級要用 much / far / a lot / significantly，不可用 very 或 more，故選 (C) much。"
+        }
+      ]
+    };
+
+    document.addEventListener("DOMContentLoaded", () => {
+      renderPosLab(0);
+      document.querySelectorAll("#pos-lab-btns .tab-btn").forEach(btn => {
+        btn.addEventListener("click", () => renderPosLab(Number(btn.dataset.pos)));
+      });
+
+      const S = window.TOEICStore;
+      const doneMap = S.get("grammar_done", {});
+      const answersState = {};
+
+      function updateProgressUI() {
+        const keys = Object.keys(chapterQuizzes);
+        let doneCount = 0;
+        keys.forEach(k => {
+          const el = document.querySelector(`[data-chk="${k}"]`);
+          if (doneMap[k]) {
+            doneCount++;
+            if (el) el.textContent = "✓";
+          } else {
+            if (el) el.textContent = "";
+          }
+        });
+        document.getElementById("g-prog-text").textContent = `${doneCount} / ${keys.length}`;
+        document.getElementById("g-prog-fill").style.width = `${Math.round((doneCount / keys.length) * 100)}%`;
+      }
+
+      document.querySelectorAll("[data-chapter-quiz]").forEach(box => {
+        const ch = box.getAttribute("data-chapter-quiz");
+        const qs = chapterQuizzes[ch];
+        answersState[ch] = new Set();
+
+        let html = `<div class="meta" style="margin-bottom:10px"><span class="wk">✏️ 本章即時測驗（答完自動標記完成）</span><span class="badge ${doneMap[ch] ? "ok" : ""}" id="badge-${ch}">${doneMap[ch] ? "已完成" : "待作答"}</span></div>`;
+        qs.forEach((item, qi) => {
+          html += `
+            <div style="margin-bottom:14px" data-qwrap="${ch}-${qi}">
+              <div class="quiz-q">${item.q}</div>
+              <div class="quiz-opts">
+                ${item.opts.map((o, oi) => `<button class="quiz-opt" data-ch="${ch}" data-qi="${qi}" data-oi="${oi}">${o}</button>`).join("")}
+              </div>
+              <div class="quiz-exp" id="exp-${ch}-${qi}"></div>
+            </div>
+          `;
+        });
+        box.innerHTML = html;
+      });
+
+      document.addEventListener("click", e => {
+        const btn = e.target.closest(".quiz-opt[data-ch]");
+        if (!btn) return;
+        const ch = btn.dataset.ch;
+        const qi = Number(btn.dataset.qi);
+        const oi = Number(btn.dataset.oi);
+        const item = chapterQuizzes[ch][qi];
+        const wrap = btn.closest(`[data-qwrap="${ch}-${qi}"]`);
+        const allBtns = wrap.querySelectorAll(".quiz-opt");
+
+        allBtns.forEach((b, idx) => {
+          b.classList.remove("correct", "wrong", "selected");
+          if (idx === item.ans) b.classList.add("correct");
+          else if (idx === oi) b.classList.add("wrong");
+        });
+
+        const exp = document.getElementById(`exp-${ch}-${qi}`);
+        const isCorrect = oi === item.ans;
+        exp.className = "quiz-exp show" + (isCorrect ? "" : " wrong-exp");
+        exp.innerHTML = `<b>${isCorrect ? "✅ 答對了！" : "❌ 再看一次解析："}</b>${item.exp}`;
+
+        answersState[ch].add(qi);
+        if (answersState[ch].size === chapterQuizzes[ch].length) {
+          doneMap[ch] = true;
+          S.set("grammar_done", doneMap);
+          const badge = document.getElementById(`badge-${ch}`);
+          if (badge) {
+            badge.textContent = "已完成";
+            badge.classList.add("ok");
+          }
+          updateProgressUI();
+        }
+      });
+
+      updateProgressUI();
+    });
+  </script>
+</body>
+</html>
