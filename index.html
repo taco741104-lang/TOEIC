@@ -102,6 +102,16 @@
           <a class="btn pri" href="resources.html">查看閱讀文法資源與計畫</a>
         </div>
       </article>
+
+      <article class="card live">
+        <div class="meta"><span class="wk">U6 · YT 名師破題秘笈</span><span class="badge warn">最新深度導讀</span></div>
+        <div class="ttl">TOEIC Coach ＆ 羅拉老師 7 支影片精華＋16 題實戰</div>
+        <div class="alt">深度抓取兩位老師的逐字重點：分詞決策樹、數引擎法、灰姑娘 by vs 阿甘 until、刪介系詞去雜訊、省略 if 倒裝與 By the time 雙完成式，附每題「技巧雷達提示」！</div>
+        <div class="meta"><span>14 大破題心法 + 16 題實戰演練</span></div>
+        <div class="acts">
+          <a class="btn pri" href="hacks.html">進入名師破題秘笈</a>
+        </div>
+      </article>
     </div>
 
     <!-- 國中程度快速提分路線圖 -->
@@ -147,7 +157,7 @@
       const vCount = Object.values(vMaster).filter(Boolean).length;
       const vPct = vTotal ? Math.round((vCount / vTotal) * 100) : 0;
       const confDone = Object.values(S.get("conf_mastered", {})).filter(Boolean).length;
-      const confTotal = S.get("conf_total", 38);
+      const confTotal = S.get("conf_total", 42);
       document.getElementById("st-vocab").textContent = `${vPct}%`;
       document.getElementById("st-vocab-sub").textContent = `單字 ${vCount}/${vTotal} · 易混淆 ${confDone}/${confTotal}`;
 
@@ -172,7 +182,7 @@
 
       document.getElementById("reset-all-btn").addEventListener("click", () => {
         if (confirm("確定要清除所有文法、單字、模擬試題與課程進度嗎？此動作無法復原。")) {
-          ["grammar_done", "vocab_mastered", "conf_mastered", "mock_history", "mock_mistakes", "course_checks", "course_notes", "plan_checks"].forEach(k => S.remove(k));
+          ["grammar_done", "vocab_mastered", "conf_mastered", "mock_history", "mock_mistakes", "course_checks", "course_notes", "plan_checks", "hacks_done"].forEach(k => S.remove(k));
           location.reload();
         }
       });

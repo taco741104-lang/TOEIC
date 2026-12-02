@@ -556,5 +556,39 @@ window.TOEIC_CONFUSABLES = [
       { w:"very", pos:"adv.", zh:"非常" }
     ],
     tip:"拼法只差 a 與 e！多益閱讀極常出現 a variety of（各式各樣的 ＝ varieties of），動詞原型就是 vary。"
+  },
+  // ======================== TOEIC Coach (Chris 老師) 2026 考前猜題易混淆字 (4組) ========================
+  {
+    id:"conf-c-01", tag:"TOEIC Coach 考猜",
+    pair:[
+      { w:"trial", pos:"n.", zh:"試驗、試用、審判（clinical trials 臨床試驗）" },
+      { w:"trail", pos:"n.", zh:"小徑、步道（hiking trail 登山步道）" }
+    ],
+    tip:"看中間是 tri 還是 tra！Chris 老師舉例：休旅車 X-Trail 指崎嶇步道；醫藥公司進行的是 clinical trials（臨床試驗）。"
+  },
+  {
+    id:"conf-c-02", tag:"TOEIC Coach 考猜",
+    pair:[
+      { w:"device", pos:"n.", zh:"裝置、設備（mobile device 行動裝置）" },
+      { w:"devise", pos:"v.", zh:"設計、制定（devise a strategy 制定策略）" }
+    ],
+    tip:"發音幾乎一樣但詞性完全不同！結尾 c 是名詞 device（裝置），結尾 s 是動詞 devise（規劃、制定，同 advise vs advice）。"
+  },
+  {
+    id:"conf-c-03", tag:"TOEIC Coach 考猜",
+    pair:[
+      { w:"auditor", pos:"n.", zh:"查帳員、稽核員（internal audit 內部稽核）" },
+      { w:"editor", pos:"n.", zh:"編輯（出版社／期刊編輯）" }
+    ],
+    tip:"財務與出版主題常考的視覺干擾字！audit 是查帳，edit 是編輯。"
+  },
+  {
+    id:"conf-c-04", tag:"TOEIC Coach 考猜",
+    pair:[
+      { w:"conform to", pos:"v. + prep.", zh:"遵守、符合（後面必配 to！）" },
+      { w:"comply with", pos:"v. + prep.", zh:"遵守（後面必配 with！）" },
+      { w:"coincide with", pos:"v. + prep.", zh:"巧合重疊（後面必配 with！）" }
+    ],
+    tip:"多益 Part 5 超愛考介系詞搭配！看到空格後面是 to 就秒選 conform；看到 with 看語意選 comply 或 coincide；satisfy 則是及物動詞不加介系詞！"
   }
 ];
