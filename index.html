@@ -122,6 +122,16 @@
           <a class="btn pri" href="review.html">進入深度複習考場</a>
         </div>
       </article>
+
+      <article class="card live">
+        <div class="meta"><span class="wk">U8 · 字根字尾記憶庫</span><span class="badge accent">42 支 YT 融會貫通</span></div>
+        <div class="ttl">字首・字根・字尾單字記憶（14 大核心字根＋速測）</div>
+        <div class="alt">整合 Clark、Jennifer、JS 愛功與尚老師精華：10 大必背字首、4 大詞性秒殺字尾、14 組多益核心字根（mit/spect/dict/port/fer/scrib/struct…），附拆字速測與延伸影片連結！</div>
+        <div class="meta"><span>積木拆字法 + 例句中英字幕 + 10題速測</span></div>
+        <div class="acts">
+          <a class="btn pri" href="roots.html">進入字根字尾記憶庫</a>
+        </div>
+      </article>
     </div>
 
     <!-- 國中程度快速提分路線圖 -->
@@ -163,11 +173,11 @@
 
       // Vocab stats
       const vMaster = S.get("vocab_mastered", {});
-      const vTotal = S.get("vocab_total", 204);
+      const vTotal = S.get("vocab_total", 220);
       const vCount = Object.values(vMaster).filter(Boolean).length;
       const vPct = vTotal ? Math.round((vCount / vTotal) * 100) : 0;
       const confDone = Object.values(S.get("conf_mastered", {})).filter(Boolean).length;
-      const confTotal = S.get("conf_total", 42);
+      const confTotal = S.get("conf_total", 46);
       document.getElementById("st-vocab").textContent = `${vPct}%`;
       document.getElementById("st-vocab-sub").textContent = `單字 ${vCount}/${vTotal} · 易混淆 ${confDone}/${confTotal}`;
 

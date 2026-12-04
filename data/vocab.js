@@ -237,7 +237,25 @@ window.TOEIC_VOCAB = [
   { id:"shaun-e-41", src:"尚老師多益E", cat:"🔥 尚老師高頻必考", w:"modify", pos:"v.", zh:"修改、調整（＝ change, revise）", fam:"modification (n. 修改)", ex:"We modified the recipe based on customer feedback.", exzh:"我們根據顧客回饋修改了食譜。" },
   { id:"shaun-e-42", src:"尚老師多益E", cat:"🔥 尚老師高頻必考", w:"understaffed", pos:"adj.", zh:"人手不足的", fam:"staff (n. 全體員工)", ex:"The department is currently understaffed and needs help.", exzh:"該部門目前人手不足，需要支援。" },
   { id:"shaun-e-43", src:"尚老師多益E", cat:"🔥 尚老師高頻必考", w:"utility", pos:"n.", zh:"公營事業、水電瓦斯（utility cost 水電費）", fam:"utility bill (水電帳單)", ex:"Installing solar panels can reduce monthly utility costs.", exzh:"安裝太陽能板能降低每個月的水電費用。" },
-  { id:"shaun-e-44", src:"尚老師多益E", cat:"🔥 尚老師高頻必考", w:"debut", pos:"n. / v.", zh:"首次亮相、初登場（＝ first；t 不發音！）", fam:"debut novel (處女作小說)", ex:"The bookstore is hosting a reading for her debut novel.", exzh:"書店正為她的處女作小說舉辦朗讀會。" }
+  { id:"shaun-e-44", src:"尚老師多益E", cat:"🔥 尚老師高頻必考", w:"debut", pos:"n. / v.", zh:"首次亮相、初登場（＝ first；t 不發音！）", fam:"debut novel (處女作小說)", ex:"The bookstore is hosting a reading for her debut novel.", exzh:"書店正為她的處女作小說舉辦朗讀會。" },
+
+  // ======================== 42支 YT 精華跨影片重複高頻字 (16字) ========================
+  { id:"yt-hot-01", src:"🔥 YT精華高頻", cat:"🏆 跨影片必熟高頻", w:"allocate", pos:"v.", zh:"分配、撥出（資金／資源）", fam:"allocation (n. 分配)", ex:"The company allocated extra funds for staff training this year.", exzh:"公司今年撥出額外資金用於員工培訓。" },
+  { id:"yt-hot-02", src:"🔥 YT精華高頻", cat:"🏆 跨影片必熟高頻", w:"implement", pos:"v.", zh:"實施、執行（政策／系統）", fam:"implementation (n. 實施)", ex:"They plan to implement the new policy starting next month.", exzh:"他們計畫從下個月開始實施新政策。" },
+  { id:"yt-hot-03", src:"🔥 YT精華高頻", cat:"🏆 跨影片必熟高頻", w:"initiative", pos:"n.", zh:"新措施、倡議、主動性", fam:"launch an initiative (發起新計畫)", ex:"The firm launched a green initiative to reduce paper waste.", exzh:"公司發起一項環保措施以減少紙張浪費。" },
+  { id:"yt-hot-04", src:"🔥 YT精華高頻", cat:"🏆 跨影片必熟高頻", w:"collaborate", pos:"v.", zh:"合作、協作（collaborate with）", fam:"collaboration (n. 合作)", ex:"Two departments collaborated to launch the new mobile app.", exzh:"兩個部門合作推出了新的手機應用程式。" },
+  { id:"yt-hot-05", src:"🔥 YT精華高頻", cat:"🏆 跨影片必熟高頻", w:"projection", pos:"n.", zh:"財務預測、預估（＝ forecast）", fam:"project (v. 預估；投影)", ex:"Quarterly sales projections look very promising this year.", exzh:"今年的季度銷售預測看起來非常有前景。" },
+  { id:"yt-hot-06", src:"🔥 YT精華高頻", cat:"🏆 跨影片必熟高頻", w:"promising", pos:"adj.", zh:"有前景的、大有可為的", fam:"promise (v./n. 承諾)", ex:"The startup showed promising results in its first quarter.", exzh:"這家新創公司在第一季展現了大有可為的成果。" },
+  { id:"yt-hot-07", src:"🔥 YT精華高頻", cat:"🏆 跨影片必熟高頻", w:"incentive", pos:"n.", zh:"激勵措施、獎金誘因", fam:"travel incentives (旅遊獎勵)", ex:"The company offers travel incentives to top-performing staff.", exzh:"公司向表現頂尖的員工提供旅遊獎勵。" },
+  { id:"yt-hot-08", src:"🔥 YT精華高頻", cat:"🏆 跨影片必熟高頻", w:"satisfaction", pos:"n.", zh:"滿意度（customer satisfaction）", fam:"satisfy (v.) / satisfied (adj. 感到滿意)", ex:"Customer satisfaction rose significantly after the upgrade.", exzh:"系統升級後，顧客滿意度大幅提升。" },
+  { id:"yt-hot-09", src:"🔥 YT精華高頻", cat:"🏆 跨影片必熟高頻", w:"predictable", pos:"adj.", zh:"可預測的（字根 pre+dict+able）", fam:"predict (v.) / predictably (adv.)", ex:"The sales increase was predictable given the holiday discount.", exzh:"考慮到節日折扣，業績成長是可預期的。" },
+  { id:"yt-hot-10", src:"🔥 YT精華高頻", cat:"🏆 跨影片必熟高頻", w:"preliminary", pos:"adj.", zh:"初步的、預備的", fam:"preliminary blueprint / report (初步藍圖/報告)", ex:"The board reviewed the preliminary design on Monday.", exzh:"董事會於週一審閱了初步設計圖。" },
+  { id:"yt-hot-11", src:"🔥 YT精華高頻", cat:"🏆 跨影片必熟高頻", w:"dismiss", pos:"v.", zh:"解散、解僱、駁回（字根 dis+miss）", fam:"dismissal (n. 解僱/駁回)", ex:"Management dismissed concerns about a possible delay.", exzh:"管理層打消了關於可能延誤的疑慮。" },
+  { id:"yt-hot-12", src:"🔥 YT精華高頻", cat:"🏆 跨影片必熟高頻", w:"remit", pos:"v.", zh:"匯款、支付；免除（字根 re+mit）", fam:"remittance (n. 匯款)", ex:"Please remit the balance within ten business days.", exzh:"請於十個工作天內匯出餘款。" },
+  { id:"yt-hot-13", src:"🔥 YT精華高頻", cat:"🏆 跨影片必熟高頻", w:"commission", pos:"n.", zh:"佣金、抽成；委員會（字根 com+miss）", fam:"earn a commission (賺取佣金)", ex:"Agents receive a five percent commission on each sale.", exzh:"業務員每筆成交可獲得 5% 的佣金。" },
+  { id:"yt-hot-14", src:"🔥 YT精華高頻", cat:"🏆 跨影片必熟高頻", w:"intermittent", pos:"adj.", zh:"間歇性的、斷斷續續的（inter+mit）", fam:"intermittent rain / signal (陣雨/斷續訊號)", ex:"Users reported intermittent Wi-Fi outages in Building B.", exzh:"使用者回報 B 棟出現間歇性 Wi-Fi 斷線。" },
+  { id:"yt-hot-15", src:"🔥 YT精華高頻", cat:"🏆 跨影片必熟高頻", w:"encounter", pos:"v.", zh:"遭遇、遇到（問題／困難）", fam:"encounter a problem / error", ex:"Contact IT if you encounter any installation issues.", exzh:"若您遇到任何安裝問題請聯繫 IT 部門。" },
+  { id:"yt-hot-16", src:"🔥 YT精華高頻", cat:"🏆 跨影片必熟高頻", w:"infrastructure", pos:"n. (不可數)", zh:"基礎設施（交通、網路、電力）", fam:"字根 infra(下)+struct(建)", ex:"The government invested heavily in transit infrastructure.", exzh:"政府在交通基礎設施上投入大量資金。" }
 ];
 
 /* ==========================================================================
@@ -590,5 +608,41 @@ window.TOEIC_CONFUSABLES = [
       { w:"coincide with", pos:"v. + prep.", zh:"巧合重疊（後面必配 with！）" }
     ],
     tip:"多益 Part 5 超愛考介系詞搭配！看到空格後面是 to 就秒選 conform；看到 with 看語意選 comply 或 coincide；satisfy 則是及物動詞不加介系詞！"
+  },
+  // ======================== 42支 YT 精華必考易混淆 (4組) ========================
+  {
+    id:"conf-yt-01", tag:"Ricky 專題 · 連接詞",
+    pair:[
+      { w:"while", pos:"conj. (＋ S+V)", zh:"① 當…時候 ② 然而（對比） ③ 雖然（放句首可同 although！）" },
+      { w:"although", pos:"conj. (＋ S+V)", zh:"雖然（讓步轉折）" },
+      { w:"during", pos:"prep. (＋ N)", zh:"在…期間（後面不能接動詞！）" }
+    ],
+    tip:"Ricky 老師必考提醒：While 放句首時常等於 Although（例：While the plan is costly, it is effective.）；放句中常表「對比（然而）」或「同時進行」。"
+  },
+  {
+    id:"conf-yt-02", tag:"Ricky 專題 · 平行對稱",
+    pair:[
+      { w:"rather than", pos:"conj. / prep.", zh:"而不是（★ 前後詞性與結構必須對稱！如 V vs V、to V vs to V）" },
+      { w:"instead of", pos:"prep.", zh:"代替、而不是（後面只能接名詞或 V-ing！）" }
+    ],
+    tip:"看到前後都是原形動詞或不定詞（例：expand rather than cut costs），選 rather than；看到單純名詞片語對比，instead of 與 rather than 都可留意詞性。"
+  },
+  {
+    id:"conf-yt-03", tag:"Clark 字根 · path",
+    pair:[
+      { w:"empathy", pos:"n.", zh:"同理心（em- 進入＋path 感受 → 設身處地感同身受）" },
+      { w:"sympathy", pos:"n.", zh:"同情、慰問（sym- 共同＋path 感受）" }
+    ],
+    tip:"職場領導與客服文章常出現 empathy（理解對方處境）；慰問喪事或災難常用 sympathy。"
+  },
+  {
+    id:"conf-yt-04", tag:"Jennifer & Clark · mit",
+    pair:[
+      { w:"submit", pos:"v.", zh:"提交、呈交（sub- 往上/呈給上級 + mit 送）" },
+      { w:"remit", pos:"v.", zh:"匯款、免除（re- 回 + mit 送）" },
+      { w:"omit", pos:"v.", zh:"省略、遺漏（o- 掉 + mit 送）" },
+      { w:"dismiss", pos:"v.", zh:"解散、解僱、駁回（dis- 走 + miss 送）" }
+    ],
+    tip:"全都是字根 mit/miss（送）家族！只要記住字首方向（sub 呈上、re 匯回、o 漏掉、dis 趕走），一秒區分不混淆！"
   }
 ];

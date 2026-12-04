@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>U8 · 字首・字根・字尾單字記憶（14 大多益核心字根）</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/app.js"></script>
+  <script src="data/roots.js"></script>
+</head>
+<body>
+  <div id="progress-bar"></div>
+  <div class="mobile-bar">
+    <button class="pill-btn" data-toggle-side>☰ 字根目錄</button>
+    <strong>U8 · 字根字尾記憶</strong>
+    <a class="pill-btn" href="index.html">回首頁</a>
+  </div>
+
+  <div class="lesson-wrap">
+    <nav class="side">
+      <div class="brand"><span class="dot"></span>U8 · 字根字尾單字記憶</div>
+      <div class="brandsub">背 1 個字根＝記 5～10 個多益字<br>融會貫通 Clark / Jennifer / JS 精華</div>
+      <div class="side-tools">
+        <a class="pill-btn" href="index.html">← 目錄</a>
+        <button class="pill-btn" data-toggle-theme>☀️ 淺色</button>
+        <button class="pill-btn" data-fs-btn="s">A-</button>
+        <button class="pill-btn" data-fs-btn="m">A</button>
+        <button class="pill-btn" data-fs-btn="l">A+</button>
+      </div>
+      <div class="progress-mini">
+        <div>字根家族已熟讀：<strong id="rt-prog-text">0 / 14</strong></div>
+        <div class="track"><div class="fill" id="rt-prog-fill"></div></div>
+      </div>
+
+      <div class="toc-group">本頁導覽</div>
+      <a class="toc-link" href="#sec-intro"><span>💡 為什麼要用字根字尾？</span></a>
+      <a class="toc-link" href="#sec-prefixes"><span>1. 十大必背字首 (決定方向)</span></a>
+      <a class="toc-link" href="#sec-suffixes"><span>2. 四大詞性字尾 (3秒秒殺)</span></a>
+      <a class="toc-link" href="#sec-roots"><span>3. 14 大多益核心字根家族</span></a>
+      <a class="toc-link" href="#sec-quiz"><span>⚡ 字根拆解 10 題速測</span></a>
+
+      <div class="toc-group">延伸練習</div>
+      <a class="toc-link" href="vocab.html"><span>→ U2 常考及易混淆字彙</span></a>
+      <a class="toc-link" href="hacks.html"><span>→ U6 YT 名師破題秘笈</span></a>
+    </nav>
+
+    <main class="content">
+      <div class="kicker">UNIT 8 · PREFIX, ROOT &amp; SUFFIX MEMORY LAB</div>
+      <h1>字首・字根・字尾單字記憶庫</h1>
+      <p class="sub">整合 <b>ClarkHuang 老師「掌握英單究極秘訣 15 字」</b>、<b>Jennifer「mit 字根 11 字」</b>與 <b>JS 愛功英文「高效字卡記憶法」</b>。國中程度背多益長單字不再死記字母，用「拆積木」邏輯一次記一串！</p>
+
+      <!-- 核心觀念 -->
+      <section id="sec-intro">
+        <div class="note ok">
+          <b>🧱 英文單字積木公式：<code>[字首 Prefix：決定方向／正反]</code> ＋ <code>[字根 Root：決定核心意思]</code> ＋ <code>[字尾 Suffix：決定詞性 N/V/Adj/Adv]</code></b><br>
+          例如 <code>un-sub-scrib-e</code> ＝ <code>un</code>（取消）＋ <code>sub</code>（在下面）＋ <code>scrib</code>（簽寫）＝ <b>取消訂閱</b>！<br>
+          <span style="font-size:.85rem">📺 延伸觀看：
+            <a href="https://youtu.be/HAx_84GwdYQ" target="_blank" rel="noopener">Clark 老師：何謂字首字根字尾 ↗</a> ·
+            <a href="https://youtu.be/7kUzUgbCcO0" target="_blank" rel="noopener">15 字故事串聯記憶法 ↗</a> ·
+            <a href="https://youtu.be/nWsQodxuyAs" target="_blank" rel="noopener">JS 愛功英文：高效單字與字卡用法 ↗</a>
+          </span>
+        </div>
+      </section>
+
+      <!-- 1. 字首 -->
+      <section id="sec-prefixes">
+        <h2>1. 十大必背字首（決定方向與正反）</h2>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th style="width:130px">字首</th><th style="width:160px">核心方向／意義</th><th>多益必考範例</th></tr></thead>
+            <tbody id="pre-tbody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- 2. 字尾 -->
+      <section id="sec-suffixes">
+        <h2>2. 四大詞性字尾（Part 5 詞性題 3 秒秒殺！）</h2>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th style="width:110px">詞性</th><th style="width:270px">必認字尾</th><th>多益高頻範例</th></tr></thead>
+            <tbody id="suf-tbody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- 3. 14 大字根家族 -->
+      <section id="sec-roots">
+        <h2>3. 14 大多益核心字根家族（點 🔊 聽發音＋例句中英字幕）</h2>
+        <div class="tabs" id="rt-filter">
+          <button class="tab-btn active" data-rf="all">全部 14 組字根</button>
+          <button class="tab-btn" data-rf="hot">🔥 超高頻必熟讀 (8組)</button>
+        </div>
+        <div id="roots-container" style="display:grid;gap:16px;margin-top:12px"></div>
+      </section>
+
+      <!-- 4. 字根拆解速測 -->
+      <section id="sec-quiz">
+        <h2>⚡ 字根拆解 10 題速測（看拆解猜意思）</h2>
+        <div class="quiz-box" style="border-color:var(--accent)">
+          <div class="meta" style="margin-bottom:10px">
+            <span class="wk">🧩 隨機抽 10 個字根衍生字，測試你的拆字直覺！</span>
+            <button class="btn sm pri" id="rq-restart">🔄 重新出題</button>
+          </div>
+          <div id="rq-body"></div>
+        </div>
+      </section>
+
+      <footer>U8 · 字首・字根・字尾單字記憶（資料檔：<code>data/roots.js</code>）· 熟讀進度自動儲存於本機</footer>
+    </main>
+  </div>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const ROOTS = window.TOEIC_ROOTS || [];
+      const PREFIXES = window.TOEIC_PREFIXES || [];
+      const SUFFIXES = window.TOEIC_SUFFIXES || [];
+      const S = window.TOEICStore;
+      let doneMap = S.get("roots_done", {});
+      let filterMode = "all";
+
+      // Render prefix & suffix tables
+      document.getElementById("pre-tbody").innerHTML = PREFIXES.map(p =>
+        `<tr><td><code>${p.pre}</code></td><td><b>${p.mean}</b></td><td>${p.ex}</td></tr>`
+      ).join("");
+      document.getElementById("suf-tbody").innerHTML = SUFFIXES.map(s =>
+        `<tr><td><b>${s.pos}</b></td><td><code>${s.suf}</code></td><td>${s.ex}</td></tr>`
+      ).join("");
+
+      function updateProg() {
+        const cnt = ROOTS.filter(r => doneMap[r.id]).length;
+        document.getElementById("rt-prog-text").textContent = `${cnt} / ${ROOTS.length}`;
+        document.getElementById("rt-prog-fill").style.width = Math.round((cnt / ROOTS.length) * 100) + "%";
+      }
+
+      function renderRoots() {
+        const list = filterMode === "hot" ? ROOTS.filter(r => r.hot) : ROOTS;
+        const container = document.getElementById("roots-container");
+        container.innerHTML = list.map(r => {
+          const isDone = Boolean(doneMap[r.id]);
+          const vids = (r.videos || []).map(v =>
+            `<a class="btn sm" href="${v.url}" target="_blank" rel="noopener">📺 ${v.label} ↗</a>`
+          ).join("");
+          return `
+            <article class="card ${isDone ? "" : "live"}" style="${isDone ? "border-color:var(--ok);opacity:.88" : ""}">
+              <div class="meta">
+                <div>
+                  <span class="wk" style="font-size:1.15rem">字根：${r.root}</span>
+                  <span class="badge ${r.hot ? "warn" : "accent"}" style="margin-left:8px">${r.meaning}</span>
+                </div>
+                <label style="display:flex;align-items:center;gap:6px;cursor:pointer;font-size:.84rem;color:${isDone ? "var(--ok)" : "var(--text-dim)"}">
+                  <input type="checkbox" data-rt-done="${r.id}" ${isDone ? "checked" : ""} style="accent-color:var(--ok);width:16px;height:16px">
+                  ${isDone ? "已熟讀 ✓" : "標記已熟讀"}
+                </label>
+              </div>
+              <div style="font-size:.88rem;color:var(--text-dim)">${r.note}</div>
+              <div class="table-wrap" style="margin:6px 0">
+                <table>
+                  <thead><tr><th>單字</th><th>積木拆解</th><th>中文與例句</th></tr></thead>
+                  <tbody>
+                    ${r.words.map(w => `
+                      <tr>
+                        <td style="white-space:nowrap">
+                          <strong style="font-size:1rem">${w.w}</strong> <span style="color:var(--accent);font-size:.78rem">${w.pos}</span><br>
+                          <button class="btn sm" style="margin-top:4px" data-say="${w.w.replace(/\/.*$/, "").replace(/"/g, "&quot;")}">🔊 發音</button>
+                        </td>
+                        <td><code>${w.split}</code></td>
+                        <td>
+                          <b>${w.zh}</b><br>
+                          <small style="color:var(--text-dim)">${w.ex}</small><br>
+                          <button class="btn sm" style="margin-top:4px" data-say-ex="${w.ex.replace(/"/g, "&quot;")}" data-say-zh="${w.exzh.replace(/"/g, "&quot;")}">🗣️ 例句（中英字幕）</button>
+                        </td>
+                      </tr>
+                    `).join("")}
+                  </tbody>
+                </table>
+              </div>
+              ${vids ? `<div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:4px">${vids}</div>` : ""}
+            </article>
+          `;
+        }).join("");
+      }
+
+      // Root Quiz
+      const allWords = ROOTS.flatMap(r => r.words.map(w => ({ ...w, root: r.root, rMean: r.meaning })));
+      let qList = [], qIdx = 0, qScore = 0;
+
+      function startRootQuiz() {
+        qList = [...allWords].sort(() => Math.random() - 0.5).slice(0, 10);
+        qIdx = 0; qScore = 0;
+        renderRootQuiz();
+      }
+
+      function renderRootQuiz() {
+        const body = document.getElementById("rq-body");
+        if (qIdx >= qList.length) {
+          const pct = Math.round((qScore / qList.length) * 100);
+          body.innerHTML = `<div class="note ok"><b>🎉 字根拆解速測完成！</b>得分：<b>${qScore} / ${qList.length}（${pct}%）</b></div>
+            <button class="btn pri" id="rq-again">再測 10 題</button>`;
+          document.getElementById("rq-again").addEventListener("click", startRootQuiz);
+          return;
+        }
+        const cur = qList[qIdx];
+        const dist = allWords.filter(x => x.w !== cur.w).sort(() => Math.random() - 0.5).slice(0, 3);
+        const opts = [cur, ...dist].sort(() => Math.random() - 0.5);
+
+        body.innerHTML = `
+          <div class="meta" style="margin-bottom:8px"><span>第 ${qIdx + 1} / ${qList.length} 題 · 字根 ${cur.root} (${cur.rMean})</span><span>得分：${qScore}</span></div>
+          <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:8px 0 12px">
+            <span style="font-size:1.5rem;font-weight:800">${cur.w}</span>
+            <code style="font-size:.86rem;color:var(--accent)">${cur.split}</code>
+            <button class="btn sm" id="rq-say">🔊 發音</button>
+          </div>
+          <div class="quiz-opts" id="rq-opts">
+            ${opts.map((o, i) => `<button class="quiz-opt" data-ow="${o.w}">${String.fromCharCode(65 + i)}. ${o.zh}</button>`).join("")}
+          </div>
+          <div class="quiz-exp" id="rq-exp"></div>
+          <div style="margin-top:10px;display:none" id="rq-next-wrap"><button class="btn pri" id="rq-next">下一題 →</button></div>
+        `;
+        document.getElementById("rq-say").addEventListener("click", () => window.speakEnglish(cur.w.replace(/\/.*$/, ""), 0.92));
+        document.querySelectorAll("#rq-opts .quiz-opt").forEach(b => {
+          b.addEventListener("click", () => {
+            const ok = b.dataset.ow === cur.w;
+            if (ok) qScore++;
+            document.querySelectorAll("#rq-opts .quiz-opt").forEach(x => {
+              x.disabled = true;
+              if (x.dataset.ow === cur.w) x.classList.add("correct");
+              else if (x === b) x.classList.add("wrong");
+            });
+            const exp = document.getElementById("rq-exp");
+            exp.className = "quiz-exp show" + (ok ? "" : " wrong-exp");
+            exp.innerHTML = `<b>${ok ? "✅ 拆字成功！" : "❌ 正解：" + cur.zh}</b><br>拆解：<code>${cur.split}</code><br>例句：${cur.ex}（${cur.exzh}）`;
+            document.getElementById("rq-next-wrap").style.display = "block";
+          });
+        });
+        document.getElementById("rq-next").addEventListener("click", () => { qIdx++; renderRootQuiz(); });
+      }
+
+      document.getElementById("roots-container").addEventListener("change", e => {
+        const chk = e.target.closest("input[data-rt-done]");
+        if (!chk) return;
+        doneMap[chk.dataset.rtDone] = chk.checked;
+        S.set("roots_done", doneMap);
+        updateProg();
+        renderRoots();
+      });
+
+      document.addEventListener("click", e => {
+        const sBtn = e.target.closest("button[data-say]");
+        if (sBtn) { window.speakEnglish(sBtn.dataset.say, 0.92); return; }
+        const exBtn = e.target.closest("button[data-say-ex]");
+        if (exBtn) window.speakWithSubtitle(exBtn.dataset.sayEx, exBtn.dataset.sayZh, 0.92);
+      });
+
+      document.querySelectorAll("#rt-filter .tab-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          filterMode = btn.dataset.rf;
+          document.querySelectorAll("#rt-filter .tab-btn").forEach(b => b.classList.toggle("active", b === btn));
+          renderRoots();
+        });
+      });
+
+      document.getElementById("rq-restart").addEventListener("click", startRootQuiz);
+
+      updateProg();
+      renderRoots();
+      startRootQuiz();
+    });
+  </script>
+</body>
+</html>

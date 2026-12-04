@@ -129,6 +129,7 @@
         { href: "index.html", label: "🏠 首頁" },
         { href: "grammar.html", label: "📘 文法 (U1)" },
         { href: "vocab.html", label: "🃏 字彙 (U2)" },
+        { href: "roots.html", label: "🧩 字根字尾 (U8)" },
         { href: "hacks.html", label: "🔥 名師秘笈 (U6)" },
         { href: "courses.html", label: "🎓 家教班 (U4)" },
         { href: "resources.html", label: "📚 資源庫 (U5)" },
