@@ -65,7 +65,7 @@
 
       <article class="card live">
         <div class="meta"><span class="wk">U2 · 常考字彙</span><span class="badge ok">已納入 E+F 25堂筆記</span></div>
-        <div class="ttl">多益高頻字彙（204 字）＋ 38 組易混淆字對決</div>
+        <div class="ttl">多益高頻字彙（240 字）＋ 48 組易混淆字對決</div>
         <div class="alt">整合基礎 96 字與尚老師多益 E（13 堂）＋多益 F（12 堂）Word 筆記必考一字多義、高頻替換與 38 組易混淆字。支援發音、詞性家族、獨立資料檔可隨時更新。</div>
         <div class="meta"><span>翻卡背誦 + 易混淆字對決 + 速測</span></div>
         <div class="acts">
@@ -173,11 +173,11 @@
 
       // Vocab stats
       const vMaster = S.get("vocab_mastered", {});
-      const vTotal = S.get("vocab_total", 220);
+      const vTotal = S.get("vocab_total", 240);
       const vCount = Object.values(vMaster).filter(Boolean).length;
       const vPct = vTotal ? Math.round((vCount / vTotal) * 100) : 0;
       const confDone = Object.values(S.get("conf_mastered", {})).filter(Boolean).length;
-      const confTotal = S.get("conf_total", 46);
+      const confTotal = S.get("conf_total", 48);
       document.getElementById("st-vocab").textContent = `${vPct}%`;
       document.getElementById("st-vocab-sub").textContent = `單字 ${vCount}/${vTotal} · 易混淆 ${confDone}/${confTotal}`;
 
