@@ -3,14 +3,55 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>U6 · YT 名師閱讀與文法破題秘笈（TOEIC Coach + 羅拉老師）</title>
+  <title>U6 · YT 名師破題秘笈（先做題 → 看考點心法 → 完整複習講義）</title>
   <link rel="stylesheet" href="assets/style.css">
   <script src="assets/app.js"></script>
+  <style>
+    .master-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px;
+      margin: 18px 0;
+    }
+    .master-guide {
+      margin-top: 14px;
+      padding: 15px 16px;
+      border-radius: 12px;
+      background: var(--bg-elev);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--accent);
+      display: none;
+    }
+    .master-guide.open { display: block; }
+    .guide-h {
+      font-weight: 800;
+      font-size: 0.93rem;
+      color: var(--accent);
+      margin: 12px 0 5px;
+    }
+    .guide-h:first-child { margin-top: 0; }
+    .guide-p {
+      margin: 0;
+      font-size: 0.9rem;
+      color: var(--text-dim);
+      line-height: 1.72;
+    }
+    .guide-p b, .guide-p strong { color: var(--text); }
+    .guide-links {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-top: 12px;
+      padding-top: 10px;
+      border-top: 1px dashed var(--border);
+    }
+  </style>
 </head>
 <body>
   <div id="progress-bar"></div>
   <div class="mobile-bar">
-    <button class="pill-btn" data-toggle-side>☰ 秘笈目錄</button>
+    <button class="pill-btn" data-toggle-side>☰ 考點目錄</button>
     <strong>U6 · YT 名師破題秘笈</strong>
     <a class="pill-btn" href="index.html">回首頁</a>
   </div>
@@ -18,7 +59,7 @@
   <div class="lesson-wrap">
     <nav class="side">
       <div class="brand"><span class="dot"></span>U6 · YT 名師破題秘笈</div>
-      <div class="brandsub">深度抓取 TOEIC Coach &amp; 羅拉老師<br>7 支精華影片導讀＋16 題實戰演練</div>
+      <div class="brandsub">先做題 → 拆解考什麼與怎麼解<br>讀完還不熟再點外部 YT 影片！</div>
       <div class="side-tools">
         <a class="pill-btn" href="index.html">← 目錄</a>
         <button class="pill-btn" data-toggle-theme>☀️ 淺色</button>
@@ -27,525 +68,411 @@
         <button class="pill-btn" data-fs-btn="l">A+</button>
       </div>
       <div class="progress-mini">
-        <div>本頁實戰練習：<strong id="h-prog-text">0 / 16 題</strong></div>
+        <div>已實戰破題：<strong id="h-prog-text">0 / 12 考點</strong></div>
         <div class="track"><div class="fill" id="h-prog-fill"></div></div>
       </div>
 
-      <div class="toc-group">羅拉老師 (Laura English)</div>
-      <a class="toc-link" href="#laura-1"><span>1. 分詞 vs 分詞構句 4 心法</span></a>
-      <a class="toc-link" href="#laura-2"><span>2. 介係詞 vs 連接詞 4 心法</span></a>
+      <div class="toc-group">跨影片重複率 TOP 6（必熟！）</div>
+      <a class="toc-link" href="#m1"><span>🥇 1. 分詞形容詞（製造者 vs 受害者）</span></a>
+      <a class="toc-link" href="#m2"><span>🥇 2. 分詞構句＆獨立分詞構句</span></a>
+      <a class="toc-link" href="#m3"><span>🥈 3. 動詞 12 時態＆By the time</span></a>
+      <a class="toc-link" href="#m4"><span>🥉 4. 介系詞 vs 連接詞（數引擎法）</span></a>
+      <a class="toc-link" href="#m5"><span>🥉 5. while 五大用法＆rather than</span></a>
+      <a class="toc-link" href="#m6"><span>🥉 6. 時間物理：by vs until</span></a>
+      <a class="toc-link" href="#m7"><span>🏅 7. 假設語氣＆省略 if 倒裝</span></a>
+      <a class="toc-link" href="#m8"><span>🏅 8. 否定副詞倒裝（Not until）</span></a>
+      <a class="toc-link" href="#m9"><span>🏅 9. 關代簡化＆刪介系詞去雜訊</span></a>
+      <a class="toc-link" href="#m10"><span>🏅 10. 固定介系詞＆情侶檔連接詞</span></a>
+      <a class="toc-link" href="#m11"><span>🏅 11. 詞性 3 秒題＆偽裝陷阱</span></a>
+      <a class="toc-link" href="#m12"><span>🏅 12. Part 7 多篇閱讀黃金配速</span></a>
 
-      <div class="toc-group">TOEIC Coach (Chris 老師)</div>
-      <a class="toc-link" href="#chris-1"><span>3. 考前猜題 6 大必殺技</span></a>
-      <a class="toc-link" href="#chris-2"><span>4. Chris 老師考猜清單＆影音</span></a>
-
-      <div class="toc-group">實戰檢驗（附技巧提示）</div>
-      <a class="toc-link" href="#yt42-rank"><span>🏆 42 支 YT 重複必熟排行</span></a>
-      <a class="toc-link" href="#drill-zone"><span>⚡ 16 題精選陷阱實戰</span></a>
-
-      <div class="toc-group">延伸學習</div>
-      <a class="toc-link" href="grammar.html"><span>→ U1 八大核心文法</span></a>
-      <a class="toc-link" href="vocab.html"><span>→ U2 易混淆字對決 (42組)</span></a>
+      <div class="toc-group">已融合至基礎講義</div>
+      <a class="toc-link" href="grammar.html"><span>→ U1 核心文法（含 YT 連結）</span></a>
+      <a class="toc-link" href="roots.html"><span>→ U8 字根字尾記憶庫</span></a>
     </nav>
 
     <main class="content">
-      <div class="kicker">UNIT 6 · YOUTUBE READING &amp; GRAMMAR MASTERCLASS</div>
+      <div class="kicker">UNIT 6 · QUESTION-FIRST YOUTUBE MASTERCLASS</div>
       <h1>YT 名師閱讀與文法破題秘笈</h1>
-      <p class="sub">本頁已完整抓取並導讀 <b>Laura English（羅拉老師）</b>與 <b>TOEIC Coach（Chris 老師）</b>共 7 支高頻解題影片的逐字重點，將零散影片濃縮成可直接套用的「秒殺解題雷達」與 16 題實戰演練！</p>
+      <p class="sub">遵循名師實戰原則：<b>每一大必考題型「先給你考題與選項」</b>，你先試著選答（錯了印象最深！），選完立即展開<b>「考什麼 → 怎麼解題 → 完整複習講義」</b>。讀完這份文字精華如果還有不熟，再點卡片最底下的外部 YouTube 連結看影片詳解！</p>
 
-      <!-- 羅拉老師 1 -->
-      <section id="laura-1">
-        <h2>1. 羅拉老師：Part 5 大魔王「分詞 vs 分詞構句」4 大心法</h2>
-        <div class="note">
-          <b>📺 影片來源：</b><a href="https://youtu.be/jSw7hAXnfds" target="_blank" rel="noopener">搞懂「分詞 vs 分詞構句」10 題實戰演練與陷阱解析｜羅拉老師 ↗</a>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;justify-content:space-between;margin:14px 0;padding:12px 14px;background:var(--surface);border:1px solid var(--border);border-radius:12px">
+        <div class="tabs" id="rank-filter" style="margin:0">
+          <button class="tab-btn active" data-rf="all">全部 12 大考點</button>
+          <button class="tab-btn" data-rf="top">🔥 跨影片重複率最高 (前6)</button>
+          <button class="tab-btn" data-rf="adv">⚡ 高分倒裝＆閱讀策略 (後6)</button>
         </div>
-
-        <div class="grid-2">
-          <div class="card">
-            <div class="meta"><span class="wk">心法 ①</span><span class="badge accent">形容詞化</span></div>
-            <div class="ttl">製造者 (-ing) vs 受害者 (-ed)</div>
-            <div class="alt">
-              • <b>製造者 (Generator → -ing)</b>：名詞是「散發情緒、主動發出」的來源 → <code>the boring movie</code>（散發無聊電波的電影）、<code>a boring seminar</code>。<br>
-              • <b>受害者 (Victim → -ed)</b>：名詞是「被動承受、感到」的一方 → <code>bored audience</code>（覺得無聊的觀眾）、<code>the stolen wallet</code>（被偷的錢包）。<br>
-              <b>⚠️ 陷阱：</b>不要被後半句的過去式動詞（如 <code>struggled</code>）騙去選 <code>-ed</code>，要先看主詞是製造者還是受害者！
-            </div>
-          </div>
-
-          <div class="card">
-            <div class="meta"><span class="wk">心法 ②</span><span class="badge ok">秒殺神招</span></div>
-            <div class="ttl">分詞決策樹（兩步秒判斷）</div>
-            <div class="alt">
-              • <b>Step 1 先看是不是不及物動詞</b>（如 <code>arrive / happen / return / await / laugh</code>）→ 沒有被動語態，<b>無腦秒選 -ing</b>！（例：<code>Arriving at the airport, I...</code>）<br>
-              • <b>Step 2 如果是及物動詞，看空格後面有沒有受詞（名詞）</b>：<br>
-              &nbsp;&nbsp;→ 有受詞：主動 <b>-ing</b>（<code>assist employees mastering software</code>）<br>
-              &nbsp;&nbsp;→ 沒受詞（接介系詞/時間/地點）：被動 <b>-ed</b>（<code>Built in the 18th century, the castle...</code>）
-            </div>
-          </div>
-
-          <div class="card">
-            <div class="meta"><span class="wk">心法 ③</span><span class="badge warn">句首省略</span></div>
-            <div class="ttl">句子減肥中心＆隱形斗篷</div>
-            <div class="alt">
-              • 看到句首有空格，<b>千萬別誤當祈使句選原形動詞</b>！立刻跳過空格看「逗號後面的真正主詞」。<br>
-              • <code>Being / Having been</code> 常被省略（隱形斗篷），直接用 <code>V-ed</code> 開頭：<code>(Being) Overwhelmed by the surge in orders, the team...</code><br>
-              <b>⚠️ 陷阱：</b>不要看到主詞是「人（如 team）」就無腦選 <code>-ing</code>！看到空格後有 <b>by</b>，幾乎就是被動 <code>-ed</code>！
-            </div>
-          </div>
-
-          <div class="card">
-            <div class="meta"><span class="wk">心法 ④</span><span class="badge purple">長句找真動詞</span></div>
-            <div class="ttl">先找真正動詞＆提防詞性偽裝</div>
-            <div class="alt">
-              • 長句別慌，先找真正動詞（例：<code>All [stored] items on the shelves <b>must be</b> barcoded.</code> 真正動詞是 <code>must be</code>，空格只能當形容詞修飾 items）。<br>
-              • <b>詞性偽裝陷阱：</b>看到 <code>the fluctuating [___] of</code>，別把 <code>fluctuating</code> 當動詞！前面有冠詞 <code>the</code>，它其實是形容詞，空格要填名詞 <code>costs</code>！
-            </div>
-          </div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap">
+          <button class="btn sm pri" id="btn-toggle-all">📖 全部展開複習講義</button>
+          <button class="btn sm" id="btn-reset-all">🔄 重置作答</button>
         </div>
-      </section>
+      </div>
 
-      <!-- 羅拉老師 2 -->
-      <section id="laura-2">
-        <h2>2. 羅拉老師：Part 5「介係詞 vs 連接詞」4 大解題雷達</h2>
-        <div class="note">
-          <b>📺 影片來源：</b><a href="https://youtu.be/fwZjcluZoBc" target="_blank" rel="noopener">搞懂「介係詞 vs 連接詞」10 題實戰演練與陷阱解析｜羅拉老師 ↗</a>
-        </div>
+      <div id="master-stage"></div>
 
-        <div class="formula">
-          <b>🚂 鐵律第一步：不管單字看不看得懂，先「數引擎（找動詞）」！</b><br>
-          • 整句只有 <b>1 個動詞（1 節車廂）</b> → 只能用 <b>磁鐵（介係詞）</b> 吸住名詞片語。<br>
-          • 整句有 <b>2 個動詞（2 節車廂）</b> → 必須用 <b>鎖鏈（連接詞）</b> 把兩個子句勾起來！
-        </div>
-
-        <div class="table-wrap">
-          <table>
-            <thead><tr><th>多益四大陷阱類型</th><th>鎖鏈（連接詞 ＋ S + V）</th><th>磁鐵（介係詞 ＋ N / V-ing）</th><th>考場避坑口訣</th></tr></thead>
-            <tbody>
-              <tr>
-                <td><b>① 雙胞胎同義陷阱</b></td>
-                <td><code>because</code> / <code>while</code> / <code>although</code> / <code>even though</code></td>
-                <td><code>because of</code> / <code>during</code> / <code>despite</code></td>
-                <td>中文翻譯一模一樣！只看後面有沒有動詞引擎。</td>
-              </tr>
-              <tr>
-                <td><b>② 偽裝連接詞（大魔王）</b></td>
-                <td><code>now that</code>（既然）<br><code>provided that</code>（只要/如果）</td>
-                <td>❌ 常被誤認成副詞或過去分詞</td>
-                <td>它們是貨真價實的連接詞，後面必接完整 <code>S + V</code>！</td>
-              </tr>
-              <tr>
-                <td><b>③ 時間物理對決</b></td>
-                <td colspan="2"><code>by</code>（<b>灰姑娘午夜紅線</b>：截止點前完成） vs <code>until</code>（<b>阿甘持續跑</b>：狀態持續到某點才停）</td>
-                <td><code>finish by Friday</code>（週五前交）✅<br><code>work overnight until...</code>（持續做到…）✅</td>
-              </tr>
-              <tr>
-                <td><b>④ 冒牌連接詞（副詞）</b></td>
-                <td><code>whenever / although / if</code>（真鎖鏈）</td>
-                <td>⚠️ <code>however / therefore / meanwhile</code> 是<b>副詞</b>！</td>
-                <td>副詞像「沒插電的裝飾線」，絕對不能直接連接兩個子句！</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-      </section>
-
-      <!-- Chris 老師 1 -->
-      <section id="chris-1">
-        <h2>3. TOEIC Coach (Chris 老師)：2026 考前猜題 6 大必殺技</h2>
-        <div class="note">
-          <b>📺 深度抓取來源：</b>Chris 老師 2026 年 6 月～11 月共 5 支每月考前猜題（<a href="https://youtu.be/ihylRNDX6VQ" target="_blank" rel="noopener">11/29</a>、<a href="https://youtu.be/uCrsu4PvHkk" target="_blank" rel="noopener">10/18</a>、<a href="https://youtu.be/lieeSKwSqt8" target="_blank" rel="noopener">9/20</a>、<a href="https://youtu.be/fSgZFTG2Hi4" target="_blank" rel="noopener">8/30</a>、<a href="https://youtu.be/lcv1PaRAbHo" target="_blank" rel="noopener">6/28</a>）＋ 多益必考 Shorts！
-        </div>
-
-        <div class="grid-2">
-          <div class="card">
-            <div class="meta"><span class="wk">必殺技 ①</span><span class="badge ok">閱讀提速神器</span></div>
-            <div class="ttl">刪掉「介系詞片語」去雜訊法</div>
-            <div class="alt">
-              遇到又臭又長的多益句子，立刻在腦中把 <code>in / on / at / of / with / by / from / over</code> 開頭的片語全部劃掉！<br>
-              例：<code>The revised strategy <s>by the creative team</s> <s>over the weekend</s> <b>shifted</b>...</code><br>
-              雜訊刪掉後，真正的「主詞＋動詞」與空格詞性一秒現形！
-            </div>
-          </div>
-
-          <div class="card">
-            <div class="meta"><span class="wk">必殺技 ②</span><span class="badge accent">超高頻倒裝</span></div>
-            <div class="ttl">省略 if 倒裝三大天王：Should / Had / Were</div>
-            <div class="alt">
-              句首沒有 <code>If</code>，卻在後句看到 <code>would (not) have + p.p.</code>，立刻鎖定倒裝：<br>
-              • <b>Had</b> + S + p.p.（＝ If S had + p.p.）<br>
-              • <b>Should</b> + S + 原形 V（＝ If S should + V）<br>
-              • <b>Were</b> + S + to V / 補語（＝ If S were...）<br>
-              ⚠️ 只有這三個字能做 if 省略倒裝！
-            </div>
-          </div>
-
-          <div class="card">
-            <div class="meta"><span class="wk">必殺技 ③</span><span class="badge warn">否定副詞倒裝</span></div>
-            <div class="ttl">Not until / Seldom / Only if 句首必倒裝</div>
-            <div class="alt">
-              否定副詞放句首時，主要子句必須把「<b>助動詞 (do/does/did/have/had/be/情態)</b>」搬到主詞前面！<br>
-              例：<code>Not until the board reviewed the report <b>did they realize</b> the deficit.</code><br>
-              （注意 <code>did</code> 後面接原形動詞 <code>realize</code>；<code>have/has/had</code> 後面接 <code>p.p.</code>！）
-            </div>
-          </div>
-
-          <div class="card">
-            <div class="meta"><span class="wk">必殺技 ④</span><span class="badge accent">時態必考公式</span></div>
-            <div class="ttl">By the time 雙完成式公式</div>
-            <div class="alt">
-              看到 <code>By the time</code>（等到…的時候），直接看它後面的動詞時態秒選主句：<br>
-              • <code>By the time</code> + <b>過去式</b> → 主句選 <b>過去完成式 (had + p.p.)</b><br>
-              • <code>By the time</code> + <b>現在式</b> → 主句選 <b>未來完成式 (will have + p.p.)</b>
-            </div>
-          </div>
-
-          <div class="card">
-            <div class="meta"><span class="wk">必殺技 ⑤</span><span class="badge purple">關代簡化大魔王</span></div>
-            <div class="ttl">小心被「省略 which were」的 V-ed 騙去選連接詞！</div>
-            <div class="alt">
-              例：<code>pushed forward ___ the concerns <b>raised</b> by the panel.</code><br>
-              很多考生把 <code>raised</code> 當成第二個動詞，錯選連接詞 <code>even though</code>！但「擔憂」不會自己提出，<code>raised</code> 是 <code>(which were) raised</code> 簡化來的形容詞，前面依然是名詞片語，故必選介系詞 <b>regardless of</b>！
-            </div>
-          </div>
-
-          <div class="card">
-            <div class="meta"><span class="wk">必殺技 ⑥</span><span class="badge warn">搭配與情侶檔</span></div>
-            <div class="ttl">固定介系詞搭配＋對等連接詞情侶檔</div>
-            <div class="alt">
-              • 遵守/符合：<code>conform <b>to</b></code> vs <code>comply <b>with</b></code> vs <code>coincide <b>with</b></code>（巧合）vs <code>satisfy + N</code>（直接接受詞不加介系詞）。<br>
-              • 情侶檔必成對：<code>not only ... but also</code>、<code>both ... and</code>、<code>either ... or</code>、<code>neither ... nor</code>。<br>
-              • 逗號後面<b>絕對不能用關代 that</b>；商業英文 <code>panel</code> 指「專家小組／委員會」而非螢幕面板！
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- 影音清單 -->
-      <section id="chris-2">
-        <h2>4. 兩位名師完整播放清單＆延伸觀看</h2>
-        <div class="grid-2">
-          <div class="card">
-            <div class="meta"><span class="wk">TOEIC Coach (Chris 老師)</span><span class="badge accent">每月考前猜題全清單</span></div>
-            <div class="yt-wrap">
-              <iframe src="https://www.youtube.com/embed/videoseries?list=PLMa2ydrulyTjhrSoFCknSC8Ya12dKov2d" title="TOEIC Coach 考前猜題播放清單" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-            </div>
-            <div class="acts">
-              <a class="btn sm pri" href="https://www.youtube.com/playlist?list=PLMa2ydrulyTjhrSoFCknSC8Ya12dKov2d" target="_blank" rel="noopener">↗ 開啟完整考猜清單</a>
-              <a class="btn sm" href="https://www.youtube.com/@TOEICCoach/shorts" target="_blank" rel="noopener">⚡ 多益必考 Shorts</a>
-            </div>
-          </div>
-
-          <div class="card">
-            <div class="meta"><span class="wk">Laura English (羅拉老師)</span><span class="badge ok">Part 5 兩大魔王專題</span></div>
-            <div class="yt-wrap">
-              <iframe src="https://www.youtube.com/embed/jSw7hAXnfds" title="羅拉老師 分詞 vs 分詞構句" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-            </div>
-            <div class="acts">
-              <a class="btn sm pri" href="https://youtu.be/fwZjcluZoBc" target="_blank" rel="noopener">▶ 看「介係詞 vs 連接詞」</a>
-              <a class="btn sm" href="https://www.youtube.com/@LauraLearningHub/videos" target="_blank" rel="noopener">↗ 羅拉老師全部影片</a>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- 42 支 YT 跨影片重複必熟排行榜 -->
-      <section id="yt42-rank">
-        <h2>🏆 42 支多益 YT 影片「跨影片重複必熟排行榜」（必讀！）</h2>
-        <p class="sub">把你收集的 42 支影片（Ricky 英語小蛋糕、尚老師、雪薇、Clark、Jennifer、English 1314、萊特教室、單字耳機、練練英文耳朵）融會貫通後，以下 <b>6 大考點重複率最高</b>，請列為考前必熟核心，必要時點右側按鈕直達外部影片詳解：</p>
-
-        <div class="table-wrap">
-          <table>
-            <thead><tr><th style="width:155px">重複率排行考點</th><th>融會貫通必考規則＆秒殺口訣</th><th style="width:205px">必要時看影片詳解</th></tr></thead>
-            <tbody>
-              <tr>
-                <td><b>🥇 TOP 1<br>分詞與分詞構句</b></td>
-                <td>① 確認逗號後真正主詞：主動 <code>V-ing</code>、被動 <code>V-ed</code>；② 獨立分詞構句：前後主詞不同時，保留前句主詞（<code>Weather permitting, ...</code>）；③ 看到 <code>by</code> 多半被動 <code>-ed</code>。</td>
-                <td>
-                  <a class="btn sm" href="https://www.youtube.com/live/aYkZwpNHua8" target="_blank" rel="noopener">Ricky 直播 ↗</a>
-                  <a class="btn sm" href="https://youtu.be/LDEfqxh2kFc" target="_blank" rel="noopener">萊特教室 ↗</a>
-                </td>
-              </tr>
-              <tr>
-                <td><b>🥈 TOP 2<br>動詞時態 12 變化</b></td>
-                <td>① 抓時間副詞：<code>since / for / over the past...</code> → 現在完成式；② 時間／條件子句（<code>when / if / as soon as</code>）現在代未來；③ <code>By the time</code> 配過去完成或未來完成。</td>
-                <td>
-                  <a class="btn sm" href="https://youtu.be/i8PO953Q0xk" target="_blank" rel="noopener">Ricky 時態秒殺 ↗</a>
-                  <a class="btn sm" href="https://youtu.be/F5kjF0GNffU" target="_blank" rel="noopener">12時態全攻略 ↗</a>
-                </td>
-              </tr>
-              <tr>
-                <td><b>🥉 TOP 3<br>介系詞陷阱＆while / rather than</b></td>
-                <td>① <code>while</code> 放句首可同 <code>although</code>（雖然），放句中表「然而／當」；② <code>rather than</code> 前後詞性必對稱，<code>instead of</code> 後只接 N/V-ing；③ 介系詞 <code>to</code> 後接 V-ing（<code>look forward to / be dedicated to</code>）。</td>
-                <td>
-                  <a class="btn sm" href="https://youtu.be/mYMKShRlQEg" target="_blank" rel="noopener">10大介系詞錯 ↗</a>
-                  <a class="btn sm" href="https://youtu.be/aVNTxKTg_oY" target="_blank" rel="noopener">while 五用法 ↗</a>
-                  <a class="btn sm" href="https://youtu.be/VIXm5qr9TNU" target="_blank" rel="noopener">rather than ↗</a>
-                </td>
-              </tr>
-              <tr>
-                <td><b>🏅 TOP 4<br>假設語氣 5 秒秒殺</b></td>
-                <td>① 與現在相反：<code>If S + V-ed/were, S + would + V</code>；② 與過去相反：<code>If S + had p.p., S + would have p.p.</code>；③ 省略 <code>if</code> 倒裝三大天王：<b>Should / Had / Were</b>。</td>
-                <td>
-                  <a class="btn sm" href="https://youtu.be/KfxSBu6_b30" target="_blank" rel="noopener">Ricky 5秒假設 ↗</a>
-                  <a class="btn sm" href="https://youtu.be/Os3eFKisucw" target="_blank" rel="noopener">7個必懂文法 ↗</a>
-                </td>
-              </tr>
-              <tr>
-                <td><b>🏅 TOP 5<br>字尾 3 秒詞類題＆字根拆字</b></td>
-                <td>① 尚老師鐵律：詞類題（如 <code>predict / predictable / predictably</code>）<b>3 秒內必殺</b>，把省下的時間留給 Part 7；② 熟背 <code>mit/miss, spect, dict, port, fer, scrib, struct</code> 7 大字根家族！</td>
-                <td>
-                  <a class="btn sm pri" href="roots.html">🧩 進 U8 字根庫</a>
-                  <a class="btn sm" href="https://youtu.be/gBYpv-MeanA" target="_blank" rel="noopener">尚老師10秒題 ↗</a>
-                </td>
-              </tr>
-              <tr>
-                <td><b>🏅 TOP 6<br>Part 7 多篇閱讀＆聽力跟讀</b></td>
-                <td>① 尚老師多篇閱讀策略：101–146 → <b>先寫 176–200 多篇</b> → 175 倒寫回 147；② 善用「750 必備 30 字」與「商英 350 單」通勤跟讀，建立多益聽讀反射。</td>
-                <td>
-                  <a class="btn sm" href="https://youtu.be/zU4kRSVCKAQ" target="_blank" rel="noopener">尚老師多篇閱讀 ↗</a>
-                  <a class="btn sm" href="https://youtu.be/H37sBO09zec" target="_blank" rel="noopener">750必備30字 ↗</a>
-                  <a class="btn sm" href="https://youtu.be/BT5UziG1iD4" target="_blank" rel="noopener">商英350單聽力 ↗</a>
-                </td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-      </section>
-
-      <!-- 16 題實戰演練 -->
-      <section id="drill-zone">
-        <h2>⚡ 16 題名師真題風格實戰演練（每題附「技巧雷達提示」）</h2>
-        <p class="sub">先別急著猜！如果卡住，點一下「💡 看技巧提醒」，強迫自己用「數引擎、刪介系詞、決策樹、倒裝公式」破題，這才是真正會長在自己腦袋裡的實力！</p>
-
-        <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;justify-content:space-between;margin-bottom:14px">
-          <div class="tabs" id="drill-filter" style="margin:0">
-            <button class="tab-btn active" data-df="all">全部 16 題</button>
-            <button class="tab-btn" data-df="laura">羅拉老師 (8題)</button>
-            <button class="tab-btn" data-df="chris">Chris 老師 (8題)</button>
-          </div>
-          <button class="btn sm" id="drill-reset">🔄 重置練習紀錄</button>
-        </div>
-
-        <div id="drill-list"></div>
-      </section>
-
-      <footer>U6 · YT 名師閱讀與文法破題秘笈 · 練習進度自動儲存在本機瀏覽器</footer>
+      <footer>U6 · YT 名師破題秘笈（融會貫通 49 支多益影片）· 作答紀錄自動儲存於本機</footer>
     </main>
   </div>
 
   <script>
-    const DRILLS = [
-      // 羅拉老師 8 題
+    const MASTER_UNITS = [
       {
-        id: "h1", src: "laura", badge: "羅拉老師 · 分詞形容詞",
-        q: "1. The seminar on global market trends was so _______ that several attendees struggled to stay awake.",
+        id: "m1", group: "top", rank: "🥇 TOP 1 重複王 · 分詞形容詞",
+        q: "1. The seminar on global market trends was so _______ that several attendees struggled to stay awake during the second half.",
         opts: ["A. bore", "B. bored", "C. boring", "D. boredom"],
         ans: 2,
-        hint: "看主詞 The seminar（研討會）是「製造無聊的機器（製造者）」還是「覺得無聊的受害者」？別被後面的過去式 struggled 騙了！",
-        exp: "主詞 seminar 是發出無聊電波的「製造者 (Generator)」，因此必選 (C) boring。"
+        whatTests: "考「情緒分詞當形容詞（-ing vs -ed）」＋心理陷阱（後半句過去式 struggled 容易騙你選 -ed）。",
+        howToSolve: "1️⃣ 找主詞：這句的主詞是 <b>The seminar（研討會）</b>，不是後面的 attendees。<br>2️⃣ 套用羅拉老師「<b>製造者 vs 受害者</b>」心法：研討會是散發無聊電波的<b>製造者 (Generator)</b> → 必選 <b>-ing (C. boring)</b>！",
+        studyNotes: `
+          • <b>製造者 (-ing)</b>：主動發出、令人感到…（<code>a boring seminar</code>、<code>an exciting launch</code>、<code>rising costs</code>）。<br>
+          • <b>受害者 (-ed)</b>：被動承受、感到…（<code>bored audience</code>、<code>satisfied customers</code>、<code>the stolen wallet</code>、<code>attached file</code>）。<br>
+          • <b>考場必防</b>：不要看後面動詞是過去式（<code>struggled</code>）就反射選 <code>-ed</code>，時態與詞性本質是兩回事！
+        `,
+        internalLink: { label: "📘 複習 U1 第 5 章分詞", href: "grammar.html#ch5" },
+        ytLinks: [
+          { label: "羅拉老師：分詞 vs 分詞構句 10 題", url: "https://youtu.be/jSw7hAXnfds" }
+        ]
       },
       {
-        id: "h2", src: "laura", badge: "羅拉老師 · 分詞構句",
-        q: "2. _______ carefully through the financial reports, Mr. Harrison noticed a discrepancy in the Q3 budget.",
-        opts: ["A. Review", "B. Reviewed", "C. Reviewing", "D. To review"],
-        ans: 2,
-        hint: "句首空格別選原形動詞！直接跳過去看逗號後的真正主詞 Mr. Harrison 是主動還是被動審閱報告？",
-        exp: "Mr. Harrison 是主動審閱報告的人（製造者），且與 noticed 同時發生，選現在分詞 (C) Reviewing。"
-      },
-      {
-        id: "h3", src: "laura", badge: "羅拉老師 · 隱形斗篷被動",
-        q: "3. _______ by the sudden surge in online orders, the logistics team had to work overtime all weekend.",
+        id: "m2", group: "top", rank: "🥇 TOP 1 重複王 · 分詞構句＆獨立分詞構句",
+        q: "2. _______ by the sudden surge in online orders, the logistics team had to work overtime all weekend.",
         opts: ["A. Overwhelm", "B. Overwhelming", "C. Overwhelmed", "D. Having overwhelmed"],
         ans: 2,
-        hint: "雖然逗號後是人（logistics team），但空格後面緊跟著大訊號「by」！團隊是被訂單淹沒的受害者。",
-        exp: "物流團隊是「被訂單淹沒（受害者）」，原句為 (Being) Overwhelmed by...，省略 Being 選 (C) Overwhelmed。"
+        whatTests: "考「分詞構句（省略連接詞、主詞與 Being）」＋「看到人是主詞就盲選 -ing」的超高頻陷阱！",
+        howToSolve: "1️⃣ 看到句首空格，<b>絕對別誤當祈使句選原形動詞 (A)</b>！<br>2️⃣ 跳過空格看逗號後真正主詞：<code>the logistics team</code>（物流團隊）。<br>3️⃣ 空格後面緊跟大訊號 <b>by</b> → 團隊是「被訂單淹沒（受害者）」，原句為 <code>(Being) Overwhelmed by...</code>，選 <b>(C) Overwhelmed</b>。",
+        studyNotes: `
+          • <b>分詞決策樹（兩步秒殺）</b>：<br>
+            &nbsp;&nbsp;Step 1：是不及物動詞（<code>arrive / happen / return / await</code>）？→ 無被動，<b>直接選 -ing</b>（<code>Arriving at the airport, I...</code>）。<br>
+            &nbsp;&nbsp;Step 2：是及物動詞？看空格後面有沒有<b>受詞（名詞）</b>：有受詞 → 主動 <b>-ing</b>（<code>Reviewing the reports, Mr. Harrison...</code>）；沒受詞（接 <code>by / in / on</code>）→ 被動 <b>-ed</b>（<code>Built in the 18th century, the castle...</code>）。<br>
+          • <b>獨立分詞構句（萊特教室進階考點）</b>：如果前後兩句主詞不同，前句主詞不能省略，直接保留形成「名詞 + V-ing/V-ed」（例：<code><b>Weather permitting</b>, the outdoor event will proceed.</code> 天氣允許的話…）。
+        `,
+        internalLink: { label: "📘 複習 U1 第 5 章分詞", href: "grammar.html#ch5" },
+        ytLinks: [
+          { label: "Ricky：分詞構句神速解題直播", url: "https://www.youtube.com/live/aYkZwpNHua8" },
+          { label: "萊特教室：分詞＆獨立分詞構句", url: "https://youtu.be/LDEfqxh2kFc" },
+          { label: "羅拉老師：分詞構句陷阱", url: "https://youtu.be/jSw7hAXnfds" }
+        ]
       },
       {
-        id: "h4", src: "laura", badge: "羅拉老師 · 詞性偽裝陷阱",
-        q: "4. Due to the fluctuating _______ of raw materials, the manufacturer had to adjust its product pricing.",
-        opts: ["A. cost", "B. costs", "C. costly", "D. costed"],
-        ans: 1,
-        hint: "看到 the fluctuating ___ of...，別把 fluctuating 當動詞！前面有冠詞 the，它只是形容詞，空格要填名詞！",
-        exp: "the + 形容詞 (fluctuating 波動的) + 名詞 + of，成本在多益商業語境常用複數 (B) costs。"
+        id: "m3", group: "top", rank: "🥈 TOP 2 重複王 · 動詞 12 時態＆By the time",
+        q: "3. By the time the new distribution hub opens next October, the logistics team _______ cross-border routes for nearly 18 months.",
+        opts: ["A. operated", "B. had operated", "C. will have been operating", "D. has operated"],
+        ans: 2,
+        whatTests: "考多益時態大魔王「By the time 雙完成式公式」＋「時間副詞子句用現在式代替未來式」。",
+        howToSolve: "1️⃣ 看到關鍵字 <b>By the time</b>（等到…的時候），先看它後面的動詞時態：<code>opens</code>（現在式，表未來時間 next October）。<br>2️⃣ 套用 Chris 老師黃金公式：<code>By the time + 現在式</code> → 主句必配<b>未來完成式 / 未來完成進行式</b>，秒選 <b>(C) will have been operating</b>！",
+        studyNotes: `
+          • <b>By the time 必背雙公式</b>：<br>
+            &nbsp;&nbsp;① <code>By the time + 過去式</code> → 主句配 <b>過去完成式 (had + p.p.)</b><br>
+            &nbsp;&nbsp;② <code>By the time + 現在式</code> → 主句配 <b>未來完成式 (will have + p.p. / will have been V-ing)</b><br>
+          • <b>其他 3 大必抓時間線</b>：<br>
+            &nbsp;&nbsp;① <code>since + 過去點</code> / <code>for + 一段時間</code> / <code>over the past 5 years</code> → <b>現在完成式 (have/has + p.p.)</b><br>
+            &nbsp;&nbsp;② <code>when / if / before / after / once / as soon as</code> 子句內表未來 → 用<b>現在簡單式</b>代替 <code>will</code>！<br>
+            &nbsp;&nbsp;③ <code>yesterday / last quarter / in 2022 / previously</code> → <b>過去簡單式</b>。
+        `,
+        internalLink: { label: "📘 複習 U1 第 2 章動詞時態", href: "grammar.html#ch2" },
+        ytLinks: [
+          { label: "Ricky：閱讀動詞時態秒殺密技", url: "https://youtu.be/i8PO953Q0xk" },
+          { label: "English 1314：12 時態全攻略", url: "https://youtu.be/F5kjF0GNffU" },
+          { label: "Chris 老師：11/29 考猜原題", url: "https://youtu.be/ihylRNDX6VQ" }
+        ]
       },
       {
-        id: "h5", src: "laura", badge: "羅拉老師 · 數引擎法",
-        q: "5. The shipment was delayed _______ unexpected maintenance issues at the regional warehouse.",
-        opts: ["A. because", "B. because of", "C. although", "D. while"],
-        ans: 1,
-        hint: "先數引擎！空格後面 unexpected maintenance issues... 看起來很長，但裡面有動詞嗎？",
-        exp: "空格後全是名詞片語（0 個動詞引擎），不能用鎖鏈連接詞 because，必須用磁鐵介系詞 (B) because of。"
-      },
-      {
-        id: "h6", src: "laura", badge: "羅拉老師 · 灰姑娘 vs 阿甘",
-        q: "6. The marketing director will review the annual budget _______ the end of this week.",
-        opts: ["A. until", "B. by", "C. while", "D. since"],
-        ans: 1,
-        hint: "主管是「在週末這條紅線前完成審閱（灰姑娘）」，還是「不吃不喝連續審閱到週末（阿甘）」？",
-        exp: "表示在某個截止點前完成動作，必選 (B) by（灰姑娘午夜紅線）。"
-      },
-      {
-        id: "h7", src: "laura", badge: "羅拉老師 · 冒牌連接詞",
-        q: "7. Employees are required to wear safety gear _______ they are working in the manufacturing plant.",
+        id: "m4", group: "top", rank: "🥉 TOP 3 重複王 · 介系詞 vs 連接詞（數引擎法）",
+        q: "4. Employees are required to wear safety gear _______ they are working in the manufacturing plant.",
         opts: ["A. however", "B. therefore", "C. meanwhile", "D. whenever"],
         ans: 3,
-        hint: "整句有 2 個動詞引擎（are required 與 are working），需要真正的「鎖鏈連接詞」！誰只是冒牌副詞？",
-        exp: "however / therefore / meanwhile 全是轉折「副詞」，無法連接兩個子句！只有 (D) whenever 是真正的連接詞。"
+        whatTests: "考「冒牌連接詞（轉折副詞）」陷阱！中文翻起來都順，但只有真正的連接詞才能接兩個動詞。",
+        howToSolve: "1️⃣ 啟動羅拉老師「<b>數引擎法</b>」：前句有 <code>are required</code>（引擎 1），後句有 <code>are working</code>（引擎 2）。<br>2️⃣ 2 個引擎一定要用「<b>鎖鏈（連接詞）</b>」勾起來！<code>however / therefore / meanwhile</code> 全是沒有連接功能的<b>副詞</b>（刪掉！），唯一真連接詞選 <b>(D) whenever</b>。",
+        studyNotes: `
+          • <b>鎖鏈（連接詞＋S+V） vs 磁鐵（介系詞＋N/V-ing）雙胞胎對照</b>：<br>
+            &nbsp;&nbsp;• 因為：<code>because / since / now that</code>（連接詞） vs <code>because of / due to / given</code>（介系詞）<br>
+            &nbsp;&nbsp;• 雖然：<code>although / even though</code>（連接詞） vs <code>despite / in spite of</code>（介系詞，❌絕不寫 despite of）<br>
+            &nbsp;&nbsp;• 只要/如果：<code>provided that / if / unless</code>（連接詞） vs <code>in case of</code>（介系詞）<br>
+          • <b>冒牌連接詞黑名單（它們是副詞，絕不能直接接兩個句子！）</b>：<code>however / therefore / nevertheless / moreover / furthermore / meanwhile / otherwise</code>。
+        `,
+        internalLink: { label: "📘 複習 U1 第 6 章連接詞 vs 介系詞", href: "grammar.html#ch6" },
+        ytLinks: [
+          { label: "羅拉老師：介係詞 vs 連接詞 10 題", url: "https://youtu.be/fwZjcluZoBc" },
+          { label: "Ricky：10 個介系詞常犯錯誤", url: "https://youtu.be/mYMKShRlQEg" }
+        ]
       },
       {
-        id: "h8", src: "laura", badge: "羅拉老師 · 偽裝連接詞",
-        q: "8. _______ you submit the completed application form by Friday, your loan will be processed next week.",
-        opts: ["A. Despite", "B. During", "C. Provided that", "D. Because of"],
-        ans: 2,
-        hint: "空格後有主詞 you + 動詞 submit（有引擎！），先刪掉所有介系詞，找出偽裝成過去分詞的「只要/如果」！",
-        exp: "Provided that（＝ if / as long as，只要）是標準條件連接詞，後接完整子句，選 (C)。"
+        id: "m5", group: "top", rank: "🥉 TOP 3 重複王 · while 五大用法＆rather than",
+        q: "5. To stay competitive, the management decided to upgrade existing equipment _______ purchase brand-new machines.",
+        opts: ["A. instead of", "B. rather than", "C. despite", "D. while"],
+        ans: 1,
+        whatTests: "考 Ricky 老師必考專題「rather than（前後平行對稱）vs instead of（介系詞只能接 N/V-ing）」！",
+        howToSolve: "1️⃣ 看空格後面是原形動詞 <code>purchase</code>（對稱前面的 <code>upgrade</code>）。<br>2️⃣ <code>instead of</code> 和 <code>despite</code> 都是介系詞，後面只能接名詞或 V-ing（若要選 instead of，後面得改成 purchasing）；只有 <b>(B) rather than</b> 可以對稱連接兩個原形動詞！",
+        studyNotes: `
+          • <b>rather than 必考平行對稱</b>：前後詞性完全一致！<code>to V rather than (to) V</code>、<code>V-ing rather than V-ing</code>、<code>Adj rather than Adj</code>、<code>N rather than N</code>。<br>
+          • <b>while 五大必考用法（Ricky 專題精華）</b>：<br>
+            &nbsp;&nbsp;① <b>當…期間</b>（常配進行式）：<code>while Mr. Davis is attending the conference</code><br>
+            &nbsp;&nbsp;② <b>然而（強烈對比）</b>：<code>Branch A grew 10%, while Branch B declined.</code><br>
+            &nbsp;&nbsp;③ <b>雖然（＝ although，常放句首！）</b>：<code>While the new system is costly, it saves time.</code><br>
+            &nbsp;&nbsp;④ <b>名詞「一會兒」</b>：<code>for a while / once in a while</code><br>
+            &nbsp;&nbsp;⚠️ 注意：<code>while</code> 當連接詞時後面要有 <code>S+V</code>（或分詞省略 <code>while working</code>）；後面只有純名詞片語（如 <code>the meeting</code>）要改用介系詞 <b>during</b>！
+        `,
+        internalLink: { label: "🃏 看 U2 易混淆字對決", href: "vocab.html" },
+        ytLinks: [
+          { label: "Ricky：rather than 五組用法", url: "https://youtu.be/VIXm5qr9TNU" },
+          { label: "Ricky：while 五大用法與 although", url: "https://youtu.be/aVNTxKTg_oY" }
+        ]
       },
-
-      // Chris 老師 8 題
       {
-        id: "h9", src: "chris", badge: "Chris 老師 · 省略 if 倒裝",
-        q: "9. _______ the system allowed the software update to install properly, the IT team would not have experienced a backlog.",
+        id: "m6", group: "top", rank: "🥉 TOP 3 重複王 · 時間物理：by vs until",
+        q: "6. The marketing director must review and approve the annual budget _______ the end of this week.",
+        opts: ["A. until", "B. by", "C. while", "D. during"],
+        ans: 1,
+        whatTests: "考商務英文最容易寫錯的時間介系詞對決：by（截止點）vs until（持續狀態）。",
+        howToSolve: "1️⃣ 看動詞動作性質：<code>review and approve</code>（審閱並核准）是要在週末前「<b>完成一次</b>」的動作，不是不吃不喝連續核准到週末！<br>2️⃣ 套用「<b>灰姑娘午夜紅線</b>」→ 選 <b>(B) by</b>。",
+        studyNotes: `
+          • <b>by（灰姑娘的午夜紅線）</b>：表示「<b>不晚於…、在某個截止點前完成</b>」，搭配瞬間完成動詞（<code>submit / finish / arrive / approve / pay by Friday</code>）。<br>
+          • <b>until（阿甘持續跑直到撞牆才停）</b>：表示「<b>動作或狀態一直持續到某個時間點才停止</b>」，搭配持續性動詞（<code>work overnight until updates are installed</code>、<code>stay in the office until 7 PM</code>、<code>wait until Monday</code>）。<br>
+          • <b>through（尚老師多益 E 必考！）</b>：除了「穿越」，接日期表示「<b>直到（含當天）</b>」＝ until（<code>accept bids through August 1</code>）。
+        `,
+        internalLink: { label: "📘 複習 U1 第 6 章", href: "grammar.html#ch6" },
+        ytLinks: [
+          { label: "羅拉老師：灰姑娘 by vs 阿甘 until", url: "https://youtu.be/fwZjcluZoBc" },
+          { label: "Ricky：10 個介系詞常犯錯誤", url: "https://youtu.be/mYMKShRlQEg" }
+        ]
+      },
+      {
+        id: "m7", group: "adv", rank: "🏅 TOP 4 · 假設語氣＆省略 if 倒裝",
+        q: "7. _______ the system allowed the software update to install properly, the IT department would not have experienced such a massive backlog.",
         opts: ["A. Should", "B. Were", "C. Had", "D. If"],
         ans: 2,
-        hint: "抓關鍵字！後半句是「would not have + p.p.」（與過去事實相反），且句首省略了 if，倒裝三大天王選誰？",
-        exp: "與過去相反的假設語氣為 If S had + p.p., S would have + p.p.，省略 if 倒裝把 (C) Had 搬到句首！"
+        whatTests: "考 750+ 金色證書門檻題：「與過去事實相反的假設語氣」＋「省略 if 倒裝三大天王」。",
+        howToSolve: "1️⃣ 先抓後句關鍵字：<code>would (not) have experienced</code>（would have + p.p. ＝ 與過去事實相反！）。<br>2️⃣ 與過去相反的前句原形是 <code>If the system <b>had</b> allowed...</code>。<br>3️⃣ 題目沒給 <code>had</code>，所以不能選 (D) If（選 If 會變過去式 allowed，時態配不起來！），必須省略 if 把 <b>(C) Had</b> 倒裝到句首！",
+        studyNotes: `
+          • <b>假設語氣 5 秒秒殺公式（看主句助動詞反推！）</b>：<br>
+            &nbsp;&nbsp;① 與現在相反：<code>If S + V-ed / were, S + would / could + 原形 V</code><br>
+            &nbsp;&nbsp;② 與過去相反：<code>If S + had + p.p., S + would / could + have + p.p.</code><br>
+          • <b>省略 if 倒裝三大天王（只能用這三個字！）</b>：<br>
+            &nbsp;&nbsp;• <b>Should</b> + S + 原形 V（商業信件最常見：<code>Should you have any questions, please call us.</code>）<br>
+            &nbsp;&nbsp;• <b>Had</b> + S + p.p.（<code>Had the board been informed earlier, they would have paused...</code>）<br>
+            &nbsp;&nbsp;• <b>Were</b> + S + to V / 補語（<code>Were I in charge, I would...</code>）
+        `,
+        internalLink: { label: "📘 複習 U1 第 8 章假設語氣", href: "grammar.html#ch8" },
+        ytLinks: [
+          { label: "Ricky：5 秒神速解題 假設語氣篇", url: "https://youtu.be/KfxSBu6_b30" },
+          { label: "Chris 老師：10/18 考猜倒裝詳解", url: "https://youtu.be/uCrsu4PvHkk" }
+        ]
       },
       {
-        id: "h10", src: "chris", badge: "Chris 老師 · 固定介系詞搭配",
+        id: "m8", group: "adv", rank: "🏅 進階必考 · 否定副詞倒裝（Not until / Seldom）",
+        q: "8. Not until the board of directors reviewed the final Q3 earnings report _______ the true extent of the fiscal deficit.",
+        opts: ["A. they realized", "B. did they realize", "C. have they realize", "D. were they realize"],
+        ans: 1,
+        whatTests: "考「否定副詞放句首引起主句倒裝」＋「助動詞搭配原形動詞」的雙重檢驗。",
+        howToSolve: "1️⃣ 句首看到否定副詞 <b>Not until</b> → 後面的主要子句<b>必須倒裝（助動詞＋主詞＋動詞）</b>，直接刪 (A)。<br>2️⃣ 看動詞 <code>realize</code> 是<b>原形動詞</b>：<code>have</code> 後要接 p.p.、<code>were</code> 後要接 -ing/-ed，只有助動詞 <code>do/does/did</code> 後面接原形！故選 <b>(B) did they realize</b>。",
+        studyNotes: `
+          • <b>常見句首必倒裝否定副詞</b>：<code>Not until / Seldom / Rarely / Never / Hardly / Little / Only if / Only after / Not only</code>。<br>
+          • <b>Chris 老師動詞搭配鐵律（背起來受用一生）</b>：<br>
+            &nbsp;&nbsp;• <code>do / does / did</code> ＋ <b>原形動詞</b><br>
+            &nbsp;&nbsp;• <code>have / has / had</code> ＋ <b>過去分詞 (p.p.)</b><br>
+            &nbsp;&nbsp;• <code>be 動詞 (is/are/was/were)</code> ＋ <b>V-ing（主動）或 V-ed（被動）</b>
+        `,
+        internalLink: { label: "📘 複習 U1 文法", href: "grammar.html#ch8" },
+        ytLinks: [
+          { label: "Chris 老師：6/28 考猜 Not until 詳解", url: "https://youtu.be/lcv1PaRAbHo" },
+          { label: "Chris 老師：9/20 考猜 Seldom 倒裝", url: "https://youtu.be/lieeSKwSqt8" }
+        ]
+      },
+      {
+        id: "m9", group: "adv", rank: "🏅 大魔王 · 關代簡化＆刪介系詞去雜訊",
+        q: "9. The pharmaceutical firm pushed forward with the clinical trials _______ the underlying concerns raised by the independent safety panel.",
+        opts: ["A. even though", "B. unless", "C. regardless of", "D. whereas"],
+        ans: 2,
+        whatTests: "考 850+ 大魔王：把省略了 <code>(which were)</code> 的過去分詞 <code>raised</code> 誤認為主要動詞，因而錯選連接詞！",
+        howToSolve: "1️⃣ 看 <code>the underlying concerns raised by...</code>：擔憂（concerns）不會自己提出，它是「被安全小組提出的」＝ <code>concerns <b>(which were)</b> raised by...</code>！<br>2️⃣ 所以 <code>raised</code> 不是主要動詞，整串只是<b>名詞片語</b>！把連接詞 (A)(B)(D) 全部刪掉，唯一介系詞選 <b>(C) regardless of（不管、不論）</b>。",
+        studyNotes: `
+          • <b>Chris 老師「刪介系詞片語去雜訊法」</b>：遇到超長主詞，把 <code>in / on / at / of / with / by / from / over</code> 開頭的片語通通劃掉，真正主詞與動詞立刻現形！<br>
+            &nbsp;&nbsp;例：<code>The revised strategy <s>(which was) devised by the team</s> <s>over the weekend</s> <b>shifted</b> the demographic.</code><br>
+          • <b>關代 3 大必記規則</b>：① 逗號後面<b>絕不可用 that</b>；② 空格後緊接名詞（表「…的」）用 <b>whose</b>（<code>Ms. O'Connor, whose dedication helped...</code>）；③ 商業英文 <b>panel</b> 指「專家小組／委員會」，不是螢幕面板！
+        `,
+        internalLink: { label: "📘 複習 U1 第 7 章關係代名詞", href: "grammar.html#ch7" },
+        ytLinks: [
+          { label: "Chris 老師：6/28 關代簡化詳解", url: "https://youtu.be/lcv1PaRAbHo" },
+          { label: "Chris 老師：10/18 whose 與逗號禁 that", url: "https://youtu.be/uCrsu4PvHkk" }
+        ]
+      },
+      {
+        id: "m10", group: "adv", rank: "🏅 必考搭配 · 固定介系詞＆情侶檔連接詞",
         q: "10. The internal audit revealed that the branch office did not fully _______ to the standardized accounting practices.",
         opts: ["A. comply", "B. conform", "C. coincide", "D. satisfy"],
         ans: 1,
-        hint: "四個選項都是原形動詞，重點在空格後面的介系詞「to」！誰配 to、誰配 with、誰不加介系詞？",
-        exp: "固定搭配：conform to（遵守）＝ comply with；coincide with（巧合重疊）；satisfy 為及物動詞不加 to。故選 (B) conform。"
+        whatTests: "考「意思幾乎一樣，但背後搭配介系詞不同」的單字搭配陷阱！",
+        howToSolve: "1️⃣ 四個選項都是原形動詞，立刻盯緊空格後面那個紅字介系詞 <b>to</b>！<br>2️⃣ <code>conform <b>to</b></code>（遵守）、<code>comply <b>with</b></code>（遵守）、<code>coincide <b>with</b></code>（巧合重疊）、<code>satisfy + N</code>（直接接受詞不加介系詞）。唯一配 to 的是 <b>(B) conform</b>！",
+        studyNotes: `
+          • <b>多益必背 4 組「對等連接詞情侶檔」</b>（看到前半秒選後半！）：<br>
+            &nbsp;&nbsp;• <code>not only A <b>but also</b> B</code>（不僅 A 而且 B）<br>
+            &nbsp;&nbsp;• <code>both A <b>and</b> B</code>（A 和 B 兩者皆是）<br>
+            &nbsp;&nbsp;• <code>either A <b>or</b> B</code>（不是 A 就是 B）<br>
+            &nbsp;&nbsp;• <code>neither A <b>nor</b> B</code>（既非 A 也非 B）<br>
+          • <b>介系詞 to＋V-ing 陷阱複習</b>：<code>look forward to / be dedicated to / be committed to / object to / contribute to</code> 後面全部接 <b>V-ing</b>！
+        `,
+        internalLink: { label: "🃏 複習 U2 46 組易混淆字", href: "vocab.html" },
+        ytLinks: [
+          { label: "Chris 老師：conform to vs comply with", url: "https://youtu.be/lcv1PaRAbHo" },
+          { label: "Ricky：多益高分 7 個必懂文法", url: "https://youtu.be/Os3eFKisucw" }
+        ]
       },
       {
-        id: "h11", src: "chris", badge: "Chris 老師 · 否定副詞倒裝",
-        q: "11. Not until the board reviewed the Q3 earnings report _______ the true extent of the fiscal deficit.",
-        opts: ["A. they realized", "B. did they realize", "C. have they realize", "D. were they realize"],
+        id: "m11", group: "adv", rank: "🏅 TOP 5 · 詞性 3 秒題＆偽裝陷阱",
+        q: "11. Due to the fluctuating _______ of raw materials, the manufacturer had to adjust its product pricing.",
+        opts: ["A. cost", "B. costs", "C. costly", "D. costed"],
         ans: 1,
-        hint: "句首出現否定副詞 Not until，主句必倒裝（助動詞 + 主詞 + 原形動詞）！且 realize 是原形，不能配 have 或 were！",
-        exp: "Not until 放句首引起倒裝，搭配原形動詞 realize 的助動詞為 did，故選 (B) did they realize。"
+        whatTests: "考「-ing 詞性偽裝陷阱」＋「3 秒詞類題黃金位置」！（尚老師強調：詞類題 3 秒內必殺，省時間給 Part 7！）",
+        howToSolve: "1️⃣ 不要看到 <code>fluctuating</code>（-ing）就以為它是動詞！往左看一格，前面有冠詞 <b>the</b>！<br>2️⃣ 結構是 <code>the + 形容詞 (fluctuating 波動的) + [名詞] + of</code>。<br>3️⃣ 商業語境指原物料各項成本用複數名詞，選 <b>(B) costs</b>（注意 <code>costly</code> 是形容詞「昂貴的」，不是副詞！）。",
+        studyNotes: `
+          • <b>尚老師 3 秒詞類題作答法</b>：先看選項 → 發現是同字根不同字尾（如 <code>predict / predictable / predictably / predicted</code>）→ <b>根本不看整句</b>，只看空格前後兩格秒選！<br>
+          • <b>最常考 4 個黃金位置</b>：<br>
+            &nbsp;&nbsp;① <code>the / 所有格 / 介系詞 + [名詞]</code>（有正宗名詞時，不選動名詞 V-ing！）<br>
+            &nbsp;&nbsp;② <code>a/the + [形容詞] + 名詞</code><br>
+            &nbsp;&nbsp;③ <code>助動詞 / be動詞 + [副詞 -ly] + 動詞 / 形容詞</code><br>
+            &nbsp;&nbsp;④ <b>-ly 假副詞真形容詞</b>：<code>timely / costly / friendly / daily / weekly / quarterly</code>。
+        `,
+        internalLink: { label: "🧩 進 U8 字根字尾 3 秒辨詞性", href: "roots.html#sec-suffixes" },
+        ytLinks: [
+          { label: "尚老師：predict 10 秒詞類實戰", url: "https://youtu.be/gBYpv-MeanA" },
+          { label: "Ricky：10 題秒解 Part 1", url: "https://youtu.be/AI7LEFYBv5A" }
+        ]
       },
       {
-        id: "h12", src: "chris", badge: "Chris 老師 · 關代簡化大魔王",
-        q: "12. The pharmaceutical firm pushed forward with the clinical trials _______ the underlying concerns raised by the safety panel.",
-        opts: ["A. even though", "B. unless", "C. regardless of", "D. whereas"],
-        ans: 2,
-        hint: "超級陷阱！concerns 後面的 raised 是第二個主要動詞，還是「(which were) raised」簡化來的形容詞？",
-        exp: "擔憂是被專家小組 (panel) 提出的，raised 是省略 which were 的被動分詞，整串只是名詞片語！必須選介系詞 (C) regardless of（不管、不論）。"
-      },
-      {
-        id: "h13", src: "chris", badge: "Chris 老師 · By the time 公式",
-        q: "13. By the time the new distribution hub opens next October, the logistics team _______ cross-border routes for 18 months.",
-        opts: ["A. operated", "B. had operated", "C. will have been operating", "D. has operated"],
-        ans: 2,
-        hint: "看到 By the time + 現在式 opens（表未來時間 next October），主句必配哪一種完成式？",
-        exp: "By the time + 現在式 → 主句必配「未來完成式 / 未來完成進行式」，故選 (C) will have been operating。"
-      },
-      {
-        id: "h14", src: "chris", badge: "Chris 老師 · 刪介系詞去雜訊",
-        q: "14. The revised marketing strategy _______ by the creative team over the weekend successfully shifted the brand's target demographic.",
-        opts: ["A. devise", "B. devising", "C. devised", "D. device"],
-        ans: 2,
-        hint: "先刪掉 by the creative team 和 over the weekend！真正動詞是後面的 shifted，策略是「被制定」的，且小心 device (名詞) vs devise (動詞)！",
-        exp: "策略是「被創意團隊制定 (which was devised)」，選過去分詞 (C) devised。(D) device 是名詞「裝置」。"
-      },
-      {
-        id: "h15", src: "chris", badge: "Chris 老師 · 逗號後禁 that 與 whose",
-        q: "15. The regional director appointed Ms. O'Connor, _______ dedication and leadership helped the firm achieve record sales.",
-        opts: ["A. whose", "B. that", "C. whom", "D. which"],
-        ans: 0,
-        hint: "逗號後面先秒刪 that！再看空格後是名詞 dedication and leadership（她的奉獻與領導力）！",
-        exp: "表達「她的奉獻與領導力（所有格關係）」必選 (A) whose；逗號後不可用 that，whom 後面不能直接當所有格修飾名詞。"
-      },
-      {
-        id: "h16", src: "chris", badge: "Chris 老師 · 情侶檔對等連接詞",
-        q: "16. The marketing campaign proved to be _______ a financial success but also a powerful driver of brand loyalty.",
-        opts: ["A. both", "B. neither", "C. not only", "D. either"],
-        ans: 2,
-        hint: "看到後面的情侶檔關鍵字「but also」，直接秒選它的另一半！",
-        exp: "固定成對連接詞：not only A but also B（不僅 A 而且 B），故選 (C)。both 配 and、either 配 or、neither 配 nor。"
+        id: "m12", group: "adv", rank: "🏅 TOP 6 · Part 7 最後 25 題多篇閱讀策略",
+        q: "12. 考場實戰策略題：多益閱讀共有 100 題（限時 75 分鐘），為了避免最後 25 題雙篇／三篇閱讀寫不完，尚老師最建議的作答順序是？",
+        opts: [
+          "A. 從 101 題一路慢慢精讀到 200 題，每句都翻成中文",
+          "B. 先寫 101–146（軟柿子）→ 再寫 176–200（多篇閱讀）→ 最後 175 倒寫回 147",
+          "C. 先花 40 分鐘把 Part 5 與 Part 6 全部檢查三遍",
+          "D. 看完整篇文章再回頭看題目與選項"
+        ],
+        ans: 1,
+        whatTests: "考多益閱讀 75 分鐘時間分配與 Part 7 解題節奏（很多國中程度考生不是不會，而是寫不完！）。",
+        howToSolve: "1️⃣ Part 5（10–12 分鐘）＋ Part 6（<b>8 分鐘內</b>）先拿基本分。<br>2️⃣ 趁大腦最清醒時，<b>直接跳去寫 176–200 多篇閱讀</b>（因為需要跨 2–3 篇整合資訊，頭暈時寫不動）。<br>3️⃣ 最後從 <b>175 倒著寫回 147</b>，文章越寫越短，享受「倒吃甘蔗」的感覺！選 <b>(B)</b>。",
+        studyNotes: `
+          • <b>Part 7 四大保命鐵律（尚老師官方講義精華）</b>：<br>
+            &nbsp;&nbsp;1. <b>只先看題目（不先看選項）</b>，抓出題幹在問什麼。<br>
+            &nbsp;&nbsp;2. <b>邊看邊答</b>：每看完一個段落，立刻對照題目能答就先寫，絕不看完整篇才找答案！<br>
+            &nbsp;&nbsp;3. <b>專有名詞取代號</b>：複雜人名／公司名直接心裡念成「A 小姐、H 公司、B 城市」，不浪費腦力拼讀。<br>
+            &nbsp;&nbsp;4. <b>防換字陷阱</b>：正解 80% 會用「同義字換句話說」（如 <code>freezes and shuts down</code> → <code>stops responding and closes</code>），看到跟原文一模一樣的關鍵字反而要小心！
+        `,
+        internalLink: { label: "📝 去 U3 模擬試題練 Part 7", href: "mock.html" },
+        ytLinks: [
+          { label: "尚老師：最後 25 題多篇閱讀這樣解！", url: "https://youtu.be/zU4kRSVCKAQ" },
+          { label: "練練英文耳朵：衝破 750 必備 30 字", url: "https://youtu.be/H37sBO09zec" },
+          { label: "單字耳機：商英 350 單聽力跟讀", url: "https://youtu.be/BT5UziG1iD4" }
+        ]
       }
     ];
 
     document.addEventListener("DOMContentLoaded", () => {
       const S = window.TOEICStore;
-      let doneMap = S.get("hacks_done", {});
-      let activeFilter = "all";
+      let doneMap = S.get("hacks_v2_done", {});
+      let openGuides = {};
+      let filterGroup = "all";
+      let allExpanded = false;
 
       function updateProg() {
-        const cnt = DRILLS.filter(d => doneMap[d.id] !== undefined).length;
-        document.getElementById("h-prog-text").textContent = `${cnt} / ${DRILLS.length} 題`;
-        document.getElementById("h-prog-fill").style.width = Math.round((cnt / DRILLS.length) * 100) + "%";
+        const cnt = MASTER_UNITS.filter(u => doneMap[u.id] !== undefined).length;
+        document.getElementById("h-prog-text").textContent = `${cnt} / ${MASTER_UNITS.length} 考點`;
+        document.getElementById("h-prog-fill").style.width = Math.round((cnt / MASTER_UNITS.length) * 100) + "%";
       }
 
-      function renderDrills() {
-        const list = document.getElementById("drill-list");
-        const items = activeFilter === "all" ? DRILLS : DRILLS.filter(d => d.src === activeFilter);
-        list.innerHTML = items.map(d => {
-          const picked = doneMap[d.id];
+      function renderStage() {
+        const list = filterGroup === "all" ? MASTER_UNITS : MASTER_UNITS.filter(u => u.group === filterGroup);
+        const stage = document.getElementById("master-stage");
+        stage.innerHTML = list.map(u => {
+          const picked = doneMap[u.id];
           const answered = picked !== undefined;
-          const isOk = picked === d.ans;
+          const isOk = picked === u.ans;
+          const showGuide = allExpanded || answered || Boolean(openGuides[u.id]);
+
+          const ytBtns = (u.ytLinks || []).map(v =>
+            `<a class="btn sm" href="${v.url}" target="_blank" rel="noopener">📺 ${v.label} ↗</a>`
+          ).join("");
+
           return `
-            <div class="quiz-box" data-did="${d.id}">
+            <article class="master-card" id="${u.id}">
               <div class="meta" style="margin-bottom:8px">
-                <span class="wk">${d.badge}</span>
-                <button class="btn sm" data-toggle-hint="${d.id}">💡 看技巧提醒</button>
+                <span class="wk">${u.rank}</span>
+                <button class="btn sm" data-toggle-guide="${u.id}">${showGuide ? "🙈 收合複習講義" : "📖 直接看心法講義"}</button>
               </div>
-              <div class="note warn" id="hint-${d.id}" style="display:none;margin:0 0 10px;padding:9px 12px;font-size:.86rem">
-                <b>🔍 解題雷達提示：</b>${d.hint}
-              </div>
-              <div class="quiz-q">${d.q}</div>
+              <div class="quiz-q">${u.q}</div>
               <div class="quiz-opts">
-                ${d.opts.map((o, oi) => {
+                ${u.opts.map((o, oi) => {
                   let cls = "quiz-opt";
                   if (answered) {
-                    if (oi === d.ans) cls += " correct";
+                    if (oi === u.ans) cls += " correct";
                     else if (oi === picked) cls += " wrong";
                   }
-                  return `<button class="${cls}" data-pick-d="${d.id}" data-oi="${oi}">${o}</button>`;
+                  return `<button class="${cls}" data-pick-m="${u.id}" data-oi="${oi}">${o}</button>`;
                 }).join("")}
               </div>
-              <div class="quiz-exp ${answered ? "show" : ""} ${answered && !isOk ? "wrong-exp" : ""}">
-                <b>${isOk ? "✅ 秒殺成功！" : "❌ 掉進陷阱啦，看名師拆解："}</b>${d.exp}
+
+              <div class="master-guide ${showGuide ? "open" : ""}" style="${answered ? (isOk ? "border-left-color:var(--ok)" : "border-left-color:var(--danger)") : ""}">
+                ${answered ? `<div style="font-weight:800;margin-bottom:8px;color:${isOk ? "var(--ok)" : "var(--danger)"}">${isOk ? "✅ 秒殺成功！再看一次完整心法加深印象：" : "❌ 掉進陷阱啦！這正是記憶最深的時候，快看拆解："}</div>` : ""}
+
+                <div class="guide-h">🎯 這題在考什麼？（考點與陷阱）</div>
+                <p class="guide-p">${u.whatTests}</p>
+
+                <div class="guide-h">⚡ 怎麼解題？（名師破題步驟）</div>
+                <p class="guide-p">${u.howToSolve}</p>
+
+                <div class="guide-h">📚 完整複習講義（熟讀這段就不用死背！）</div>
+                <div class="guide-p">${u.studyNotes}</div>
+
+                <div class="guide-links">
+                  ${u.internalLink ? `<a class="btn sm pri" href="${u.internalLink.href}">${u.internalLink.label}</a>` : ""}
+                  ${ytBtns}
+                </div>
               </div>
-            </div>
+            </article>
           `;
         }).join("");
+        updateProg();
       }
 
-      document.getElementById("drill-list").addEventListener("click", e => {
-        const hBtn = e.target.closest("[data-toggle-hint]");
-        if (hBtn) {
-          const box = document.getElementById("hint-" + hBtn.dataset.toggleHint);
-          if (box) box.style.display = box.style.display === "none" ? "block" : "none";
+      document.getElementById("master-stage").addEventListener("click", e => {
+        const tBtn = e.target.closest("[data-toggle-guide]");
+        if (tBtn) {
+          const id = tBtn.dataset.toggleGuide;
+          openGuides[id] = !openGuides[id];
+          renderStage();
           return;
         }
-        const opt = e.target.closest("[data-pick-d]");
+        const opt = e.target.closest("[data-pick-m]");
         if (opt) {
-          doneMap[opt.dataset.pickD] = Number(opt.dataset.oi);
-          S.set("hacks_done", doneMap);
-          updateProg();
-          renderDrills();
+          doneMap[opt.dataset.pickM] = Number(opt.dataset.oi);
+          S.set("hacks_v2_done", doneMap);
+          renderStage();
         }
       });
 
-      document.querySelectorAll("#drill-filter .tab-btn").forEach(btn => {
+      document.querySelectorAll("#rank-filter .tab-btn").forEach(btn => {
         btn.addEventListener("click", () => {
-          activeFilter = btn.dataset.df;
-          document.querySelectorAll("#drill-filter .tab-btn").forEach(b => b.classList.toggle("active", b === btn));
-          renderDrills();
+          filterGroup = btn.dataset.rf;
+          document.querySelectorAll("#rank-filter .tab-btn").forEach(b => b.classList.toggle("active", b === btn));
+          renderStage();
         });
       });
 
-      document.getElementById("drill-reset").addEventListener("click", () => {
-        doneMap = {};
-        S.set("hacks_done", doneMap);
-        updateProg();
-        renderDrills();
+      document.getElementById("btn-toggle-all").addEventListener("click", e => {
+        allExpanded = !allExpanded;
+        e.target.textContent = allExpanded ? "🙈 全部收合（先做題模式）" : "📖 全部展開複習講義";
+        renderStage();
       });
 
-      updateProg();
-      renderDrills();
+      document.getElementById("btn-reset-all").addEventListener("click", () => {
+        doneMap = {};
+        openGuides = {};
+        allExpanded = false;
+        document.getElementById("btn-toggle-all").textContent = "📖 全部展開複習講義";
+        S.set("hacks_v2_done", doneMap);
+        renderStage();
+      });
+
+      renderStage();
     });
   </script>
 </body>
