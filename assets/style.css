@@ -690,3 +690,105 @@ footer {
   font-size: 0.82rem;
   text-align: center;
 }
+
+/* Global Quick-Switch Navigation Bar */
+#global-nav {
+  position: sticky;
+  top: 0;
+  z-index: 70;
+  background: var(--bg-elev);
+  border-bottom: 1px solid var(--border);
+  padding: 8px 16px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  overflow-x: auto;
+  scrollbar-width: thin;
+}
+#global-nav a {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 11px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text-dim);
+  font-size: 0.82rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: border-color 0.14s, color 0.14s, background 0.14s;
+}
+#global-nav a:hover {
+  border-color: var(--accent);
+  color: var(--text);
+  text-decoration: none;
+}
+#global-nav a.active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+#global-nav a.exam-pill {
+  border-color: color-mix(in srgb, var(--ok) 60%, var(--border));
+  color: var(--ok);
+}
+#global-nav a.exam-pill.active {
+  background: var(--ok);
+  border-color: var(--ok);
+  color: #fff;
+}
+nav.side {
+  top: 47px;
+  height: calc(100vh - 47px);
+}
+@media (max-width: 880px) {
+  nav.side { top: 0; height: 100vh; }
+  .mobile-bar { top: 47px; }
+}
+
+/* Floating Bilingual Subtitle Bar */
+#sub-toast {
+  position: fixed;
+  left: 50%;
+  bottom: 18px;
+  transform: translateX(-50%);
+  width: min(720px, calc(100vw - 24px));
+  z-index: 220;
+  background: var(--surface);
+  border: 1.5px solid var(--accent);
+  border-radius: 14px;
+  padding: 14px 16px;
+  box-shadow: var(--shadow);
+  display: none;
+}
+#sub-toast.show { display: block; }
+#sub-toast .sub-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 6px;
+  font-size: 0.78rem;
+  color: var(--accent);
+  font-weight: 700;
+}
+#sub-toast .sub-en {
+  font-size: 1.06rem;
+  font-weight: 700;
+  color: var(--text);
+  line-height: 1.5;
+}
+#sub-toast .sub-zh {
+  margin-top: 4px;
+  font-size: 0.92rem;
+  color: var(--text-dim);
+  line-height: 1.5;
+}
+#sub-toast .sub-acts {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}

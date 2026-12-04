@@ -85,7 +85,7 @@
               <div style="margin-top:10px;display:flex;gap:8px;flex-wrap:wrap">
                 <button class="btn sm pri" id="btn-speak">🔊 正常發音</button>
                 <button class="btn sm" id="btn-speak-slow">🐢 慢速 (0.72x)</button>
-                <button class="btn sm" id="btn-speak-ex">🗣️ 朗讀例句</button>
+                <button class="btn sm" id="btn-speak-ex">🗣️ 朗讀例句（中英字幕）</button>
               </div>
             </div>
 
@@ -296,7 +296,11 @@
               <button class="btn sm" style="margin-top:4px" data-say="${v.w.replace(/"/g,"&quot;")}">🔊 發音</button>
             </td>
             <td><strong>${v.zh}</strong><br><small style="color:var(--text-dim)">${v.fam}</small></td>
-            <td><div>${v.ex}</div><small style="color:var(--text-dim)">${v.exzh}</small></td>
+            <td>
+              <div>${v.ex}</div>
+              <small style="color:var(--text-dim)">${v.exzh}</small><br>
+              <button class="btn sm" style="margin-top:5px" data-say-ex="${v.ex.replace(/"/g,'&quot;')}" data-say-zh="${v.exzh.replace(/"/g,'&quot;')}">🗣️ 朗讀例句（字幕）</button>
+            </td>
           </tr>
         `).join("");
       }
@@ -406,7 +410,11 @@
       });
       document.getElementById("btn-speak").addEventListener("click", e => { e.stopPropagation(); if (filtered[curIdx]) window.speakEnglish(filtered[curIdx].w, 0.95); });
       document.getElementById("btn-speak-slow").addEventListener("click", e => { e.stopPropagation(); if (filtered[curIdx]) window.speakEnglish(filtered[curIdx].w, 0.72); });
-      document.getElementById("btn-speak-ex").addEventListener("click", e => { e.stopPropagation(); if (filtered[curIdx]) window.speakEnglish(filtered[curIdx].ex, 0.9); });
+      document.getElementById("btn-speak-ex").addEventListener("click", e => {
+        e.stopPropagation();
+        const it = filtered[curIdx];
+        if (it) window.speakWithSubtitle(it.ex, it.exzh, 0.92);
+      });
 
       document.getElementById("fc-prev").addEventListener("click", () => { if (!filtered.length) return; curIdx = (curIdx - 1 + filtered.length) % filtered.length; flipped = false; renderFlashcard(); });
       document.getElementById("fc-next").addEventListener("click", () => { if (!filtered.length) return; curIdx = (curIdx + 1) % filtered.length; flipped = false; renderFlashcard(); });
@@ -440,7 +448,9 @@
 
       document.addEventListener("click", e => {
         const btn = e.target.closest("button[data-say]");
-        if (btn) window.speakEnglish(btn.dataset.say, 0.92);
+        if (btn) { window.speakEnglish(btn.dataset.say, 0.92); return; }
+        const exBtn = e.target.closest("button[data-say-ex]");
+        if (exBtn) window.speakWithSubtitle(exBtn.dataset.sayEx, exBtn.dataset.sayZh, 0.92);
       });
 
       document.getElementById("v-search").addEventListener("input", applyFilter);

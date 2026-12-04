@@ -77,8 +77,73 @@
     window.speechSynthesis.speak(u);
   };
 
+  // Speak pure English + show floating bilingual subtitle bar
+  let lastSub = { en: "", zh: "" };
+  function ensureSubToast() {
+    let box = document.getElementById("sub-toast");
+    if (!box) {
+      box = document.createElement("div");
+      box.id = "sub-toast";
+      box.innerHTML = `
+        <div class="sub-head">
+          <span>🔊 全英文朗讀 · 中英文對照字幕</span>
+          <button class="btn sm" id="sub-close" style="padding:2px 8px">✕ 關閉</button>
+        </div>
+        <div class="sub-en" id="sub-en"></div>
+        <div class="sub-zh" id="sub-zh"></div>
+        <div class="sub-acts">
+          <button class="btn sm pri" id="sub-replay">🔁 重聽 (0.95x)</button>
+          <button class="btn sm" id="sub-slow">🐢 慢速重聽 (0.75x)</button>
+          <button class="btn sm" id="sub-stop">⏹️ 停止</button>
+        </div>
+      `;
+      document.body.appendChild(box);
+      box.querySelector("#sub-close").addEventListener("click", () => {
+        if ("speechSynthesis" in window) window.speechSynthesis.cancel();
+        box.classList.remove("show");
+      });
+      box.querySelector("#sub-replay").addEventListener("click", () => window.speakEnglish(lastSub.en, 0.95));
+      box.querySelector("#sub-slow").addEventListener("click", () => window.speakEnglish(lastSub.en, 0.75));
+      box.querySelector("#sub-stop").addEventListener("click", () => {
+        if ("speechSynthesis" in window) window.speechSynthesis.cancel();
+      });
+    }
+    return box;
+  }
+
+  window.speakWithSubtitle = function (enText, zhText, rate = 0.92) {
+    lastSub = { en: enText || "", zh: zhText || "" };
+    const box = ensureSubToast();
+    box.querySelector("#sub-en").textContent = lastSub.en;
+    box.querySelector("#sub-zh").textContent = lastSub.zh;
+    box.classList.add("show");
+    window.speakEnglish(lastSub.en, rate);
+  };
+
   // DOM ready bindings
   document.addEventListener("DOMContentLoaded", () => {
+    // Inject Global Quick-Switch Top Navigation Bar
+    if (!document.getElementById("global-nav")) {
+      const page = (location.pathname.split("/").pop() || "index.html").toLowerCase();
+      const links = [
+        { href: "index.html", label: "🏠 首頁" },
+        { href: "grammar.html", label: "📘 文法 (U1)" },
+        { href: "vocab.html", label: "🃏 字彙 (U2)" },
+        { href: "hacks.html", label: "🔥 名師秘笈 (U6)" },
+        { href: "courses.html", label: "🎓 家教班 (U4)" },
+        { href: "resources.html", label: "📚 資源庫 (U5)" },
+        { href: "mock.html", label: "📝 模擬試題 (U3)", cls: "exam-pill" },
+        { href: "review.html", label: "🎧 雲端考場 (U7)", cls: "exam-pill" }
+      ];
+      const nav = document.createElement("div");
+      nav.id = "global-nav";
+      nav.innerHTML = links.map(l => {
+        const isAct = page === l.href || (page === "" && l.href === "index.html");
+        const c = [l.cls || "", isAct ? "active" : ""].filter(Boolean).join(" ");
+        return `<a href="${l.href}" class="${c}">${l.label}</a>`;
+      }).join("");
+      document.body.insertBefore(nav, document.body.firstChild);
+    }
     const currentTheme = document.documentElement.getAttribute("data-theme") || "dark";
     applyTheme(currentTheme);
     applyFontSize(store.get("fs", "m"));
