@@ -31,7 +31,7 @@
     <div class="stats-strip" id="hub-stats">
       <div class="stat-box">
         <div class="stat-label">文法核心單元</div>
-        <div class="stat-val" id="st-grammar">0 / 8</div>
+        <div class="stat-val" id="st-grammar">0 / 9</div>
         <div class="stat-sub">已完成章末測驗</div>
       </div>
       <div class="stat-box">
@@ -149,7 +149,7 @@
       // Grammar stats
       const gDone = S.get("grammar_done", {});
       const gCount = Object.values(gDone).filter(Boolean).length;
-      document.getElementById("st-grammar").textContent = `${gCount} / 8`;
+      document.getElementById("st-grammar").textContent = `${gCount} / 9`;
 
       // Vocab stats
       const vMaster = S.get("vocab_mastered", {});

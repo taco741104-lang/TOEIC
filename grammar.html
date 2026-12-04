@@ -27,11 +27,11 @@
         <button class="pill-btn" data-fs-btn="l">A+</button>
       </div>
       <div class="progress-mini">
-        <div>本章測驗完成度：<strong id="g-prog-text">0 / 8</strong></div>
+        <div>本章測驗完成度：<strong id="g-prog-text">0 / 9</strong></div>
         <div class="track"><div class="fill" id="g-prog-fill"></div></div>
       </div>
 
-      <div class="toc-group">八大必考章節</div>
+      <div class="toc-group">九大必考章節</div>
       <a class="toc-link" href="#ch1"><span>1. 詞性黃金位置公式</span><span class="chk" data-chk="ch1"></span></a>
       <a class="toc-link" href="#ch2"><span>2. 動詞時態與時間線</span><span class="chk" data-chk="ch2"></span></a>
       <a class="toc-link" href="#ch3"><span>3. 主動與被動語態</span><span class="chk" data-chk="ch3"></span></a>
@@ -40,6 +40,7 @@
       <a class="toc-link" href="#ch6"><span>6. 連接詞 vs 介系詞</span><span class="chk" data-chk="ch6"></span></a>
       <a class="toc-link" href="#ch7"><span>7. 關係代名詞與子句</span><span class="chk" data-chk="ch7"></span></a>
       <a class="toc-link" href="#ch8"><span>8. 假設語氣與比較級</span><span class="chk" data-chk="ch8"></span></a>
+      <a class="toc-link" href="#ch9"><span>9. 🎯 個人盲點：名詞與主謂一致</span><span class="chk" data-chk="ch9"></span></a>
 
       <div class="toc-group">下一步</div>
       <a class="toc-link" href="vocab.html"><span>→ U2 常考字彙卡</span></a>
@@ -311,6 +312,56 @@
         <div class="quiz-box" data-chapter-quiz="ch8"></div>
       </section>
 
+      <!-- CH 9: 個人盲點特訓（Nouns and Pronouns · Practice 7 Test A） -->
+      <section id="ch9">
+        <h2>第 9 章：🎯 個人盲點特訓 — 名詞、代名詞與主謂一致</h2>
+        <p>依據你的 <b>Practice 7 - Test A</b> 診斷報告量身打造，鎖定 5 大最容易失分的盲點，並內建「<b>隨機抽 5 題盲點特訓</b>」按鈕讓你反覆刷到完全免疫！</p>
+
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th style="width:175px">個人盲點分類</th><th>核心避坑規則</th><th>必背正確例句</th></tr></thead>
+            <tbody>
+              <tr>
+                <td><b>① 介系詞干擾主謂一致</b></td>
+                <td>劃掉 <code>at/on/in/of</code> 介系詞片語找真主詞；<code>One of / Each of + 複數N</code> 配<b>單數動詞</b>；<code>A number of</code>（許多）配複數、<code>The number of</code>（…的數量）配單數。</td>
+                <td>The science classes <s>at this school</s> <b>are</b> difficult.<br>One of the <b>students is</b> from Italy.<br><b>A number of</b> Vietnamese <b>have</b> moved...</td>
+              </tr>
+              <tr>
+                <td><b>② 可數／不可數名詞遷移</b></td>
+                <td><code>mail / proof / luggage / equipment / work</code> 皆不可數（不加 s、配單數動詞）；<code>job</code> 可數（複數 <code>jobs</code>）。</td>
+                <td><b>Is there any proof</b> to support the case?<br>There <b>aren't a lot of jobs</b> available.</td>
+              </tr>
+              <tr>
+                <td><b>③ 數量詞與程度副詞邊界</b></td>
+                <td><code>too / so / how</code> 後只能接 <b>much</b>（不能用 a lot of）；<code>a little</code>（有一點，肯定）vs <code>little</code>（幾乎沒有，否定）。</td>
+                <td>You take <b>too much luggage</b>.<br>Mix <b>a little meat</b> with some rice.</td>
+              </tr>
+              <tr>
+                <td><b>④ 複合名詞與限定詞</b></td>
+                <td>「名詞當形容詞」與「連字號複合形容詞」內部必須維持<b>單數</b>；泛指用 <code>Several + N</code>，特指才用 <code>Several of the + N</code>；<code>another</code> 後接單數且無 <code>the another</code>。</td>
+                <td><b>railroad</b> tracks / <b>computer</b> companies / a <b>seven-year-old</b> sister<br><b>Several lions</b> were sleeping.</td>
+              </tr>
+              <tr>
+                <td><b>⑤ 代名詞與不規則複數</b></td>
+                <td>反身代名詞對齊先行詞（<code>people → themselves</code>）；<code>The + 國籍</code>（<code>The English</code>）恆複數；希臘拉丁不規則：<code>criterion</code>（單）→ <b>criteria</b>（複）。</td>
+                <td>It's important for people to like <b>themselves</b>.<br>What <b>are the criteria</b> you used?</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- 隨機 5 題盲點特訓產生器 -->
+        <div class="quiz-box" style="border-color:var(--warn)">
+          <div class="meta" style="margin-bottom:10px">
+            <span class="wk">🎯 個人 5 大盲點隨機特訓（每次從 15 題盲點庫抽 5 題）</span>
+            <button class="btn sm pri" id="weak-gen-btn">🎲 重新抽 5 題考我</button>
+          </div>
+          <div id="weak-drill-body"></div>
+        </div>
+
+        <div class="quiz-box" data-chapter-quiz="ch9"></div>
+      </section>
+
       <div class="note ok" style="margin-top:28px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px">
         <div>
           <b>文法打底完成？</b>下一步建議前往 <b>U2 常考字彙</b> 擴充職場單字，或直接到 <b>U3 模擬試題</b> 實戰檢驗！
@@ -471,6 +522,20 @@
           ans: 2,
           exp: "faster 已經是比較級，修飾比較級要用 much / far / a lot / significantly，不可用 very 或 more，故選 (C) much。"
         }
+      ],
+      ch9: [
+        {
+          q: "1. Each of the reference books on that list _______ available in the library.",
+          opts: ["A. are", "B. is", "C. were", "D. have been"],
+          ans: 1,
+          exp: "Each of the + 複數名詞 (books) 搭配【單數動詞】，忽略中間干擾片語 on that list，選 (B) is。"
+        },
+        {
+          q: "2. What _______ you used in selecting the final candidates for the award?",
+          opts: ["A. is the criterions", "B. are the criterions", "C. is the criteria", "D. are the criteria"],
+          ans: 3,
+          exp: "希臘字源不規則變化：criterion (單數) → criteria (複數)，沒有 criterions 這個字！複數配 are，選 (D)。"
+        }
       ]
     };
 
@@ -532,6 +597,60 @@
         });
       }
       renderTvDrill();
+
+      // Chapter 9: Personal 5-Blind-Spot Random 5-Question Drill
+      const WEAK_POOL = [
+        { tag:"盲點① 介系詞干擾", q:"The training workshops at the regional branch _______ scheduled for next Friday.", opts:["A. is","B. are","C. was","D. has been"], ans:1, exp:"劃掉介系詞片語 at the regional branch，真正主詞是複數 The training workshops，故選 (B) are。" },
+        { tag:"盲點① One of / Each of", q:"One of the senior _______ going to lead the new international project.", opts:["A. engineer is","B. engineers are","C. engineers is","D. engineer are"], ans:2, exp:"One of the + 複數名詞 (engineers) + 單數動詞 (is)，選 (C)。" },
+        { tag:"盲點① A number of vs The number of", q:"A number of overseas clients _______ requested an updated price list.", opts:["A. has","B. have","C. is","D. was"], ans:1, exp:"A number of + 複數名詞＝「許多…」，配複數動詞 (B) have（若為 The number of 才配單數 has）。" },
+        { tag:"盲點② 不可數名詞", q:"_______ any proof that the delivery arrived before noon?", opts:["A. Are there","B. Is there","C. Have there","D. Do there"], ans:1, exp:"proof（證據）是不可數名詞，不加 s 且視同單數，選 (B) Is there。" },
+        { tag:"盲點② job vs work", q:"There aren't a lot of _______ available in the downtown area right now.", opts:["A. job","B. jobs","C. work","D. works"], ans:1, exp:"動詞是複數 aren't，需搭配可數複數名詞 (B) jobs（work 指工作不可數，加 s 變「作品/工廠」）。" },
+        { tag:"盲點③ too much", q:"Passengers will be charged extra if they bring _______ onto the flight.", opts:["A. too many luggages","B. too a lot of luggage","C. too much luggage","D. too much luggages"], ans:2, exp:"luggage（行李）不可數不加 s，且 too 後面只能接 much（不可接 a lot of），選 (C)。" },
+        { tag:"盲點③ a little vs little", q:"He improved the soup by adding _______ salt and fresh herbs.", opts:["A. a few","B. few","C. a little","D. many"], ans:2, exp:"salt 不可數，且語意為肯定「加了一點點鹽」，選 (C) a little。" },
+        { tag:"盲點④ 複合名詞單數", q:"Many of the _______ near the old harbor are being repaired this month.", opts:["A. railroads tracks","B. railroad track","C. railroad tracks","D. railroads track"], ans:2, exp:"名詞 railroad 當形容詞修飾 tracks 必須維持單數，主體名詞 tracks 用複數配 are，選 (C)。" },
+        { tag:"盲點④ 連字號形容詞", q:"The startup just signed a _______ lease for its new headquarters.", opts:["A. five-years","B. five-year","C. five-years-old","D. fives-year"], ans:1, exp:"連字號複合形容詞放在名詞 lease 前面時，內部名詞必用單數 (B) five-year。" },
+        { tag:"盲點④ Several vs Several of the", q:"_______ were waiting outside the conference hall before the doors opened.", opts:["A. Several of guests","B. Several guests","C. Several the guests","D. A several guests"], ans:1, exp:"泛指「幾位賓客」直接用 Several + 複數名詞 (B) Several guests（特指才用 Several of the guests）。" },
+        { tag:"盲點④ another", q:"After leaving his previous firm, it took him two weeks to find _______ job.", opts:["A. the another","B. other","C. another","D. others"], ans:2, exp:"another（＝ an + other）接單數可數名詞 job 表泛指，絕對沒有 the another 的用法，選 (C)。" },
+        { tag:"盲點④ 名詞修飾名詞", q:"There are many new _______ competing in the AI market today.", opts:["A. computers companies","B. computer companys","C. computer companies","D. computers company"], ans:2, exp:"computer 當修飾語維持單數；company（子音+y）去 y 加 ies，選 (C) computer companies。" },
+        { tag:"盲點⑤ 反身代名詞", q:"In a high-stress workplace, it is vital for people to take care of _______.", opts:["A. himself","B. itself","C. themself","D. themselves"], ans:3, exp:"先行詞 people 是第三人稱複數，反身代名詞必選 (D) themselves。" },
+        { tag:"盲點⑤ The + 國籍", q:"The Japanese _______ very strict standards for customer service.", opts:["A. has","B. have","C. is having","D. was"], ans:1, exp:"The + 國籍形容詞（The Japanese 日本人 / The English 英國人）永遠為複數名詞，配 (B) have。" },
+        { tag:"盲點⑤ 希臘不規則複數", q:"What _______ the committee will use to evaluate the grant proposals?", opts:["A. is the criterions","B. are the criterions","C. are the criteria","D. is the criteria"], ans:2, exp:"criterion（單數）的複數為 criteria，配複數動詞 are，選 (C)。" }
+      ];
+      function renderWeakDrill() {
+        const body = document.getElementById("weak-drill-body");
+        if (!body) return;
+        const picked5 = [...WEAK_POOL].sort(() => Math.random() - 0.5).slice(0, 5);
+        body.innerHTML = picked5.map((item, idx) => `
+          <div style="margin-bottom:14px;padding-bottom:12px;border-bottom:1px dashed var(--border)" data-wwrap="${idx}">
+            <div class="meta" style="margin-bottom:4px"><span class="wk">盲點題 ${idx + 1} / 5</span><span class="badge warn">${item.tag}</span></div>
+            <div class="quiz-q">${item.q}</div>
+            <div class="quiz-opts">
+              ${item.opts.map((o, oi) => `<button class="quiz-opt" data-wi="${idx}" data-woi="${oi}">${o}</button>`).join("")}
+            </div>
+            <div class="quiz-exp" id="wexp-${idx}"></div>
+          </div>
+        `).join("");
+        body.querySelectorAll(".quiz-opt[data-wi]").forEach(btn => {
+          btn.addEventListener("click", () => {
+            const wi = Number(btn.dataset.wi);
+            const woi = Number(btn.dataset.woi);
+            const item = picked5[wi];
+            const wrap = body.querySelector(`[data-wwrap="${wi}"]`);
+            wrap.querySelectorAll(".quiz-opt").forEach((b, i) => {
+              b.classList.remove("correct", "wrong");
+              if (i === item.ans) b.classList.add("correct");
+              else if (i === woi) b.classList.add("wrong");
+            });
+            const exp = document.getElementById(`wexp-${wi}`);
+            const ok = woi === item.ans;
+            exp.className = "quiz-exp show" + (ok ? "" : " wrong-exp");
+            exp.innerHTML = `<b>${ok ? "✅ 突破盲點！" : "❌ 小心這個陷阱："}</b>${item.exp}`;
+          });
+        });
+      }
+      renderWeakDrill();
+      const wBtn = document.getElementById("weak-gen-btn");
+      if (wBtn) wBtn.addEventListener("click", renderWeakDrill);
 
       const S = window.TOEICStore;
       const doneMap = S.get("grammar_done", {});
