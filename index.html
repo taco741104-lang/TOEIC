@@ -112,6 +112,16 @@
           <a class="btn pri" href="hacks.html">進入名師破題秘笈</a>
         </div>
       </article>
+
+      <article class="card live">
+        <div class="meta"><span class="wk">U7 · 雲端習題深度複習</span><span class="badge ok">專屬客製考場</span></div>
+        <div class="ttl">雲端聽力錄影＋習題照片專屬考題（全選項詳解）</div>
+        <div class="alt">區分「🎧 聽力（附 ▶️ 0.8x/1.0x/1.2x 播放鍵）」、「📖 文法」與「📄 文章閱讀」。公佈答案後展開：A~D 逐選項解析、重要字彙詞性語法、常考與易混淆提醒！</div>
+        <div class="meta"><span>支援雲端持續新增複習回次</span></div>
+        <div class="acts">
+          <a class="btn pri" href="review.html">進入深度複習考場</a>
+        </div>
+      </article>
     </div>
 
     <!-- 國中程度快速提分路線圖 -->
@@ -182,7 +192,7 @@
 
       document.getElementById("reset-all-btn").addEventListener("click", () => {
         if (confirm("確定要清除所有文法、單字、模擬試題與課程進度嗎？此動作無法復原。")) {
-          ["grammar_done", "vocab_mastered", "conf_mastered", "mock_history", "mock_mistakes", "course_checks", "course_notes", "plan_checks", "hacks_done"].forEach(k => S.remove(k));
+          ["grammar_done", "vocab_mastered", "conf_mastered", "mock_history", "mock_mistakes", "course_checks", "course_notes", "plan_checks", "hacks_done", "custom_review_ans", "custom_review_revealed"].forEach(k => S.remove(k));
           location.reload();
         }
       });

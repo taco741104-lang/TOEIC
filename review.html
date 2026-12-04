@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>U7 · 雲端習題＆聽力深度複習考場（逐選項詳解＋字彙語法）</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/app.js"></script>
+  <script src="data/custom_reviews.js"></script>
+  <style>
+    .audio-bar {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      padding: 10px 12px;
+      border-radius: 10px;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      margin-bottom: 12px;
+    }
+    .deep-panel {
+      margin-top: 14px;
+      padding: 14px 16px;
+      border-radius: 12px;
+      background: var(--bg-elev);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--ok);
+    }
+    .deep-panel.wrong-border { border-left-color: var(--danger); }
+    .deep-sec-title {
+      font-weight: 800;
+      font-size: 0.92rem;
+      color: var(--accent);
+      margin: 12px 0 6px;
+    }
+    .deep-sec-title:first-child { margin-top: 0; }
+    .opt-detail-list {
+      margin: 0;
+      padding-left: 18px;
+      font-size: 0.9rem;
+      color: var(--text-dim);
+      line-height: 1.7;
+    }
+    .vocab-mini-grid {
+      display: grid;
+      gap: 8px;
+      margin-top: 6px;
+    }
+    .vocab-mini-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 9px 12px;
+      font-size: 0.88rem;
+    }
+  </style>
+</head>
+<body>
+  <div id="progress-bar"></div>
+  <div class="mobile-bar">
+    <button class="pill-btn" data-toggle-side>☰ 複習回次</button>
+    <strong>U7 · 雲端習題深度複習</strong>
+    <a class="pill-btn" href="index.html">回首頁</a>
+  </div>
+
+  <div class="lesson-wrap">
+    <nav class="side">
+      <div class="brand"><span class="dot"></span>U7 · 雲端習題深度複習</div>
+      <div class="brandsub">聽力播放＋文法＋文章閱讀<br>公佈答案後展開全選項＆字彙語法</div>
+      <div class="side-tools">
+        <a class="pill-btn" href="index.html">← 目錄</a>
+        <button class="pill-btn" data-toggle-theme>☀️ 淺色</button>
+        <button class="pill-btn" data-fs-btn="s">A-</button>
+        <button class="pill-btn" data-fs-btn="m">A</button>
+        <button class="pill-btn" data-fs-btn="l">A+</button>
+      </div>
+
+      <div class="progress-mini">
+        <div>本回作答進度：<strong id="r-prog-text">0 / 0</strong></div>
+        <div class="track"><div class="fill" id="r-prog-fill"></div></div>
+      </div>
+
+      <div class="toc-group">選擇複習回次</div>
+      <div id="set-nav"></div>
+
+      <div class="toc-group">題型篩選</div>
+      <a class="toc-link active" href="javascript:void(0)" data-type-filter="all"><span>📋 全部題型</span></a>
+      <a class="toc-link" href="javascript:void(0)" data-type-filter="listening"><span>🎧 聽力練習（附播放鍵）</span></a>
+      <a class="toc-link" href="javascript:void(0)" data-type-filter="grammar"><span>📖 閱讀：文法題</span></a>
+      <a class="toc-link" href="javascript:void(0)" data-type-filter="reading"><span>📄 閱讀：文章閱讀</span></a>
+
+      <div class="toc-group">回到其他單元</div>
+      <a class="toc-link" href="vocab.html"><span>→ U2 單字與易混淆字</span></a>
+      <a class="toc-link" href="grammar.html"><span>→ U1 文法與個人盲點</span></a>
+    </nav>
+
+    <main class="content">
+      <div class="kicker">UNIT 7 · CLOUD AUDIO &amp; PHOTO DEEP REVIEW</div>
+      <h1 id="set-title">雲端習題＆聽力深度複習考場</h1>
+      <p class="sub" id="set-sub"></p>
+
+      <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:space-between;margin:14px 0;padding:12px 14px;background:var(--surface);border:1px solid var(--border);border-radius:12px">
+        <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">
+          <label class="pill-btn" style="user-select:none">
+            <input type="checkbox" id="exam-blind-mode" checked style="accent-color:var(--accent)"> 考完統一公佈答案（模擬考模式）
+          </label>
+          <span style="font-size:.84rem;color:var(--text-dim)">取消勾選＝寫完一題立刻展開深度解析</span>
+        </div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap">
+          <button class="btn pri sm" id="btn-reveal-all">📢 公佈答案與完整解析</button>
+          <button class="btn sm" id="btn-reset-set">🔄 重新作答本回</button>
+        </div>
+      </div>
+
+      <div id="review-score-banner" class="note ok" style="display:none"></div>
+      <div id="review-stage"></div>
+
+      <footer>U7 · 雲端習題＆聽力深度複習（資料檔：<code>data/custom_reviews.js</code>）· 隨時可從 Google Drive 新增回次</footer>
+    </main>
+  </div>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const SETS = window.CUSTOM_REVIEW_SETS || [];
+      const S = window.TOEICStore;
+      let curSetIdx = 0;
+      let typeFilter = "all";
+      let answers = S.get("custom_review_ans", {});
+      let revealedSets = S.get("custom_review_revealed", {});
+      let activeAudio = null;
+
+      function getSet() { return SETS[curSetIdx] || SETS[0]; }
+
+      function stopAllAudio() {
+        if (activeAudio) { activeAudio.pause(); activeAudio = null; }
+        if ("speechSynthesis" in window) window.speechSynthesis.cancel();
+      }
+
+      function playQuestionAudio(q, rate) {
+        stopAllAudio();
+        if (q.audioSrc) {
+          activeAudio = new Audio(q.audioSrc);
+          activeAudio.playbackRate = rate;
+          activeAudio.play().catch(() => window.speakEnglish(q.audioScript || q.q, rate));
+        } else {
+          window.speakEnglish(q.audioScript || q.q, rate);
+        }
+      }
+
+      function renderSetNav() {
+        const nav = document.getElementById("set-nav");
+        nav.innerHTML = SETS.map((st, idx) => `
+          <a class="toc-link ${idx === curSetIdx ? "active" : ""}" href="javascript:void(0)" data-set-idx="${idx}">
+            <span>${st.title.split("·")[0].trim()}</span>
+            <span style="font-size:.74rem;color:var(--text-faint)">${st.questions.length}題</span>
+          </a>
+        `).join("");
+        nav.querySelectorAll("[data-set-idx]").forEach(a => {
+          a.addEventListener("click", () => {
+            curSetIdx = Number(a.dataset.setIdx);
+            stopAllAudio();
+            renderSetNav();
+            renderStage();
+            document.querySelector("nav.side").classList.remove("open");
+          });
+        });
+      }
+
+      function updateProgress() {
+        const st = getSet();
+        const done = st.questions.filter(q => answers[q.id] !== undefined).length;
+        document.getElementById("r-prog-text").textContent = `${done} / ${st.questions.length}`;
+        document.getElementById("r-prog-fill").style.width = st.questions.length ? Math.round((done / st.questions.length) * 100) + "%" : "0%";
+      }
+
+      function renderStage() {
+        const st = getSet();
+        document.getElementById("set-title").textContent = st.title;
+        document.getElementById("set-sub").innerHTML = `${st.sourceNote}${st.driveLink ? ` · <a href="${st.driveLink}" target="_blank" rel="noopener">📂 開啟本回雲端原始檔 ↗</a>` : ""}`;
+
+        const blindMode = document.getElementById("exam-blind-mode").checked;
+        const isRevealed = Boolean(revealedSets[st.id]);
+        const qs = typeFilter === "all" ? st.questions : st.questions.filter(q => q.type === typeFilter);
+
+        const stage = document.getElementById("review-stage");
+        if (!qs.length) {
+          stage.innerHTML = `<div class="note">本回目前沒有此題型的題目，請切換其他分類！</div>`;
+          updateProgress();
+          return;
+        }
+
+        stage.innerHTML = qs.map(q => {
+          const picked = answers[q.id];
+          const showDetail = isRevealed || (!blindMode && picked !== undefined);
+          const isOk = picked === q.ans;
+
+          let mediaHtml = "";
+          if (q.type === "listening") {
+            mediaHtml = `
+              <div class="audio-bar">
+                <button class="btn pri sm" data-play-q="${q.id}" data-rate="1.0">▶️ 播放聽力 (1.0x)</button>
+                <button class="btn sm" data-play-q="${q.id}" data-rate="0.8">🐢 慢速 (0.8x)</button>
+                <button class="btn sm" data-play-q="${q.id}" data-rate="1.2">⚡ 考場加速 (1.2x)</button>
+                <button class="btn sm" data-stop-audio="1">⏹️ 停止</button>
+                ${q.driveAudioUrl ? `<a class="btn sm" href="${q.driveAudioUrl}" target="_blank" rel="noopener">🎬 雲端原檔 ↗</a>` : ""}
+              </div>
+            `;
+          }
+
+          let passageHtml = "";
+          if (q.passage) {
+            passageHtml = `
+              <div class="note" style="border-left-color:var(--purple);margin:10px 0 12px">
+                ${q.passageTitle ? `<div style="font-weight:800;color:var(--text);margin-bottom:6px">${q.passageTitle}</div>` : ""}
+                <div style="color:var(--text);line-height:1.8">${q.passage}</div>
+              </div>
+            `;
+          }
+
+          const optsHtml = `<div class="quiz-opts">
+            ${q.opts.map((o, oi) => {
+              let cls = "quiz-opt";
+              if (showDetail) {
+                if (oi === q.ans) cls += " correct";
+                else if (picked === oi) cls += " wrong";
+              } else if (picked === oi) {
+                cls += " selected";
+              }
+              return `<button class="${cls}" data-pick-q="${q.id}" data-oi="${oi}">${o}</button>`;
+            }).join("")}
+          </div>`;
+
+          let detailHtml = "";
+          if (showDetail) {
+            const scriptBlock = q.audioScript ? `
+              <div class="deep-sec-title">🎧 聽力原文與翻譯</div>
+              <div class="note" style="margin:4px 0 10px;font-size:.88rem">
+                <div style="color:var(--text);white-space:pre-line">${q.audioScript}</div>
+                <div style="margin-top:6px;white-space:pre-line">${q.audioZh || ""}</div>
+              </div>
+            ` : "";
+
+            const optList = (q.optionDetails || []).map(line => `<li>${line}</li>`).join("");
+            const vocabCards = (q.vocabNotes || []).map(v => `
+              <div class="vocab-mini-item">
+                <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap">
+                  <div><strong style="color:var(--text);font-size:.98rem">${v.w}</strong> <span style="color:var(--accent);font-size:.8rem">${v.pos}</span> — <b>${v.zh}</b></div>
+                  <button class="btn sm" data-say="${v.w.replace(/"/g, "&quot;")}">🔊 發音</button>
+                </div>
+                <div style="color:var(--text-dim);margin-top:3px">語法／用法：${v.grammar}</div>
+              </div>
+            `).join("");
+
+            detailHtml = `
+              <div class="deep-panel ${picked !== undefined && !isOk ? "wrong-border" : ""}">
+                <div style="font-weight:800;margin-bottom:8px;color:${picked === undefined ? "var(--accent)" : isOk ? "var(--ok)" : "var(--danger)"}">
+                  ${picked === undefined ? "📢 正解與完整解析" : isOk ? "✅ 答對了！以下是完整複習解析：" : "❌ 答錯了！快看每個選項拆解與陷阱："}
+                </div>
+                ${scriptBlock}
+                <div class="deep-sec-title">📌 逐選項詳細解答</div>
+                <ul class="opt-detail-list">${optList}</ul>
+
+                <div class="deep-sec-title">📚 重要字彙詞性與語法說明</div>
+                <div class="vocab-mini-grid">${vocabCards}</div>
+
+                ${q.trapAlert ? `<div class="note warn" style="margin:12px 0 0;font-size:.88rem">${q.trapAlert}</div>` : ""}
+              </div>
+            `;
+          }
+
+          const badgeType = q.type === "listening" ? "accent" : q.type === "grammar" ? "ok" : "purple";
+          return `
+            <div class="quiz-box" id="q-${q.id}">
+              <div class="meta" style="margin-bottom:8px">
+                <span class="wk">${q.label}</span>
+                <span class="badge ${badgeType}">${q.type === "listening" ? "聽力" : q.type === "grammar" ? "文法" : "文章閱讀"}</span>
+              </div>
+              ${mediaHtml}
+              ${passageHtml}
+              <div class="quiz-q">${q.q}</div>
+              ${optsHtml}
+              ${detailHtml}
+            </div>
+          `;
+        }).join("");
+
+        updateProgress();
+      }
+
+      // Event bindings
+      document.getElementById("review-stage").addEventListener("click", e => {
+        const playBtn = e.target.closest("[data-play-q]");
+        if (playBtn) {
+          const q = getSet().questions.find(x => x.id === playBtn.dataset.playQ);
+          if (q) playQuestionAudio(q, Number(playBtn.dataset.rate || 1.0));
+          return;
+        }
+        if (e.target.closest("[data-stop-audio]")) { stopAllAudio(); return; }
+        const sayBtn = e.target.closest("[data-say]");
+        if (sayBtn) { window.speakEnglish(sayBtn.dataset.say, 0.92); return; }
+
+        const optBtn = e.target.closest("[data-pick-q]");
+        if (optBtn) {
+          answers[optBtn.dataset.pickQ] = Number(optBtn.dataset.oi);
+          S.set("custom_review_ans", answers);
+          renderStage();
+        }
+      });
+
+      document.querySelectorAll("[data-type-filter]").forEach(a => {
+        a.addEventListener("click", () => {
+          typeFilter = a.dataset.typeFilter;
+          document.querySelectorAll("[data-type-filter]").forEach(el => el.classList.toggle("active", el === a));
+          renderStage();
+          document.querySelector("nav.side").classList.remove("open");
+        });
+      });
+
+      document.getElementById("exam-blind-mode").addEventListener("change", renderStage);
+
+      document.getElementById("btn-reveal-all").addEventListener("click", () => {
+        const st = getSet();
+        revealedSets[st.id] = true;
+        S.set("custom_review_revealed", revealedSets);
+        const total = st.questions.length;
+        const right = st.questions.filter(q => answers[q.id] === q.ans).length;
+        const pct = total ? Math.round((right / total) * 100) : 0;
+        const banner = document.getElementById("review-score-banner");
+        banner.style.display = "block";
+        banner.innerHTML = `<b>📊 本回公佈答案：答對 ${right} / ${total} 題（正確率 ${pct}%）</b><br>每題下方已全部展開「<b>聽力原文＋逐選項詳解＋重要字彙詞性語法＋易混淆陷阱提醒</b>」，點 🔊 可隨時重聽！`;
+        renderStage();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+
+      document.getElementById("btn-reset-set").addEventListener("click", () => {
+        const st = getSet();
+        st.questions.forEach(q => delete answers[q.id]);
+        delete revealedSets[st.id];
+        S.set("custom_review_ans", answers);
+        S.set("custom_review_revealed", revealedSets);
+        document.getElementById("review-score-banner").style.display = "none";
+        stopAllAudio();
+        renderStage();
+      });
+
+      renderSetNav();
+      renderStage();
+    });
+  </script>
+</body>
+</html>
