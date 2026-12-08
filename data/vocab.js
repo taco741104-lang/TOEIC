@@ -257,27 +257,23 @@ window.TOEIC_VOCAB = [
   { id:"yt-hot-15", src:"🔥 YT精華高頻", cat:"🏆 跨影片必熟高頻", w:"encounter", pos:"v.", zh:"遭遇、遇到（問題／困難）", fam:"encounter a problem / error", ex:"Contact IT if you encounter any installation issues.", exzh:"若您遇到任何安裝問題請聯繫 IT 部門。" },
   { id:"yt-hot-16", src:"🔥 YT精華高頻", cat:"🏆 跨影片必熟高頻", w:"infrastructure", pos:"n. (不可數)", zh:"基礎設施（交通、網路、電力）", fam:"字根 infra(下)+struct(建)", ex:"The government invested heavily in transit infrastructure.", exzh:"政府在交通基礎設施上投入大量資金。" },
 
-  // ======================== 威林英文新聞多益高頻字彙 (20字，融入現有分類) ========================
-  { id:"news-01", src:"📰 威林新聞精華", cat:"財務與預算", w:"inflation", pos:"n. (不可數)", zh:"通貨膨脹（反義：deflation 通貨緊縮）", fam:"tame / control inflation (控制通膨)", ex:"Wages are struggling to keep up with rising inflation.", exzh:"薪資正努力跟上不斷上升的通貨膨脹。" },
-  { id:"news-02", src:"📰 威林新聞精華", cat:"財務與預算", w:"asset", pos:"n.", zh:"資產（常複數 total assets 總資產）", fam:"valuable asset (寶貴資產)", ex:"Experienced staff are our company's most valuable asset.", exzh:"有經驗的員工是我們公司最寶貴的資產。" },
-  { id:"news-03", src:"📰 威林新聞精華", cat:"財務與預算", w:"share", pos:"n. / v.", zh:"n. 市場份額、股份、一份 / v. 分享", fam:"market share (市佔率) / share price (股價)", ex:"The firm expects to gain a bigger share of the Asian market.", exzh:"該公司預期將在亞洲市場獲得更大的市佔率。" },
-  { id:"news-04", src:"📰 威林新聞精華", cat:"財務與預算", w:"household", pos:"n. / adj.", zh:"家庭、一家人（household expenses 家庭開銷）", fam:"household name (家喻戶曉的品牌/名字)", ex:"Rising food costs have increased monthly household expenses.", exzh:"食物成本上升增加了每月的家庭開銷。" },
-  { id:"news-05", src:"📰 威林新聞精華", cat:"辦公室行政", w:"consequence", pos:"n.", zh:"（常指不利的）後果、結果", fam:"take / accept the consequences (承擔後果)", ex:"Ignoring safety rules can have serious consequences.", exzh:"忽視安全規定可能會帶來嚴重的後果。" },
-  { id:"news-06", src:"📰 威林新聞精華", cat:"行銷與業務", w:"dominant", pos:"adj.", zh:"主要的、佔主導地位的", fam:"dominate (v. 主導、支配)", ex:"Customer retention has become a dominant issue this year.", exzh:"留住客戶已成為今年的主要議題。" },
-  { id:"news-07", src:"📰 威林新聞精華", cat:"辦公室行政", w:"majority", pos:"n.", zh:"大多數（反義：minority 少數；major vs minor）", fam:"an overwhelming majority (壓倒性多數)", ex:"The majority of employees voted in favor of remote work.", exzh:"大多數員工投票贊成遠距工作。" },
-  { id:"news-08", src:"📰 威林新聞精華", cat:"辦公室行政", w:"disclose", pos:"v.", zh:"公開、透露、揭露（＝ reveal）", fam:"disclosure (n. 揭露)", ex:"The firm declined to disclose the terms of the merger.", exzh:"該公司拒絕透露這起合併案的條款。" },
-  { id:"news-09", src:"📰 威林新聞精華", cat:"🔥 尚老師一字多義", w:"document", pos:"v. / n.", zh:"v. 記錄、以文件佐證 / n. 文件", fam:"document the process (記錄流程)", ex:"Please document all software errors during the trial.", exzh:"請在試用期間記錄所有軟體錯誤。" },
-  { id:"news-10", src:"📰 威林新聞精華", cat:"🔥 尚老師一字多義", w:"monitor", pos:"v. / n.", zh:"v. 監控、追蹤 / n. 電腦螢幕、監督員", fam:"monitor progress (追蹤進度)", ex:"Managers closely monitor monthly sales performance.", exzh:"主管密切追蹤每月的銷售表現。" },
-  { id:"news-11", src:"📰 威林新聞精華", cat:"辦公室行政", w:"compile", pos:"v.", zh:"編纂、彙整（資料／報告）", fam:"compile a report / list (彙整報告/清單)", ex:"She compiled the survey data into a clear presentation.", exzh:"她將問卷資料彙整成一份清楚的簡報。" },
-  { id:"news-12", src:"📰 威林新聞精華", cat:"辦公室行政", w:"interchangeable", pos:"adj.", zh:"可互換的、可交替使用的", fam:"字根 inter(之間)+change+able", ex:"These two technical terms are not interchangeable.", exzh:"這兩個專業術語不能互換使用。" },
-  { id:"news-13", src:"📰 威林新聞精華", cat:"物流與合約", w:"mitigate", pos:"v.", zh:"緩和、減輕（風險／衝擊）", fam:"mitigate risks / impacts (降低風險/衝擊)", ex:"New measures were adopted to mitigate flood risks.", exzh:"已採取新措施來減輕洪水風險。" },
-  { id:"news-14", src:"📰 威林新聞精華", cat:"物流與合約", w:"hazardous", pos:"adj.", zh:"危險的、有害的（＝ dangerous）", fam:"hazardous materials / impacts (危險物品/衝擊)", ex:"Workers must wear gear when handling hazardous materials.", exzh:"員工處理危險物品時必須穿戴防護裝備。" },
-  { id:"news-15", src:"📰 威林新聞精華", cat:"易混淆陷阱字", w:"excess", pos:"adj. / n.", zh:"過多的、超額的（excessive adj. 過度的）", fam:"excess baggage (超重行李) / excess heat", ex:"Passengers must pay a fee for excess luggage.", exzh:"旅客必須為超重行李支付費用。" },
-  { id:"news-16", src:"📰 威林新聞精華", cat:"行銷與業務", w:"exceed", pos:"v.", zh:"超過、超越（預期／預算）", fam:"exceed expectations (超出預期)", ex:"Third-quarter revenue exceeded our initial projections.", exzh:"第三季營收超越了我們原先的預估。" },
-  { id:"news-17", src:"📰 威林新聞精華", cat:"辦公室行政", w:"investigate", pos:"v.", zh:"調查、查明（＝ look into）", fam:"investigation (n. 調查)", ex:"Officials are investigating the cause of the signal failure.", exzh:"官員正在調查訊號故障的原因。" },
-  { id:"news-18", src:"📰 威林新聞精華", cat:"行銷與業務", w:"overwhelming", pos:"adj.", zh:"壓倒性的、極龐大的（overwhelming number）", fam:"overwhelm (v. 淹沒、壓垮)", ex:"We received an overwhelming number of job applications.", exzh:"我們收到了極為龐大的應徵申請。" },
-  { id:"news-19", src:"📰 威林新聞精華", cat:"會議與簡報", w:"in favor of", pos:"phr.", zh:"支持、贊同（反義：against）", fam:"vote in favor of a proposal", ex:"The committee voted in favor of expanding the branch.", exzh:"委員會投票贊成擴張該分店。" },
-  { id:"news-20", src:"📰 威林新聞精華", cat:"行銷與業務", w:"keep up with", pos:"phr.", zh:"跟上（潮流／需求／通膨）", fam:"keep up with demand (跟上需求)", ex:"Production was increased to keep up with growing demand.", exzh:"已提高產量以跟上不斷成長的需求。" }
+  // ======================== 尚老師多益 G 講義核心必考字 (16字) ========================
+  { id:"shaun-g-01", src:"🔥 尚老師多益G", cat:"🔥 尚老師多益G必考", w:"enroll", pos:"v.", zh:"報名、註冊加入（enroll in ＝ sign up for）", fam:"enrollment (n. 註冊人數)", ex:"New hires have 30 days to enroll in the health plan.", exzh:"新進員工有 30 天時間可加入健康保險計畫。" },
+  { id:"shaun-g-02", src:"🔥 尚老師多益G", cat:"🔥 尚老師多益G必考", w:"motivational", pos:"adj.", zh:"激勵人心的（boost morale 提振士氣）", fam:"motivate (v.) / motivation (n. 動力)", ex:"The firm invited a motivational speaker to boost morale.", exzh:"公司邀請了一位激勵演說家來提振士氣。" },
+  { id:"shaun-g-03", src:"🔥 尚老師多益G", cat:"🔥 尚老師多益G必考", w:"compensate", pos:"v.", zh:"補償、賠償（compensate sb for sth）", fam:"compensation (n. 補償／薪資)", ex:"The airline compensated travelers for the flight delay.", exzh:"航空公司針對班機延誤補償了旅客。" },
+  { id:"shaun-g-04", src:"🔥 尚老師多益G", cat:"🔥 尚老師多益G必考", w:"tremendous", pos:"adj.", zh:"巨大的、極大的（tremendous demand）", fam:"tremendously (adv. 極大地)", ex:"There has been tremendous demand for electric bikes.", exzh:"市場對電動腳踏車的需求極為龐大。" },
+  { id:"shaun-g-05", src:"🔥 尚老師多益G", cat:"🔥 尚老師多益G必考", w:"reliability", pos:"n. (不可數)", zh:"可靠性、信賴度", fam:"reliable (adj. 可靠的) / reliably (adv.)", ex:"The provider earned top ratings for service reliability.", exzh:"該供應商在服務可靠性上獲得最高評價。" },
+  { id:"shaun-g-06", src:"🔥 尚老師多益G", cat:"🔥 尚老師多益G必考", w:"maximize", pos:"v.", zh:"使最大化、充分利用（反義：minimize）", fam:"maximum (n./adj. 最大值)", ex:"We merged two hubs to maximize operational efficiency.", exzh:"我們合併了兩個據點以最大化營運效率。" },
+  { id:"shaun-g-07", src:"🔥 尚老師多益G", cat:"🔥 尚老師多益G必考", w:"effortlessly", pos:"adv.", zh:"輕鬆地、不費力地（＝ easily）", fam:"effort (n. 努力) / effortless (adj.)", ex:"The new software effortlessly sorts thousands of invoices.", exzh:"新軟體能輕鬆分類數千張發票。" },
+  { id:"shaun-g-08", src:"🔥 尚老師多益G", cat:"🔥 尚老師多益G必考", w:"compile", pos:"v.", zh:"彙整、編纂（清單／資料）", fam:"compile a list / report", ex:"Please compile a list of local catering vendors.", exzh:"請彙整一份在地外燴廠商名單。" },
+  { id:"shaun-g-09", src:"🔥 尚老師多益G", cat:"🔥 尚老師多益G必考", w:"inaccurate", pos:"adj.", zh:"不準確的、有誤的（反義：accurate）", fam:"accuracy (n. 準確性)", ex:"The client received an inaccurate tracking number.", exzh:"客戶收到了錯誤的貨件追蹤編號。" },
+  { id:"shaun-g-10", src:"🔥 尚老師多益G", cat:"🔥 尚老師多益G必考", w:"exception", pos:"n.", zh:"例外（exception to a policy）", fam:"exceptional (adj. 傑出的)", ex:"Any exception to the remote policy requires HR approval.", exzh:"遠距政策的任何例外都須經人資部核准。" },
+  { id:"shaun-g-11", src:"🔥 尚老師多益G", cat:"🔥 尚老師多益G必考", w:"designated", pos:"adj.", zh:"指定的、特設的", fam:"designate (v. 指定)", ex:"Please park only in the designated visitor area.", exzh:"請僅將車輛停放在指定的訪客區域。" },
+  { id:"shaun-g-12", src:"🔥 尚老師多益G", cat:"🔥 尚老師多益G必考", w:"patronage", pos:"n. (不可數)", zh:"惠顧、光顧、支持（商用信件結尾常客！）", fam:"patron (n. 顧客／贊助人)", ex:"We truly appreciate your continued patronage.", exzh:"我們衷心感謝您一直以來的惠顧。" },
+  { id:"shaun-g-13", src:"🔥 尚老師多益G", cat:"🔥 尚老師多益G必考", w:"perishable", pos:"adj.", zh:"易腐壞的（生鮮食品）", fam:"perishable goods / items", ex:"Store perishable foods in the refrigerator immediately.", exzh:"請立刻將易腐壞食品放入冰箱冷藏。" },
+  { id:"shaun-g-14", src:"🔥 尚老師多益G", cat:"🔥 尚老師多益G必考", w:"crucial", pos:"adj.", zh:"關鍵的、至關重要的（＝ vital, essential）", fam:"crucial role / step", ex:"Clear communication is crucial to project success.", exzh:"清楚的溝通對專案成功至關重要。" },
+  { id:"shaun-g-15", src:"🔥 尚老師多益G", cat:"🔥 尚老師多益G必考", w:"remainder", pos:"n.", zh:"剩餘部分、餘款（the remainder is due...）", fam:"remain (v. 保持／剩餘)", ex:"Half is paid upfront, and the remainder is due upon delivery.", exzh:"先付一半，餘款於交貨時結清。" },
+  { id:"shaun-g-16", src:"🔥 尚老師多益G", cat:"🔥 尚老師多益G必考", w:"feasibility", pos:"n. (不可數)", zh:"可行性（feasibility study 可行性評估）", fam:"feasible (adj. 可行的)", ex:"The team is researching the feasibility of warehouse automation.", exzh:"團隊正在研究倉庫自動化的可行性。" }
 ];
 
 /* ==========================================================================
@@ -666,22 +662,5 @@ window.TOEIC_CONFUSABLES = [
       { w:"dismiss", pos:"v.", zh:"解散、解僱、駁回（dis- 走 + miss 送）" }
     ],
     tip:"全都是字根 mit/miss（送）家族！只要記住字首方向（sub 呈上、re 匯回、o 漏掉、dis 趕走），一秒區分不混淆！"
-  },
-  {
-    id:"conf-news-01", tag:"威林新聞 · 同音陷阱",
-    pair:[
-      { w:"pore", pos:"n.", zh:"毛細孔、小孔" },
-      { w:"pour", pos:"v.", zh:"倒（咖啡/飲料）、傾瀉（pouring rain 傾盆大雨）" }
-    ],
-    tip:"發音完全相同！健康/科學文章看 pore（毛孔），多益 Part 1 餐廳照片必考 pour coffee（倒咖啡）。"
-  },
-  {
-    id:"conf-news-02", tag:"威林新聞 · 適應比較",
-    pair:[
-      { w:"adjust to", pos:"v.", zh:"調整、短期微調適應（adjust to the light 適應光線）" },
-      { w:"adapt to", pos:"v.", zh:"（較長時間）適應環境、改編" },
-      { w:"adopt", pos:"v.", zh:"採用（政策/措施）、領養" }
-    ],
-    tip:"三者超常出現在多益閱讀！短期微調用 adjust，長期適應改變自身用 adapt，採用新政策用 adopt。"
   }
 ];

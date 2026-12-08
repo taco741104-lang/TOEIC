@@ -864,5 +864,409 @@ window.CUSTOM_REVIEW_SETS = [
         trapAlert: "⚠️ 一題複習三個 12/05 文法亮點：are being refurbished（現在進行被動）、needs repainting（物 + need + V-ing 表被動）、have their files stored（have + 物 + p.p.）！"
       }
     ]
+  },
+  {
+    id: "toeic-f-master",
+    title: "實戰第 5 回（多益 F 班 F-1～F-12 全冊核心總複習）· 8 題",
+    date: "2026-12-08",
+    sourceNote: "完整整合你家教班二期《多益 F 上課講義與 12 堂筆記》核心考點（保固、分期付款、be dedicated to、those who、in sb's best interest、on behalf of、退款日推算）編寫的 100% 原創擬真考題！",
+    driveLink: "https://drive.google.com/drive/folders/1hskyqlrF4saKUReOYj0_xohPy6Zjp7ZT",
+    questions: [
+      {
+        id: "tf-01",
+        type: "listening",
+        label: "🎧 多益 F 聽力重點（商務設施與接管帳務）· Q1",
+        audioSrc: "",
+        audioScript: "M: Hi, Claire. As you know, Jason is leaving the company this Friday to pursue a graduate business degree.\nW: Yes, I heard. Who is going to take over his client accounts once he leaves?\nM: The management team would like you to handle them. Jason is in his office right now if you want to go over the files with him.",
+        audioZh: "男：嗨 Claire，妳知道 Jason 這週五要離職去攻讀商學研究所學位吧。\n女：對，我聽說了。他離開後誰要接管他的客戶帳務？\n男：管理階層希望由妳負責處理。Jason 現在人在辦公室，妳如果想跟他一起檢閱檔案可以過去。",
+        q: "What does the man ask the woman to do?",
+        opts: [
+          "A. Apply for a business degree program",
+          "B. Take responsibility for a colleague's client accounts",
+          "C. Schedule a farewell luncheon on Friday",
+          "D. Conduct interviews for a new account manager"
+        ],
+        ans: 1,
+        optionDetails: [
+          "A. 申請商學學位課程 — ❌ 要去唸書的是 Jason，不是女生。",
+          "B. 接手同事的客戶帳務 — ✅ 正解！原文 take over his client accounts / handle them 對應 take responsibility for。",
+          "C. 安排週五歡送午宴 — ❌ 原文未提及歡送會。",
+          "D. 面試新任客戶經理 — ❌ 原文未提及招募面試。"
+        ],
+        vocabNotes: [
+          { w: "pursue a degree", pos: "phr.", grammar: "degree 一字多義：1. 學位 2. 程度 3. 溫度", zh: "攻讀學位" },
+          { w: "go over", pos: "phr.", grammar: "尚老師必考同義組：go over ＝ look over ＝ review（檢閱）", zh: "仔細檢閱、檢查" }
+        ],
+        trapAlert: "⚠️ 多益 F 必考一字多義：review 忘掉「複習」，多益幾乎都考「1. 檢閱（go over） 2. 評論（comment）」！"
+      },
+      {
+        id: "tf-02",
+        type: "grammar",
+        label: "📖 多益 F 文法重點（be dedicated to + V-ing）· Q2",
+        q: "Through its dedicated portal, the supplier is committed to _______ faster order tracking for retail partners.",
+        opts: [
+          "A. provide",
+          "B. providing",
+          "C. provided",
+          "D. provision"
+        ],
+        ans: 1,
+        optionDetails: [
+          "A. provide — ❌ be committed to / be dedicated to 的 to 是介系詞，不能接原形動詞！",
+          "B. providing — ✅ 正解！介系詞 to 後面必接動名詞 V-ing，且後方有名詞受詞 faster order tracking。",
+          "C. provided — ❌ 過去分詞無法帶受詞。",
+          "D. provision — ❌ 名詞後面不能直接接名詞受詞 faster order tracking（缺 of）。"
+        ],
+        vocabNotes: [
+          { w: "dedicated", pos: "adj.", grammar: "① dedicated website/portal（專用網站）② be dedicated/committed to + V-ing（致力於）", zh: "專用的；致力於…" }
+        ],
+        trapAlert: "⚠️ 多益 F 第 4 堂重點：介系詞 to + V-ing 三天王：look forward to / be dedicated to / be committed to！"
+      },
+      {
+        id: "tf-03",
+        type: "grammar",
+        label: "📖 多益 F 文法重點（installment vs installation）· Q3",
+        q: "Customers who prefer not to pay the full amount upfront may join our interest-free monthly _______ plan.",
+        opts: [
+          "A. installation",
+          "B. installment",
+          "C. installer",
+          "D. installed"
+        ],
+        ans: 1,
+        optionDetails: [
+          "A. installation — ❌ 「安裝、架設」（＝ set up），最常見的視覺陷阱！",
+          "B. installment — ✅ 正解！installment plan ＝「分期付款方案」，搭配 interest-free（無息）最自然！",
+          "C. installer — ❌ 安裝人員／安裝程式。",
+          "D. installed — ❌ 過去分詞，語意與詞性不合。"
+        ],
+        vocabNotes: [
+          { w: "installment", pos: "n.", grammar: "monthly installment plan（每月分期付款計畫）", zh: "分期付款" },
+          { w: "interest-free", pos: "adj.", grammar: "interest 一字多義：1. 利息 2. 利益 3. 興趣", zh: "免利息的" }
+        ],
+        trapAlert: "⚠️ 多益 F 第 6 堂超愛考易混淆：install / installation（安裝）vs installment（分期付款）！"
+      },
+      {
+        id: "tf-04",
+        type: "grammar",
+        label: "📖 多益 F 文法重點（those who 關代結構）· Q4",
+        q: "To express our gratitude, _______ who complete the anonymous customer survey will receive an exclusive coupon.",
+        opts: [
+          "A. their",
+          "B. theirs",
+          "C. those",
+          "D. that"
+        ],
+        ans: 2,
+        optionDetails: [
+          "A. their — ❌ 所有格後面必須接名詞，不能直接接 who。",
+          "B. theirs — ❌ 所有格代名詞（＝ their + N），不指人。",
+          "C. those — ✅ 正解！those who + 複數動詞 ＝「凡是…的人（those people who...）」，多益 Part 5/6 超高頻！",
+          "D. that — ❌ 單數指示代名詞，不搭配複數動詞 complete。"
+        ],
+        vocabNotes: [
+          { w: "those who", pos: "代名詞結構", grammar: "固定指「凡是…的人」，後方動詞用複數", zh: "凡是…的人" },
+          { w: "exclusive", pos: "adj.", grammar: "exclusive offer / coupon（獨家專屬優惠）", zh: "獨家的、專屬的" }
+        ],
+        trapAlert: "⚠️ 多益 F 第 11 堂必考：看到空格後面緊接 who + 複數動詞，直接秒選 those！"
+      },
+      {
+        id: "tf-05",
+        type: "grammar",
+        label: "📖 多益 F 文法重點（動詞與介系詞：assess vs access）· Q5",
+        q: "A $20 administrative fee will be _______ for any reservation changes requested fewer than 24 hours in advance.",
+        opts: [
+          "A. accessed",
+          "B. assessed",
+          "C. assisted",
+          "D. assembled"
+        ],
+        ans: 1,
+        optionDetails: [
+          "A. accessed — ❌ access 是「進入、存取（資料/房間）」，不搭配費用。",
+          "B. assessed — ✅ 正解！assess 除了「評估」，在租車／帳單語境必考「課徵、收取（費用）」（A fee will be assessed）。",
+          "C. assisted — ❌ assist 是「協助」。",
+          "D. assembled — ❌ assemble 是「組裝（設備）」。"
+        ],
+        vocabNotes: [
+          { w: "assess", pos: "v.", grammar: "① 評估、估價 ② 課徵／收取費用（assess a fee）", zh: "評估；課徵（費用）" },
+          { w: "in advance", pos: "phr.", grammar: "24 hours in advance（提前 24 小時）", zh: "提前、事先" }
+        ],
+        trapAlert: "⚠️ 多益 F 第 12 堂陷阱：雙 s 的 assess（評估／收費）vs 雙 c 的 access（進入／存取）！"
+      },
+      {
+        id: "tf-06",
+        type: "grammar",
+        label: "📖 多益 F 文法重點（on behalf of / represent）· Q6",
+        q: "Because Ms. Lin is traveling for work, her deputy will attend the awards banquet _______ her.",
+        opts: [
+          "A. in spite of",
+          "B. on behalf of",
+          "C. instead",
+          "D. regardless"
+        ],
+        ans: 1,
+        optionDetails: [
+          "A. in spite of — ❌ 「儘管」，語意不合。",
+          "B. on behalf of — ✅ 正解！意為「代表某人（＝ representing）」，為多益職場代理出席必考片語！",
+          "C. instead — ❌ 副詞，後面不能直接接受詞 her（須加 of）。",
+          "D. regardless — ❌ 副詞，缺 of 無法接受詞 her。"
+        ],
+        vocabNotes: [
+          { w: "on behalf of", pos: "prep. 片語", grammar: "同義動詞：represent（代表）", zh: "代表…" },
+          { w: "banquet", pos: "n.", grammar: "awards banquet（頒獎晚宴）", zh: "宴會、晚宴" }
+        ],
+        trapAlert: "⚠️ 多益 F 第 11 堂同義必背：on behalf of ＝ represent（代表）；in one's best interest（為了某人的最大利益）。"
+      },
+      {
+        id: "tf-07",
+        type: "grammar",
+        label: "📖 多益 F 文法重點（outperform 與時間子句）· Q7",
+        q: "Once the regional warehouse _______ its automated sorting system, delivery times will drop significantly.",
+        opts: [
+          "A. will install",
+          "B. installs",
+          "C. installing",
+          "D. installed"
+        ],
+        ans: 1,
+        optionDetails: [
+          "A. will install — ❌ Once（一旦）引導時間副詞子句，絕不可用未來式 will！",
+          "B. installs — ✅ 正解！時間子句用「現在簡單式代替未來式」，主詞 warehouse 為單數故選 installs。",
+          "C. installing — ❌ 缺少助動詞，無法當子句動詞。",
+          "D. installed — ❌ 過去式與主句未來式 will drop 不符。"
+        ],
+        vocabNotes: [
+          { w: "once", pos: "conj.", grammar: "引導時間子句（一旦…），必須以現在式代替未來式", zh: "一旦…" }
+        ],
+        trapAlert: "⚠️ 時間／條件子句 6 大關鍵字：when / before / after / until / as soon as / once → 後面用現在式代未來式！"
+      },
+      {
+        id: "tf-08",
+        type: "reading",
+        label: "📄 多益 F 閱讀重點（退款時間與捐款表揚推論）· Q8",
+        passageTitle: "租車退款規定 · Vehicle Rental Refund Policy",
+        passage: "<b>MetroDrive Rentals — Modification &amp; Refund Policy</b><br>If you shorten the length of your reservation or switch to a lower-priced vehicle category, you will be refunded the price difference immediately <b>upon returning the vehicle</b>. Please note that modifications made less than 24 hours prior to pickup are subject to a $20 processing fee.<br><br><b>Booking Summary — Mr. Huang</b><br>• Original Pickup: May 14 | Revised Return Date: May 18 (shortened from May 20)",
+        q: "When will Mr. Huang receive his refund for shortening the rental period?",
+        opts: [
+          "A. On May 14",
+          "B. On May 18",
+          "C. On May 20",
+          "D. Within 24 hours of May 20"
+        ],
+        ans: 1,
+        optionDetails: [
+          "A. 5 月 14 日 — ❌ 這是取車日（Pickup），不是還車日。",
+          "B. 5 月 18 日 — ✅ 正解！原文說「在還車時立刻退差額（upon returning the vehicle）」，而黃先生修改後的還車日是 May 18！",
+          "C. 5 月 20 日 — ❌ 這是「原本」的還車日，已經縮短改掉了（陷阱！）。",
+          "D. 5 月 20 日後 24 小時內 — ❌ 24 小時是取車前變更手續費的規定，張冠李戴。"
+        ],
+        vocabNotes: [
+          { w: "upon + V-ing / N", pos: "prep.", grammar: "＝ on + V-ing/N（一…就…），正式文件超高頻", zh: "一…就…、在…之時" },
+          { w: "be subject to", pos: "phr.", grammar: "be subject to a fee / change（須支付費用／可能變動）", zh: "受…約束、須繳交…" }
+        ],
+        trapAlert: "⚠️ 多益 F 第 12 堂經典陷阱：看到 immediately（立刻）別誤以為是「更改當天」，要看後面的 upon returning the vehicle（還車當下）！"
+      }
+    ]
+  },
+  {
+    id: "toeic-g-master",
+    title: "實戰第 6 回（多益 G 班 G-1～G-12 全冊核心總複習）· 8 題",
+    date: "2026-12-08",
+    sourceNote: "完整整合你家教班三期《多益 G 上課講義 G-4 / G-10 等核心考點》（Under the guidance of、in the event of、Until 現在完成式、so that、retire 停用、whose、remainder、feasibility）編寫的原創擬真考題！",
+    driveLink: "https://drive.google.com/drive/folders/1RNMMdN7wBGBqpBA0Zjv17a13L1Mz4SHV",
+    questions: [
+      {
+        id: "tg-01",
+        type: "grammar",
+        label: "📖 多益 G 文法重點（Under the guidance of）· Q1",
+        q: "_______ the guidance of an experienced project lead, the junior engineers completed the migration ahead of schedule.",
+        opts: [
+          "A. Under",
+          "B. Along",
+          "C. Toward",
+          "D. Among"
+        ],
+        ans: 0,
+        optionDetails: [
+          "A. Under — ✅ 正解！固定介系詞搭配：under the guidance / supervision / leadership of（在…的指導／監督／領導下）。",
+          "B. Along — ❌ 沿著（空間路徑），不搭 guidance。",
+          "C. Toward — ❌ 朝向，不搭 guidance。",
+          "D. Among — ❌ 在三者以上之間，不搭單數抽象名詞 guidance。"
+        ],
+        vocabNotes: [
+          { w: "under the guidance of", pos: "固定片語", grammar: "同類必背：under construction（施工中）、under warranty（保固中）、under review（審核中）", zh: "在…的指導下" }
+        ],
+        trapAlert: "⚠️ 多益 G-4 必背 under 片語家族：under guidance / under supervision / under construction / under warranty！"
+      },
+      {
+        id: "tg-02",
+        type: "grammar",
+        label: "📖 多益 G 文法重點（in the event of 萬一）· Q2",
+        q: "The traffic-signal cabinets are equipped with backup batteries to keep signals operating _______ a power outage.",
+        opts: [
+          "A. by means of",
+          "B. on top of",
+          "C. in the event of",
+          "D. on behalf of"
+        ],
+        ans: 2,
+        optionDetails: [
+          "A. by means of — ❌ 藉由、透過（方法），語意不合。",
+          "B. on top of — ❌ 除…之外／在…上面，語意不合。",
+          "C. in the event of — ✅ 正解！介系詞片語＝ in case of（萬一發生…），後面直接接名詞 a power outage（停電）！",
+          "D. on behalf of — ❌ 代表某人，語意不合。"
+        ],
+        vocabNotes: [
+          { w: "in the event of", pos: "prep. 片語", grammar: "後接名詞（＝ in case of）；若接句子則用 in the event that + S + V", zh: "萬一、如果發生…" },
+          { w: "outage", pos: "n.", grammar: "power outage ＝ blackout（停電）", zh: "中斷、停電" }
+        ],
+        trapAlert: "⚠️ 多益 G-10 高頻必背四胞胎介系詞：in the event of（萬一）、by means of（藉由）、on behalf of（代表）、in compliance with（遵守）！"
+      },
+      {
+        id: "tg-03",
+        type: "grammar",
+        label: "📖 多益 G 文法重點（Until ＋ 現在完成式代未來）· Q3",
+        q: "Until the building's heating system _______, all third-floor employees are permitted to work from home.",
+        opts: [
+          "A. will be fixed",
+          "B. has been fixed",
+          "C. had been fixed",
+          "D. fixing"
+        ],
+        ans: 1,
+        optionDetails: [
+          "A. will be fixed — ❌ Until 引導時間副詞子句，絕不可用未來式 will！",
+          "B. has been fixed — ✅ 正解！時間子句用「現在完成式被動（has been fixed）」表達未來「直到已經修好為止」，多益 G-10 經典考點！",
+          "C. had been fixed — ❌ 過去完成式與主句現在式 are permitted 時態衝突。",
+          "D. fixing — ❌ 缺助動詞且語態為主動錯誤。"
+        ],
+        vocabNotes: [
+          { w: "Until + 現在式／現在完成式", pos: "時間副詞子句", grammar: "表達「直到某事完成為止」，子句不可出現 will，可用現在完成式強調完成結果", zh: "直到…為止" }
+        ],
+        trapAlert: "⚠️ 多益 G-10 進階時態陷阱：時間子句不只能用「現在簡單式」代未來，也能用「現在完成式（has been p.p.）」強調修好／完成！"
+      },
+      {
+        id: "tg-04",
+        type: "grammar",
+        label: "📖 多益 G 文法重點（retire 一字多義：停用商標）· Q4",
+        q: "After twenty years of using the same design, the beverage brand has decided to _______ its classic logo next spring.",
+        opts: [
+          "A. approach",
+          "B. retire",
+          "C. appoint",
+          "D. enroll"
+        ],
+        ans: 1,
+        optionDetails: [
+          "A. approach — ❌ 接近、接洽，語意不合。",
+          "B. retire — ✅ 正解！retire 除了指人「退休」，當及物動詞接受詞（logo / model / fleet）時意為「停用、淘汰、讓…退役」！",
+          "C. appoint — ❌ 任命（職位），後接人。",
+          "D. enroll — ❌ 報名、註冊（enroll in）。"
+        ],
+        vocabNotes: [
+          { w: "retire", pos: "v.", grammar: "不及物：人退休（retire from）；及物：停用舊系統／商標（retire an old logo）", zh: "1. 退休 2. 停用、退役" }
+        ],
+        trapAlert: "⚠️ 多益 G-4 一字多義陷阱：別以為 retire 只能用在人身上，retire a logo / retire old machinery 是超道地的商務用法！"
+      },
+      {
+        id: "tg-05",
+        type: "grammar",
+        label: "📖 多益 G 文法重點（so that 目的子句）· Q5",
+        q: "The grand opening ceremony was rescheduled to Saturday _______ the mayor could attend and deliver a speech.",
+        opts: [
+          "A. so that",
+          "B. such as",
+          "C. due to",
+          "D. except for"
+        ],
+        ans: 0,
+        optionDetails: [
+          "A. so that — ✅ 正解！連接詞片語「以便、為了」，後面必接完整子句（常搭配 can / could / may / will）！",
+          "B. such as — ❌ 介系詞「例如」，後接名詞。",
+          "C. due to — ❌ 介系詞「因為」，後接名詞。",
+          "D. except for — ❌ 介系詞「除了…之外」，後接名詞。"
+        ],
+        vocabNotes: [
+          { w: "so that + S + can/could + V", pos: "目的連接詞", grammar: "後面一定接完整子句（有動詞）；若後面只接原形動詞則用 in order to + V", zh: "以便、為了讓…" }
+        ],
+        trapAlert: "⚠️ 看到空格後有「主詞 + could/can + 原形動詞」，立刻秒選連接詞 so that！"
+      },
+      {
+        id: "tg-06",
+        type: "grammar",
+        label: "📖 多益 G 文法重點（名詞 remainder 餘款）· Q6",
+        q: "A 40 percent deposit is required at booking, and the _______ is due upon completion of the landscaping work.",
+        opts: [
+          "A. remain",
+          "B. remains",
+          "C. remained",
+          "D. remainder"
+        ],
+        ans: 3,
+        optionDetails: [
+          "A. remain — ❌ 動詞原形，無法放定冠詞 the 後面當主詞。",
+          "B. remains — ❌ 當名詞複數指「遺骸、遺跡（ancient remains）」，且不配單數動詞 is。",
+          "C. remained — ❌ 過去式動詞。",
+          "D. remainder — ✅ 正解！單數名詞「剩餘部分、餘款」，完美搭配 the ___ is due！"
+        ],
+        vocabNotes: [
+          { w: "remainder", pos: "n. (單數)", grammar: "財務付款必考：pay the remainder upon completion（完工時支付餘款）", zh: "剩餘部分、餘款" },
+          { w: "deposit", pos: "n. / v.", grammar: "訂金、押金；存款", zh: "訂金、押金" }
+        ],
+        trapAlert: "⚠️ 多益 G-10 高難度詞性題：the remainder（餘款，配單數 is）vs remains（遺跡／剩菜，配複數 are）！"
+      },
+      {
+        id: "tg-07",
+        type: "grammar",
+        label: "📖 多益 G 文法重點（詞性：analytical skills）· Q7",
+        q: "Automating routine data entry allows staff to focus on projects that require stronger _______ skills.",
+        opts: [
+          "A. analyze",
+          "B. analysis",
+          "C. analytical",
+          "D. analytically"
+        ],
+        ans: 2,
+        optionDetails: [
+          "A. analyze — ❌ 動詞「分析」。",
+          "B. analysis — ❌ 名詞「分析」，修飾名詞 skills 應優先用正宗形容詞。",
+          "C. analytical — ✅ 正解！形容詞「分析的」，固定職場搭配 analytical skills（分析能力）！",
+          "D. analytically — ❌ 副詞，不能修飾名詞 skills。"
+        ],
+        vocabNotes: [
+          { w: "analytical", pos: "adj.", grammar: "字族：analyze (v.) / analysis (n. 複數 analyses) / analyst (n. 分析師) / analytical (adj.)", zh: "分析的、善於分析的" }
+        ],
+        trapAlert: "⚠️ 順便記不規則複數：analysis（單數）→ analyses（複數），同 basis → bases、crisis → crises！"
+      },
+      {
+        id: "tg-08",
+        type: "reading",
+        label: "📄 多益 G 閱讀重點（倉庫自動化可行性報告）· Q8",
+        passageTitle: "商務電郵 · Warehouse Robotics Feasibility Study",
+        passage: "<b>From:</b> Brian Chen &lt;bchen@nordicgoods.com&gt;<br><b>Subject:</b> Feasibility of Warehouse Robotics<br><br>Dear Ms. Keller,<br>Following our strategy meeting last week, I researched the feasibility of deploying automated robots at our main warehouse. Despite the high initial expenditure, I believe we will save substantially in the long run. <b>For one thing</b>, robots can perform repetitive sorting tasks around the clock without errors. This frees up our team to concentrate on complex logistics planning.<br><br>I have attached a brief summary comparing the upfront costs and long-term benefits of adopting this technology. Let me know when you are available to review it.",
+        q: "What is one advantage of warehouse robots mentioned by Brian Chen?",
+        opts: [
+          "A. They require zero upfront investment.",
+          "B. They can handle repetitive sorting continuously without mistakes.",
+          "C. They are already installed in every overseas branch.",
+          "D. They eliminate the need for logistics planning."
+        ],
+        ans: 1,
+        optionDetails: [
+          "A. 不需要任何前期投資 — ❌ 原文說前期支出很高（high initial expenditure）。",
+          "B. 可以持續無誤地處理重複性分類工作 — ✅ 正解！原文 perform repetitive sorting tasks around the clock without errors（around the clock ＝ 全天候 24 小時連續不斷）！",
+          "C. 已安裝於所有海外分店 — ❌ 目前僅在研究可行性（feasibility）階段。",
+          "D. 消除物流規劃需求 — ❌ 是讓員工更能專注於複雜的物流規劃（concentrate on complex logistics planning）。"
+        ],
+        vocabNotes: [
+          { w: "feasibility", pos: "n.", grammar: "feasibility study（可行性研究）", zh: "可行性" },
+          { w: "expenditure", pos: "n.", grammar: "initial expenditure（初期支出 ＝ upfront cost）", zh: "支出、經費開銷" },
+          { w: "For one thing", pos: "轉折片語", grammar: "多益 Part 6 常考舉例片語：一來…、首先…", zh: "一來、舉個例子來說" },
+          { w: "around the clock", pos: "phr.", grammar: "＝ 24 hours a day / continuously", zh: "全天候、日以繼夜地" }
+        ],
+        trapAlert: "⚠️ 多益 G-10 必背片語：in the long run（從長遠來看）、For one thing（一來／舉例而言）、around the clock（全天候）！"
+      }
+    ]
   }
 ];
