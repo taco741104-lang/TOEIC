@@ -195,5 +195,674 @@ window.CUSTOM_REVIEW_SETS = [
         trapAlert: "⚠️ 閱讀必防「張冠李戴陷阱」：題目問第一段「退差價」條件，選項 C 故意拿第二段「會員滿額禮」來干擾！先看題目關鍵字再定位段落就能避開。"
       }
     ]
+  },
+  {
+    id: "yt42-master-set",
+    title: "實戰第 2 回（42 支 YT 名師精華全真練習）· 聽力＋文法＋字根＋閱讀",
+    date: "2026-12-08",
+    sourceNote: "將你分享的 42 支 YT 影片（Ricky 英語小蛋糕、尚老師、Clark、Jennifer、萊特教室、English 1314、750必備30字）直接轉化為 10 題擬真練習題，不用只看影片，直接刷題檢驗！",
+    driveLink: "",
+    questions: [
+      {
+        id: "yt42-01",
+        type: "listening",
+        label: "🎧 聽力實戰（750 必備 30 字職場對話）· Q1",
+        audioSrc: "",
+        audioScript: "M: Hi, Rachel. Did the finance committee approve our proposal for the green office initiative?\nW: Yes, they allocated extra funds for it this quarter. They also want the marketing and operations departments to collaborate closely so we can implement the new recycling policy starting next month.",
+        audioZh: "男：嗨 Rachel，財務委員會核准我們的綠色辦公室倡議提案了嗎？\n女：核准了，他們本季撥了額外資金給這個計畫。他們也希望行銷部和營運部密切合作，好讓我們下個月起實施新的回收政策。",
+        q: "What did the finance committee decide to do?",
+        opts: [
+          "A. Postpone the recycling policy until next year",
+          "B. Provide additional funding for the new initiative",
+          "C. Merge the marketing and operations departments",
+          "D. Cancel the quarterly budget review"
+        ],
+        ans: 1,
+        optionDetails: [
+          "A. 將回收政策延至明年 — ❌ 原文說下個月起開始實施（starting next month）。",
+          "B. 為新計畫提供額外資金 — ✅ 正解！原文 allocated extra funds（撥出額外資金）對應 provide additional funding（同義替換）。",
+          "C. 合併行銷與營運部 — ❌ 原文是要求兩部門合作（collaborate），並非合併（merge）。",
+          "D. 取消季度預算審查 — ❌ 原文未提及。"
+        ],
+        vocabNotes: [
+          { w: "allocate", pos: "v.", grammar: "allocate + 資源/資金 + for/to + 對象", zh: "分配、撥出（資金）" },
+          { w: "initiative", pos: "n.", grammar: "常搭動詞 launch / approve an initiative", zh: "新措施、倡議計畫" },
+          { w: "collaborate", pos: "v.", grammar: "不及物動詞，常搭 with 或 closely", zh: "合作、協作" },
+          { w: "implement", pos: "v.", grammar: "及物動詞，常接受詞 policy / plan / system", zh: "實施、執行" }
+        ],
+        trapAlert: "⚠️ 750+ 必背同義替換：allocate extra funds ＝ provide additional funding；implement a policy ＝ put a policy into effect。"
+      },
+      {
+        id: "yt42-02",
+        type: "grammar",
+        label: "📖 文法實戰（Ricky · while 五大用法）· Q2",
+        q: "_______ the updated software requires a short training period, it will cut processing time in half.",
+        opts: [
+          "A. During",
+          "B. Despite",
+          "C. While",
+          "D. Because of"
+        ],
+        ans: 2,
+        optionDetails: [
+          "A. During — ❌ 介系詞，後面只能接名詞，不能接主詞＋動詞（requires）。",
+          "B. Despite — ❌ 介系詞，雖然意思也是「儘管」，但後面不可接動詞。",
+          "C. While — ✅ 正解！連接詞放句首可等同 Although（雖然），連接完整子句 the updated software requires...。",
+          "D. Because of — ❌ 介系詞片語，且因果語意與前後轉折不合。"
+        ],
+        vocabNotes: [
+          { w: "while", pos: "conj.", grammar: "句首常表「雖然（＝ although）」；句中常表「當…」或「然而（對比）」", zh: "雖然；然而；當…時" },
+          { w: "cut ... in half", pos: "phr.", grammar: "商業數據高頻表達：將時間/成本減半", zh: "減半、縮減一半" }
+        ],
+        trapAlert: "⚠️ Ricky 老師必考提醒：先數動詞引擎（requires 與 will cut 共 2 個），立刻刪掉三個介系詞 A/B/D，秒選 While！"
+      },
+      {
+        id: "yt42-03",
+        type: "grammar",
+        label: "📖 文法實戰（Ricky · rather than 平行對稱）· Q3",
+        q: "Management decided to upgrade the existing servers _______ purchase an entirely new system.",
+        opts: [
+          "A. instead of",
+          "B. rather than",
+          "C. despite",
+          "D. whereas"
+        ],
+        ans: 1,
+        optionDetails: [
+          "A. instead of — ❌ 介系詞，後面必須接 V-ing（purchasing），不能接原形動詞 purchase。",
+          "B. rather than — ✅ 正解！對等平行結構，對應前面的原形動詞 (to) upgrade，後面直接接原形動詞 purchase！",
+          "C. despite — ❌ 介系詞，後接名詞/V-ing，且語意不合。",
+          "D. whereas — ❌ 連接詞，後面必須接完整主詞＋動詞。"
+        ],
+        vocabNotes: [
+          { w: "rather than", pos: "conj.", grammar: "前後詞性必對稱：to V rather than (to) V / V-ing rather than V-ing", zh: "而不是、寧願…而不…" },
+          { w: "existing", pos: "adj.", grammar: "放在名詞前表示「現有的、既有的」", zh: "現有的" }
+        ],
+        trapAlert: "⚠️ 超高頻陷阱：instead of 後面必接 V-ing/名詞；看到原形動詞對稱（upgrade ... purchase），秒選 rather than！"
+      },
+      {
+        id: "yt42-04",
+        type: "grammar",
+        label: "📖 文法實戰（萊特＆Ricky · 獨立分詞構句）· Q4",
+        q: "Weather _______, the company's annual outdoor charity run will begin at 8:00 AM sharp.",
+        opts: [
+          "A. permits",
+          "B. permitted",
+          "C. permitting",
+          "D. to permit"
+        ],
+        ans: 2,
+        optionDetails: [
+          "A. permits — ❌ 若選 permits 會變成兩個動詞沒有連接詞（缺 If）。",
+          "B. permitted — ❌ 天氣是主動「允許（條件許可）」，不是被允許。",
+          "C. permitting — ✅ 正解！獨立分詞構句固定用法：Weather permitting（＝ If weather permits，如果天氣允許），前後主詞不同所以保留 Weather。",
+          "D. to permit — ❌ 不定詞不合獨立分詞構句結構。"
+        ],
+        vocabNotes: [
+          { w: "Weather permitting", pos: "獨立分詞構句", grammar: "原句 If weather permits，省略 If 保留主詞 Weather，動詞主動改 V-ing", zh: "如果天氣允許的話" },
+          { w: "sharp", pos: "adv.", grammar: "放在整點時間後面：at 8:00 AM sharp（準時八點）", zh: "準時地" }
+        ],
+        trapAlert: "⚠️ 必背兩大獨立分詞構句：Weather permitting（天氣允許的話）、Time permitting（時間允許的話），一律用主動 -ing！"
+      },
+      {
+        id: "yt42-05",
+        type: "grammar",
+        label: "📖 文法實戰（Ricky · 5 秒假設語氣）· Q5",
+        q: "If the regional manager _______ about the shipping delay earlier, she would have notified the client immediately.",
+        opts: [
+          "A. knows",
+          "B. knew",
+          "C. had known",
+          "D. would know"
+        ],
+        ans: 2,
+        optionDetails: [
+          "A. knows — ❌ 現在簡單式，應搭配主句 will + V。",
+          "B. knew — ❌ 過去簡單式（與現在相反），主句應為 would + 原形 V（無 have p.p.）。",
+          "C. had known — ✅ 正解！看到主句 would have notified（would have + p.p.），代表與過去事實相反，If 子句必選過去完成式 had + p.p.！",
+          "D. would know — ❌ If 條件子句內不可用 would。"
+        ],
+        vocabNotes: [
+          { w: "notify", pos: "v.", grammar: "notify + 人 + of + 事 / notify + 人 + that 子句", zh: "通知" },
+          { w: "earlier", pos: "adv.", grammar: "常暗示「過去沒做到」的假設語氣時間點", zh: "早一點、先前" }
+        ],
+        trapAlert: "⚠️ 5 秒秒殺公式：主句看到 would have + p.p. → If 子句直接找 had + p.p.！"
+      },
+      {
+        id: "yt42-06",
+        type: "grammar",
+        label: "📖 文法實戰（尚老師 10 秒詞類題 · 字根 dict）· Q6",
+        q: "Consumer demand for winter coats rose _______ after the unexpected cold snap last week.",
+        opts: [
+          "A. predict",
+          "B. predictable",
+          "C. predictably",
+          "D. prediction"
+        ],
+        ans: 2,
+        optionDetails: [
+          "A. predict — ❌ 動詞「預測」，句中已有主要動詞 rose。",
+          "B. predictable — ❌ 形容詞「可預測的」，無法修飾一般動詞 rose。",
+          "C. predictably — ✅ 正解！修飾動詞 rose（上升）必須用副詞 -ly，意為「如預期地上升」。",
+          "D. prediction — ❌ 名詞「預測」，無法接在不及物動詞 rose 後方。"
+        ],
+        vocabNotes: [
+          { w: "predictably", pos: "adv.", grammar: "字根 pre(先) + dict(說) + able(形) + ly(副)", zh: "可預期地、不出所料地" },
+          { w: "rise / rose / risen", pos: "v. (不及物)", grammar: "後面不接受詞，常接副詞（rose sharply / predictably）", zh: "上升、增加" }
+        ],
+        trapAlert: "⚠️ 尚老師鐵律：四個選項同一字族不同字尾就是「3 秒詞類題」！看到不及物動詞 rose 後面直接填副詞 -ly！"
+      },
+      {
+        id: "yt42-07",
+        type: "grammar",
+        label: "📖 字根實戰（Jennifer & Clark · mit 字根家族）· Q7",
+        q: "All travel reimbursement claims must be _______ to the accounting office within ten business days.",
+        opts: [
+          "A. dismissed",
+          "B. omitted",
+          "C. submitted",
+          "D. transmitted"
+        ],
+        ans: 2,
+        optionDetails: [
+          "A. dismissed — ❌ dis(走)+miss(送)＝解散、解僱、駁回，語意不合。",
+          "B. omitted — ❌ o(掉)+mit(送)＝省略、遺漏，語意不合。",
+          "C. submitted — ✅ 正解！sub(呈上)+mit(送)＝提交、呈交，常搭配 submit a claim/report to + 部門。",
+          "D. transmitted — ❌ trans(跨)+mit(送)＝傳輸（訊號、病毒、電子資料），不搭報帳申請單。"
+        ],
+        vocabNotes: [
+          { w: "submit", pos: "v.", grammar: "submit + 文件 + to + 單位（過去分詞雙寫 t：submitted）", zh: "提交、呈交" },
+          { w: "omit", pos: "v.", grammar: "過去分詞雙寫 t：omitted", zh: "省略、遺漏" },
+          { w: "dismiss", pos: "v.", grammar: "dismiss employees (解僱) / dismiss a rumor (駁斥謠言)", zh: "解散、解僱、駁回" }
+        ],
+        trapAlert: "⚠️ mit/miss（送）家族拼字提醒：單音節重音在後（submit / permit / admit / commit / omit / remit），加 -ed/-ing 都要雙寫 t！"
+      },
+      {
+        id: "yt42-08",
+        type: "grammar",
+        label: "📖 文法實戰（English 1314 & Ricky · 12 時態）· Q8",
+        q: "Over the past five years, the electronics firm _______ its overseas distribution network significantly.",
+        opts: [
+          "A. expands",
+          "B. expanded",
+          "C. has expanded",
+          "D. will expand"
+        ],
+        ans: 2,
+        optionDetails: [
+          "A. expands — ❌ 現在簡單式表習慣或事實，無法表現「過去五年持續至今」。",
+          "B. expanded — ❌ 過去簡單式用於明確過去時間點（如 in 2021 / last year）。",
+          "C. has expanded — ✅ 正解！看到關鍵時間片語 Over the past five years（過去五年來），必配現在完成式 have/has + p.p.！",
+          "D. will expand — ❌ 未來式與 past five years 矛盾。"
+        ],
+        vocabNotes: [
+          { w: "over the past + 時間", pos: "時間副詞片語", grammar: "多益現在完成式黃金訊號（同 in the last + 時間 / since + 過去時間點）", zh: "在過去…期間" },
+          { w: "distribution network", pos: "n.", grammar: "商業物流高頻詞組", zh: "配銷網絡、經銷網" }
+        ],
+        trapAlert: "⚠️ 時態關鍵字區分：看到 last year（單純過去）→ V-ed；看到 in/over the last 5 years（持續至今）→ have/has + p.p.！"
+      },
+      {
+        id: "yt42-09",
+        type: "grammar",
+        label: "📖 文法實戰（Ricky · 10 大介系詞常犯錯）· Q9",
+        q: "Employees must comply _______ all data privacy guidelines when working remotely.",
+        opts: [
+          "A. to",
+          "B. with",
+          "C. for",
+          "D. at"
+        ],
+        ans: 1,
+        optionDetails: [
+          "A. to — ❌ 常見錯誤！conform 才配 to（conform to），comply 絕不配 to。",
+          "B. with — ✅ 正解！固定搭配 comply with + 規定/法律/準則（＝ abide by / conform to）。",
+          "C. for — ❌ 不搭 comply。",
+          "D. at — ❌ 不搭 comply。"
+        ],
+        vocabNotes: [
+          { w: "comply with", pos: "v. + prep.", grammar: "名詞片語為 in compliance with（符合…）", zh: "遵守、符合" },
+          { w: "remotely", pos: "adv.", grammar: "work remotely（遠距工作 ＝ work from home）", zh: "遠距地" }
+        ],
+        trapAlert: "⚠️ 介系詞死背鐵三角：comply WITH ＝ conform TO ＝ abide BY（全都是「遵守」！）"
+      },
+      {
+        id: "yt42-10",
+        type: "reading",
+        label: "📄 閱讀實戰（尚老師多篇閱讀定位法）· Q10",
+        passageTitle: "商務雙訊 · Q4 Sales Projections & Incentive Program",
+        passage: "<b>[Memo 1 — Oct 10]</b><br>To: All Sales Representatives<br>Thanks to strong Q3 performance, our Q4 sales projections look highly promising. To maintain momentum, management is introducing a year-end incentive program: any representative who exceeds their quarterly target by 15% will receive a complimentary three-day resort package.<br><br><b>[Email — Nov 18]</b><br>Hi David, I just checked the latest figures—you are already at 118% of your Q4 target! Please contact HR by December 5 to select your preferred travel dates for next spring.",
+        q: "What is indicated about David?",
+        opts: [
+          "A. He works in the human resources department.",
+          "B. He has qualified for the complimentary resort package.",
+          "C. He missed his third-quarter sales target.",
+          "D. He will relocate to a new branch next spring."
+        ],
+        ans: 1,
+        optionDetails: [
+          "A. 他在人資部工作 — ❌ 信件叫他聯繫 HR，可見他是業務員而非人資。",
+          "B. 他已符合免費度假行程資格 — ✅ 正解！跨篇整合：Memo 1 規定超越目標 15%（即達 115%）即可獲獎，Email 指出 David 已達 118%！",
+          "C. 他沒達標第三季業績 — ❌ 原文說 Q3 表現強勁（strong Q3 performance）。",
+          "D. 他明年春天要調職 — ❌ 原文是指明年春天去度假旅遊（travel dates）。"
+        ],
+        vocabNotes: [
+          { w: "projection", pos: "n.", grammar: "sales projections（銷售預測 ＝ forecast）", zh: "預測、預估" },
+          { w: "incentive", pos: "n.", grammar: "incentive program（獎勵計畫）", zh: "激勵措施、獎金誘因" },
+          { w: "exceed", pos: "v.", grammar: "exceed a target / budget（超越目標／預算）", zh: "超過、超越" }
+        ],
+        trapAlert: "⚠️ 尚老師多篇閱讀核心心法：跨篇題一定會把「第一篇的門檻數字（15%）」跟「第二篇的實際數字（118%）」配對，先看題目再對照兩篇數字就能秒解！"
+      }
+    ]
+  },
+  {
+    id: "xuan-vocab-set",
+    title: "實戰第 3 回（旋元佑文法＆多益必備單字大全核心特訓）· 8 題",
+    date: "2026-12-08",
+    sourceNote: "整合你雲端《旋元佑文法／文法解題／英文字匯》核心句型觀念（五大句型補語、簡化子句、名詞子句）與《粉絲專屬-多益必備單字大全》高頻字彙與 40 組同義詞！",
+    driveLink: "",
+    questions: [
+      {
+        id: "xv-01",
+        type: "grammar",
+        label: "📖 旋元佑核心（五大句型與受詞補語）· Q1",
+        q: "The board of directors found the external auditor's report extremely _______.",
+        opts: [
+          "A. inform",
+          "B. information",
+          "C. informative",
+          "D. informatively"
+        ],
+        ans: 2,
+        optionDetails: [
+          "A. inform — ❌ 動詞原形，無法當受詞補語修飾名詞 report。",
+          "B. information — ❌ 名詞，不能被副詞 extremely 修飾。",
+          "C. informative — ✅ 正解！S + V (found) + O (report) + OC (形容詞補語 informative)，意為「覺得這份報告極具資訊價值」。",
+          "D. informatively — ❌ 副詞不能當作受詞補語說明 report 的特質。"
+        ],
+        vocabNotes: [
+          { w: "find / consider / keep / make + O + Adj", pos: "第五大句型 S+V+O+OC", grammar: "旋元佑文法核心：這些動詞後面常接「受詞＋形容詞補語」，千萬別選成副詞 -ly！", zh: "覺得／認為／保持／使…處於某狀態" },
+          { w: "informative", pos: "adj.", grammar: "動詞 inform + -ative（富含資訊的）", zh: "有幫助的、內容豐富的" }
+        ],
+        trapAlert: "⚠️ 多益 Part 5 超愛考 S + V + O + OC！看到 find / consider / make / keep + 名詞 + 空格，90% 填「形容詞」不是副詞！"
+      },
+      {
+        id: "xv-02",
+        type: "grammar",
+        label: "📖 旋元佑核心（名詞子句 what vs that）· Q2",
+        q: "_______ the committee decides at tomorrow's meeting will determine our annual hiring budget.",
+        opts: [
+          "A. That",
+          "B. What",
+          "C. Which",
+          "D. Who"
+        ],
+        ans: 1,
+        optionDetails: [
+          "A. That — ❌ that 引導名詞子句時，子句內必須結構完整（不缺主詞或受詞）；但 decides 缺少受詞！",
+          "B. What — ✅ 正解！what ＝ the thing that，同時當作 decides 的受詞與整個主詞子句的引導詞，意為「委員會明天決定的事情」。",
+          "C. Which — ❌ 表「哪一個（有限範圍選擇）」，語意不符。",
+          "D. Who — ❌ 指人，無法當 decides 的決定事項。"
+        ],
+        vocabNotes: [
+          { w: "What + S + V（缺受詞）", pos: "名詞子句", grammar: "整串當單數主詞，後面配單數動詞（will determine / is）", zh: "…的事情" },
+          { w: "determine", pos: "v.", grammar: "determine + N / whether 子句", zh: "決定、確定" }
+        ],
+        trapAlert: "⚠️ 旋元佑秒判口訣：看名詞子句裡「有沒有缺名詞」！完整不缺 → 選 that；缺主詞或受詞 → 選 what！"
+      },
+      {
+        id: "xv-03",
+        type: "grammar",
+        label: "📖 單字大全必考（財務／貿易高頻字）· Q3",
+        q: "Non-profit educational organizations are _______ from paying local property taxes.",
+        opts: [
+          "A. adjourned",
+          "B. endorsed",
+          "C. exempt",
+          "D. gross"
+        ],
+        ans: 2,
+        optionDetails: [
+          "A. adjourned — ❌ 動詞 adjourn（休會、延期），多搭配會議（adjourn the meeting）。",
+          "B. endorsed — ❌ 動詞 endorse（贊同、背書、代言），語意不合。",
+          "C. exempt — ✅ 正解！固定片語 be exempt from + N/V-ing（免除…、豁免…），多益財務稅務超高頻！",
+          "D. gross — ❌ 形容詞「總共的、毛利的」（如 gross income 總收入）。"
+        ],
+        vocabNotes: [
+          { w: "exempt", pos: "adj. / v.", grammar: "固定搭配：be exempt from + N/V-ing；名詞 exemption（豁免）", zh: "免除的、豁免的" },
+          { w: "adjourn", pos: "v.", grammar: "會議結束休會：The meeting was adjourned at 5 PM.", zh: "休會、暫時延期" },
+          { w: "endorse", pos: "v.", grammar: "endorse a proposal / product（支持提案／代言產品）", zh: "贊同、背書、代言" }
+        ],
+        trapAlert: "⚠️ 來自《多益必備單字大全》財務必背群：deficit（赤字）、depreciation（折舊/貶值）、tariff（關稅）、exempt from（免除）！"
+      },
+      {
+        id: "xv-04",
+        type: "grammar",
+        label: "📖 單字大全必考（40 組高頻同義詞）· Q4",
+        q: "Every employee undergoes an annual performance _______ to discuss career goals and salary adjustments.",
+        opts: [
+          "A. appraisal",
+          "B. corridor",
+          "C. pastime",
+          "D. tariff"
+        ],
+        ans: 0,
+        optionDetails: [
+          "A. appraisal — ✅ 正解！performance appraisal ＝ evaluation / assessment（績效評估、考核），人事管理超高頻！",
+          "B. corridor — ❌ 走廊（＝ hallway），語意不合。",
+          "C. pastime — ❌ 消遣、嗜好（＝ hobby），語意不合。",
+          "D. tariff — ❌ 關稅（貿易用語），語意不合。"
+        ],
+        vocabNotes: [
+          { w: "appraisal", pos: "n.", grammar: "同義字組：appraisal ＝ assessment ＝ evaluation", zh: "評估、績效考核、估價" },
+          { w: "undergo", pos: "v.", grammar: "後接手術、訓練、維修、考核（undergo training/maintenance）", zh: "經歷、接受" }
+        ],
+        trapAlert: "⚠️ 《多益必備單字大全》必背 40 組同義詞：appraisal＝evaluation、brochure＝pamphlet＝booklet、correspondence＝communication、remuneration＝reward/pay！"
+      },
+      {
+        id: "xv-05",
+        type: "grammar",
+        label: "📖 旋元佑核心（簡化子句：介系詞＋V-ing）· Q5",
+        q: "Before _______ any binding contract, the legal team must verify all liability clauses.",
+        opts: [
+          "A. sign",
+          "B. signed",
+          "C. signing",
+          "D. signature"
+        ],
+        ans: 2,
+        optionDetails: [
+          "A. sign — ❌ 介系詞/連接詞簡化後不可直接接原形動詞。",
+          "B. signed — ❌ 後方有名詞受詞 any binding contract，表主動動作不可用被動 signed。",
+          "C. signing — ✅ 正解！原句 Before the legal team signs any binding contract，前後主詞相同省略主詞，主動動作改為 V-ing！",
+          "D. signature — ❌ 名詞「簽名」後面不能直接接受詞 contract。"
+        ],
+        vocabNotes: [
+          { w: "liability", pos: "n.", grammar: "法律／保險高頻字（同義詞：responsibility）", zh: "法律責任、負債" },
+          { w: "binding", pos: "adj.", grammar: "a legally binding contract（具法律約束力的合約）", zh: "有約束力的" }
+        ],
+        trapAlert: "⚠️ 看到 Before / After / Upon + 空格 + 名詞受詞 → 主動直接選 V-ing！"
+      },
+      {
+        id: "xv-06",
+        type: "grammar",
+        label: "📖 單字大全必考（會議與協商高頻字）· Q6",
+        q: "After hours of negotiation, both sides finally reached a mutually acceptable _______.",
+        opts: [
+          "A. settlement",
+          "B. novice",
+          "C. stapler",
+          "D. odor"
+        ],
+        ans: 0,
+        optionDetails: [
+          "A. settlement — ✅ 正解！reach a settlement（達成和解／協議），為商務談判與會議高頻字。",
+          "B. novice — ❌ 新手、初學者，語意不合。",
+          "C. stapler — ❌ 釘書機（辦公室文具）。",
+          "D. odor — ❌ 氣味（＝ smell）。"
+        ],
+        vocabNotes: [
+          { w: "settlement", pos: "n.", grammar: "動詞 settle（解決、結清帳款）；reach a settlement（達成協議）", zh: "協議、和解、結算" },
+          { w: "mutually", pos: "adv.", grammar: "mutually beneficial / acceptable（互惠的／雙方皆可接受的）", zh: "互相地、共同地" }
+        ],
+        trapAlert: "⚠️ 會議談判必背字群：amendment（修正案）、concede（讓步）、dispute（糾紛）、reconcile（調解）、settlement（協議）。"
+      },
+      {
+        id: "xv-07",
+        type: "grammar",
+        label: "📖 單字大全必考（商務通信與文件）· Q7",
+        q: "Please keep all written _______ with the supplier in the project folder for future reference.",
+        opts: [
+          "A. correspondence",
+          "B. intermission",
+          "C. exemption",
+          "D. buyout"
+        ],
+        ans: 0,
+        optionDetails: [
+          "A. correspondence — ✅ 正解！不可數名詞，指「書信往來、電子郵件通信紀錄」（同義詞 communication）。",
+          "B. intermission — ❌ 中場休息時間（＝ pause / break）。",
+          "C. exemption — ❌ 豁免、免除。",
+          "D. buyout — ❌ 收購企業（＝ takeover）。"
+        ],
+        vocabNotes: [
+          { w: "correspondence", pos: "n. (不可數)", grammar: "不可加 s！常搭配 written / email correspondence", zh: "通信、書信往來" },
+          { w: "for future reference", pos: "phr.", grammar: "商用信件結尾超高頻片語", zh: "以供日後參考" }
+        ],
+        trapAlert: "⚠️ 不可數名詞必背提醒：correspondence（通信）、merchandise（商品）、equipment（設備）、luggage（行李）都不可加 s！"
+      },
+      {
+        id: "xv-08",
+        type: "reading",
+        label: "📄 閱讀實戰（企業併購與人事公告）· Q8",
+        passageTitle: "新聞稿 · Corporate Merger & Remuneration Update",
+        passage: "<b>Apex Logistics</b> announced today that it has completed the buyout of Harbor Freight Solutions. The merger will integrate both companies' regional warehouses and expand long-range shipping routes across Southeast Asia.<br><br>Management emphasized that no staff layoffs are planned. All current employees will retain their permanent contracts, and an updated pamphlet outlining enhanced pension and remuneration benefits will be distributed next Monday.",
+        q: "What will employees receive next Monday?",
+        opts: [
+          "A. A new warehouse access badge",
+          "B. A booklet explaining improved pay and pension benefits",
+          "C. Notice of temporary staff layoffs",
+          "D. An invitation to a trade tariff seminar"
+        ],
+        ans: 1,
+        optionDetails: [
+          "A. 新倉庫門禁卡 — ❌ 原文未提及門禁卡。",
+          "B. 說明更優渥薪資與退休金福利的小冊子 — ✅ 正解！原文 pamphlet（小冊子）對應 booklet；enhanced pension and remuneration benefits 對應 improved pay and pension benefits！",
+          "C. 暫時裁員通知 — ❌ 原文強調 no staff layoffs are planned（無裁員計畫）。",
+          "D. 關稅研討會邀請 — ❌ 原文未提及。"
+        ],
+        vocabNotes: [
+          { w: "buyout / merger", pos: "n.", grammar: "buyout ＝ takeover（收購）；merger（合併）", zh: "收購／合併" },
+          { w: "remuneration", pos: "n. (不可數)", grammar: "正式商業字，同義詞 reward / compensation / pay", zh: "報酬、酬勞、薪資" },
+          { w: "pamphlet", pos: "n.", grammar: "同義字組：pamphlet ＝ brochure ＝ booklet", zh: "小冊子、宣傳單" }
+        ],
+        trapAlert: "⚠️ 多益閱讀同義替換示範：pamphlet → booklet；enhanced → improved；remuneration → pay！"
+      }
+    ]
+  },
+  {
+    id: "photos-1120-1205-set",
+    title: "實戰第 4 回（11/20–12/05 課堂 185 張照片重點擬真考題）· 8 題",
+    date: "2026-12-08",
+    sourceNote: "整合你雲端《2027電腦整理/.../文字照片》185 張課堂照片核心考點：11/21 廣告簽核對話、11/27 必接 to V 與動詞+人+to V 總表、12/05 進階被動語態（have sth done / need + V-ing）所編寫的原創擬真題！",
+    driveLink: "",
+    questions: [
+      {
+        id: "ph-01",
+        type: "listening",
+        label: "🎧 聽力實戰（11/21 廣告活動簽核對話）· Q1",
+        audioSrc: "",
+        audioScript: "W1: Have you heard back from our creative director about next quarter's print and TV ad campaign?\nW2: Not yet, and it's starting to hold up production. We really can't sign off on the final layout until she approves the budget.\nW1: Let me give her a call right now. The last thing we need is another round of last-minute revisions.",
+        audioZh: "女1：你有收到創意總監關於下一季平面與電視廣告活動的回覆嗎？\n女2：還沒，這已經開始拖延製作進度了。在她核准預算前，我們真的無法簽核最終版面。\n女1：我現在馬上打給她。我們現在最不需要的就是再來一輪臨時大改稿。",
+        q: "What does the first woman offer to do?",
+        opts: [
+          "A. Redesign the television commercial",
+          "B. Contact the creative director by phone",
+          "C. Approve the advertising budget herself",
+          "D. Cancel the print advertisement"
+        ],
+        ans: 1,
+        optionDetails: [
+          "A. 重新設計電視廣告 — ❌ 原文兩人都不希望再改稿。",
+          "B. 打電話聯繫創意總監 — ✅ 正解！原文 Let me give her a call right now 對應 contact her by phone。",
+          "C. 自己核准廣告預算 — ❌ 她們必須等創意總監核准才能簽核（sign off on）。",
+          "D. 取消平面廣告 — ❌ 原文未提及取消。"
+        ],
+        vocabNotes: [
+          { w: "sign off on", pos: "phr.", grammar: "商業審核超高頻片語（＝ formally approve）", zh: "簽核、正式批准" },
+          { w: "the last thing we need", pos: "慣用語", grammar: "多益聽力 Part 3 語氣題必考：最不想發生的事！", zh: "我們最不需要／最怕發生的事" },
+          { w: "hold up", pos: "phr.", grammar: "hold up production / traffic（拖延進度／堵住交通）", zh: "延誤、阻礙" }
+        ],
+        trapAlert: "⚠️ 聽力慣用語陷阱：The last thing we need is... 不是「我們最後需要的東西」，而是「我們最不需要（最怕遇到）的事」！"
+      },
+      {
+        id: "ph-02",
+        type: "grammar",
+        label: "📖 文法實戰（11/27 講義 · 動詞 + 人 + to V）· Q2",
+        q: "The safety inspector urged all factory supervisors _______ the emergency exits before the audit.",
+        opts: [
+          "A. inspect",
+          "B. inspecting",
+          "C. to inspect",
+          "D. inspected"
+        ],
+        ans: 2,
+        optionDetails: [
+          "A. inspect — ❌ urge 不是使役動詞（make/let/have），後面不可接原形動詞。",
+          "B. inspecting — ❌ urge + 人 後面不接 V-ing。",
+          "C. to inspect — ✅ 正解！11/27 講義核心表：urge / persuade / remind / require / advise / forbid + 人 + to V！",
+          "D. inspected — ❌ 主動檢查動作，不選過去分詞。"
+        ],
+        vocabNotes: [
+          { w: "urge + 人 + to V", pos: "v. 句型", grammar: "同類必背：persuade（說服）、encourage（鼓勵）、forbid（禁止）、warn（警告）+ 人 + to V", zh: "敦促、力勸某人做某事" }
+        ],
+        trapAlert: "⚠️ 對應你 11/27 拍攝的 Chart 14-10 文法表：凡是「叫／勸／提醒／要求／禁止」某人去做某事，結構一律是「動詞 + 人 + to V」！"
+      },
+      {
+        id: "ph-03",
+        type: "grammar",
+        label: "📖 文法實戰（11/27 講義 · 必接 to V 進階動詞）· Q3",
+        q: "Despite the tight schedule, the engineering team managed _______ the prototype ahead of the deadline.",
+        opts: [
+          "A. complete",
+          "B. completing",
+          "C. to complete",
+          "D. completed"
+        ],
+        ans: 2,
+        optionDetails: [
+          "A. complete — ❌ manage 後面不可直接接原形動詞。",
+          "B. completing — ❌ manage 屬於必接不定詞 to V 的動詞。",
+          "C. to complete — ✅ 正解！manage to V 意為「設法成功做到…」，為多益必考不定詞動詞。",
+          "D. completed — ❌ 語法結構不合。"
+        ],
+        vocabNotes: [
+          { w: "manage to V", pos: "v. + to V", grammar: "同表必背：consent to V（同意）、deserve to V（值得）、hesitate to V（猶豫）、struggle to V（努力掙扎）", zh: "設法做到、成功完成" },
+          { w: "ahead of the deadline", pos: "phr.", grammar: "ahead of schedule（進度超前）", zh: "在截止期限之前" }
+        ],
+        trapAlert: "⚠️ 易混淆：manage + N（管理公司/團隊）；manage + to V（設法完成某件困難的事）！"
+      },
+      {
+        id: "ph-04",
+        type: "grammar",
+        label: "📖 文法實戰（12/05 講義 · 使役被動 have sth done）· Q4",
+        q: "Before the visiting executives arrive, we should have the main conference room _______.",
+        opts: [
+          "A. refurbish",
+          "B. refurbishing",
+          "C. refurbished",
+          "D. to refurbish"
+        ],
+        ans: 2,
+        optionDetails: [
+          "A. refurbish — ❌ 會議室是「物品」，無法自己翻修，不能用主動原形。",
+          "B. refurbishing — ❌ 會議室是被翻修的受詞，不用主動 -ing。",
+          "C. refurbished — ✅ 正解！12/05 被動講義核心：have + 物品 + p.p.（請別人把某物弄好，如 have my suit cleaned / have the office painted）！",
+          "D. to refurbish — ❌ 使役動詞 have 後方不接 to V。"
+        ],
+        vocabNotes: [
+          { w: "have + 物 + p.p.", pos: "使役被動句型", grammar: "委託專業人士服務必用：have the car repaired / have the office refurbished", zh: "請人把…處理好" },
+          { w: "refurbish", pos: "v.", grammar: "多益不動產／辦公室高頻字（＝ renovate 翻修）", zh: "翻新、重新裝修" }
+        ],
+        trapAlert: "⚠️ 12/05 講義超重點區分：have + 人 + 原形 V（叫人做）；have + 物 + p.p.（請人把物處理好）！"
+      },
+      {
+        id: "ph-05",
+        type: "grammar",
+        label: "📖 文法實戰（12/05 講義 · need + V-ing 表被動）· Q5",
+        q: "The air-conditioning system on the fourth floor is making strange noises and urgently needs _______.",
+        opts: [
+          "A. inspect",
+          "B. inspecting",
+          "C. inspected",
+          "D. to inspect"
+        ],
+        ans: 1,
+        optionDetails: [
+          "A. inspect — ❌ 動詞 needs 後不可直接接原形。",
+          "B. inspecting — ✅ 正解！12/05 講義特考句型：物 + need + V-ing ＝ 物 + need + to be p.p.（例：This office needs painting ＝ needs to be painted）！",
+          "C. inspected — ❌ 缺少 to be，不可寫 needs inspected。",
+          "D. to inspect — ❌ 主詞是空調系統（物品），若用不定詞必須寫被動 to be inspected。"
+        ],
+        vocabNotes: [
+          { w: "物 + need + V-ing", pos: "特殊被動語法", grammar: "主詞為物品時，need + V-ing 本身就帶有被動意義（＝ need to be p.p.）", zh: "某物需要被…" },
+          { w: "urgently", pos: "adv.", grammar: "形容詞 urgent（緊急的）", zh: "緊急地、迫切地" }
+        ],
+        trapAlert: "⚠️ 看到「物品 + needs + 空格」，只有兩種正確寫法：① needs + V-ing（如 needs cleaning/painting）或 ② needs to be + p.p.！"
+      },
+      {
+        id: "ph-06",
+        type: "grammar",
+        label: "📖 文法實戰（12/05 講義 · 助動詞被動＆過去完成被動）· Q6",
+        q: "Production at the northern plant should not _______ by the temporary supply delay.",
+        opts: [
+          "A. disrupt",
+          "B. be disrupting",
+          "C. be disrupted",
+          "D. have disrupted"
+        ],
+        ans: 2,
+        optionDetails: [
+          "A. disrupt — ❌ 主動原形；後方有 by the temporary supply delay，明顯為被動。",
+          "B. be disrupting — ❌ 主動進行式，語態錯誤。",
+          "C. be disrupted — ✅ 正解！助動詞 should not + be + p.p.（不應該被干擾／中斷）。",
+          "D. have disrupted — ❌ 主動完成式，語態錯誤。"
+        ],
+        vocabNotes: [
+          { w: "disrupt", pos: "v.", grammar: "disruption (n. 中斷、混亂)；常搭交通、生產線、行程", zh: "中斷、干擾、打亂" },
+          { w: "plant", pos: "n.", grammar: "商務文章常指「工廠」（northern plant 北部廠區）", zh: "工廠；植物" }
+        ],
+        trapAlert: "⚠️ 12/05 講義提醒：只有及物動詞才有被動語態；看到空格後有 by + 行為者，立刻鎖定 be + p.p.！"
+      },
+      {
+        id: "ph-07",
+        type: "grammar",
+        label: "📖 文法實戰（12/05 講義 · 被動解僱＆違規字彙）· Q7",
+        q: "Two senior contractors were _______ last month for breaching the company's confidentiality rules.",
+        opts: [
+          "A. dismissed",
+          "B. dismissing",
+          "C. dismiss",
+          "D. dismissal"
+        ],
+        ans: 0,
+        optionDetails: [
+          "A. dismissed — ✅ 正解！were + p.p. 表過去簡單式被動「被解僱」（for + V-ing 表原因）。",
+          "B. dismissing — ❌ 主動進行式，承包商是「被解僱」而非解僱別人。",
+          "C. dismiss — ❌ be 動詞後不可接原形動詞。",
+          "D. dismissal — ❌ 名詞，不能接在主詞 Two contractors + were 後。"
+        ],
+        vocabNotes: [
+          { w: "breach", pos: "v. / n.", grammar: "法律與合約超高頻字：breach a contract / company rules（違約／違規）", zh: "違反、破壞（規定/合約）" },
+          { w: "confidentiality", pos: "n.", grammar: "形容詞 confidential（機密的）", zh: "保密性、機密" }
+        ],
+        trapAlert: "⚠️ 字根複習：dismiss ＝ dis(走) + miss(送) → 解僱／駁回；breach ＝ violate（違反規定）！"
+      },
+      {
+        id: "ph-08",
+        type: "reading",
+        label: "📄 閱讀實戰（辦公室翻修與搬遷通知）· Q8",
+        passageTitle: "內部公告 · Office Refurbishment Schedule",
+        passage: "<b>MEMO: Third-Floor Office Refurbishment</b><br>Starting next Monday, our third-floor offices are being refurbished to install energy-efficient lighting and new acoustic panels. Because Room 304 needs repainting and new carpeting, all weekly team meetings normally held there have been relocated to Conference Room B on the second floor.<br><br>Employees are reminded to have their personal files stored in locked cabinets by Friday at 4:00 PM. Expense claims related to temporary coworking passes must be submitted to Finance before the end of the month.",
+        q: "Why have weekly meetings been moved to the second floor?",
+        opts: [
+          "A. The third-floor elevator is out of order.",
+          "B. Room 304 is scheduled for painting and carpet replacement.",
+          "C. Conference Room B has more locked cabinets.",
+          "D. The finance department requested a larger venue."
+        ],
+        ans: 1,
+        optionDetails: [
+          "A. 三樓電梯故障 — ❌ 原文未提及電梯故障。",
+          "B. 304 室預定重新粉刷與更換地毯 — ✅ 正解！原文 Because Room 304 needs repainting and new carpeting，直接對應！",
+          "C. B 會議室有更多上鎖櫃子 — ❌ 上鎖櫃子是提醒員工收個人檔案用的。",
+          "D. 財務部要求更大場地 — ❌ 財務部僅負責受理共同工作空間的報帳單。"
+        ],
+        vocabNotes: [
+          { w: "relocate", pos: "v.", grammar: "relocate A to B（將 A 搬遷／移至 B）；名詞 relocation", zh: "搬遷、遷移" },
+          { w: "acoustic panel", pos: "n.", grammar: "辨別：這裡指隔音板；若為 review panel 則指審查小組！", zh: "隔音板" }
+        ],
+        trapAlert: "⚠️ 一題複習三個 12/05 文法亮點：are being refurbished（現在進行被動）、needs repainting（物 + need + V-ing 表被動）、have their files stored（have + 物 + p.p.）！"
+      }
+    ]
   }
 ];

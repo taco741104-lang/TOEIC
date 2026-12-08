@@ -65,7 +65,7 @@
 
       <article class="card live">
         <div class="meta"><span class="wk">U2 · 常考字彙</span><span class="badge ok">已納入 E+F 25堂筆記</span></div>
-        <div class="ttl">多益高頻字彙（240 字）＋ 48 組易混淆字對決</div>
+        <div class="ttl">多益高頻字彙（204 字）＋ 38 組易混淆字對決</div>
         <div class="alt">整合基礎 96 字與尚老師多益 E（13 堂）＋多益 F（12 堂）Word 筆記必考一字多義、高頻替換與 38 組易混淆字。支援發音、詞性家族、獨立資料檔可隨時更新。</div>
         <div class="meta"><span>翻卡背誦 + 易混淆字對決 + 速測</span></div>
         <div class="acts">
@@ -114,10 +114,10 @@
       </article>
 
       <article class="card live">
-        <div class="meta"><span class="wk">U7 · 雲端習題深度複習</span><span class="badge ok">專屬客製考場</span></div>
-        <div class="ttl">雲端聽力錄影＋習題照片專屬考題（全選項詳解）</div>
-        <div class="alt">區分「🎧 聽力（附 ▶️ 0.8x/1.0x/1.2x 播放鍵）」、「📖 文法」與「📄 文章閱讀」。公佈答案後展開：A~D 逐選項解析、重要字彙詞性語法、常考與易混淆提醒！</div>
-        <div class="meta"><span>支援雲端持續新增複習回次</span></div>
+        <div class="meta"><span class="wk">U7 · 雲端習題深度複習</span><span class="badge ok">已收錄 5 回 32 題</span></div>
+        <div class="ttl">全真深度複習考場（YT 精華＋旋元佑＋185 張照片）</div>
+        <div class="alt">涵蓋 42 支 YT 練習題、旋元佑＆多益必備單字大全、11/20–12/05 課堂照片擬真考題。區分聽力（附 0.8x/1.0x/1.2x 播放鍵）、文法與閱讀，公佈答案後展開全選項與字彙語法！</div>
+        <div class="meta"><span>5 回實戰（32 題）＋逐選項深度解析</span></div>
         <div class="acts">
           <a class="btn pri" href="review.html">進入深度複習考場</a>
         </div>
@@ -173,11 +173,11 @@
 
       // Vocab stats
       const vMaster = S.get("vocab_mastered", {});
-      const vTotal = S.get("vocab_total", 240);
+      const vTotal = S.get("vocab_total", 220);
       const vCount = Object.values(vMaster).filter(Boolean).length;
       const vPct = vTotal ? Math.round((vCount / vTotal) * 100) : 0;
       const confDone = Object.values(S.get("conf_mastered", {})).filter(Boolean).length;
-      const confTotal = S.get("conf_total", 48);
+      const confTotal = S.get("conf_total", 46);
       document.getElementById("st-vocab").textContent = `${vPct}%`;
       document.getElementById("st-vocab-sub").textContent = `單字 ${vCount}/${vTotal} · 易混淆 ${confDone}/${confTotal}`;
 
