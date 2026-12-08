@@ -1438,5 +1438,181 @@ window.CUSTOM_REVIEW_SETS = [
         trapAlert: "⚠️ 字根串聯複習：un-ob-struct-ed（un 無 + ob 阻擋 + struct 建造）＝ 視野無遮蔽的，正好對應 U8 字根庫的 struct 家族！"
       }
     ]
+  },
+  {
+    id: "photos-20261121",
+    title: "實戰第 8 回（11/21 課堂 38 張照片完整主題擬真）· 6 題",
+    date: "2026-12-08",
+    sourceNote: "完整涵蓋 11/21 課堂 38 張照片的 6 大多益高頻情境（包裹快遞取件、差旅預算大刪與 let alone、市區公車投幣零錢、主管週行程調換、餐廳翻修與 need+V-ing、行銷簡報案例應用），100% 原創擬真考題！",
+    driveLink: "",
+    questions: [
+      {
+        id: "p1121-01",
+        type: "listening",
+        label: "🎧 11/21 情境 ①（重型包裹擋路與快遞取件）· Q1",
+        audioSrc: "",
+        audioScript: "W: David, those heavy boxes of brochures have been sitting by the stairwell all week. People keep having to step over them.\nM: Sorry, Sarah. I meant to call the courier to have them picked up, but I just haven't gotten around to it yet.\nW: They're really in the way, so we should clear them out sooner rather than later.\nM: You're right. I'll schedule a pickup first thing Monday morning.",
+        audioZh: "女：David，樓梯間旁邊那些重型型錄紙箱已經堆一整週了，大家經過都得一直跨過去。\n男：抱歉 Sarah，我原本打算打電話請快遞來收件，但我一直還沒抽出時間處理。\n女：它們真的非常擋路，我們越快清掉越好。\n男：妳說得對，我週一早上第一件事就馬上預約取件。",
+        q: "What does the man promise to do on Monday morning?",
+        opts: [
+          "A. Print an updated batch of brochures",
+          "B. Arrange for a courier to collect the boxes",
+          "C. Move the boxes to the stairwell",
+          "D. Repair the broken elevator door"
+        ],
+        ans: 1,
+        optionDetails: [
+          "A. 加印新版型錄 — ❌ 紙箱裡裝的是型錄，並未說要加印。",
+          "B. 安排快遞來收走紙箱 — ✅ 正解！原文 schedule a pickup / call the courier to have them picked up 對應 arrange for a courier to collect the boxes！",
+          "C. 把箱子搬到樓梯間 — ❌ 箱子本來就已經堆在樓梯間擋路了。",
+          "D. 修理故障電梯門 — ❌ 原文未提及電梯故障。"
+        ],
+        vocabNotes: [
+          { w: "get around to + N / V-ing", pos: "聽力高頻片語", grammar: "這裡的 to 是介系詞！意為「（忙完之後）終於抽出時間去做某事」", zh: "抽空處理、騰出時間去做" },
+          { w: "in the way", pos: "phr.", grammar: "對比：on the way（在路上）vs in the way（擋路、礙事）！", zh: "擋路、妨礙通行" },
+          { w: "sooner rather than later", pos: "phr.", grammar: "職場催辦超高頻說法（＝ as soon as possible）", zh: "越早越好、宜早不宜遲" },
+          { w: "first thing Monday morning", pos: "phr.", grammar: "口語省去 in the，指「週一早上一上班第一件事」", zh: "週一早上第一件事" }
+        ],
+        trapAlert: "⚠️ 一題收服 4 個 11/21 聽力必殺片語：have them picked up（請人取件）、get around to（抽空去做）、in the way（擋路）、sooner rather than later（越快越好）！"
+      },
+      {
+        id: "p1121-02",
+        type: "listening",
+        label: "🎧 11/21 情境 ②（三人對話：差旅預算大刪 40%）· Q2",
+        audioSrc: "",
+        audioScript: "M1: Thanks for meeting, everyone. As you saw in the memo, our regional travel budget has been cut by up to 40 percent for the next two quarters.\nW: That's going to be tough. My sales territory covers four provinces, and that allowance barely covers train fares, let alone hotel accommodations.\nM2: I agree. Our clients expect face-to-face visits. If we aren't on the road regularly, there could be serious consequences for our renewal rates.\nM1: I understand. Let's list our top accounts so we can request a targeted exception from Finance.",
+        audioZh: "男1：謝謝大家來開會。如備忘錄所寫，我們接下來兩季的區域差旅預算最多被刪減了 40%。\n女：這會很棘手。我的業務轄區涵蓋四個省分，這筆津貼勉強只夠付火車票，更別說飯店住宿了。\n男2：我同意。客戶期待面對面拜訪。如果我們沒辦法定期出差在外，對續約率可能會造成嚴重後果。\n男1：我理解。我們先把重點大客戶列出來，再去向財務部申請專案例外額度。",
+        q: "Why is the woman concerned about the budget reduction?",
+        opts: [
+          "A. Her sales territory is being transferred to another manager.",
+          "B. The reduced funds will not be enough to cover her travel and lodging costs.",
+          "C. The finance department rejected her hotel receipts from last quarter.",
+          "D. Train services between the four provinces have been canceled."
+        ],
+        ans: 1,
+        optionDetails: [
+          "A. 她的業務轄區要移交給別人 — ❌ 原文未提及轄區移交。",
+          "B. 刪減後的經費不足以負擔她的交通與住宿費用 — ✅ 正解！原文 barely covers train fares, let alone hotel accommodations 精準對應 travel and lodging costs！",
+          "C. 財務部退回了她上季的飯店收據 — ❌ 原文未提及收據被退回。",
+          "D. 四省之間的火車停駛 — ❌ 是預算不夠買票，不是火車停駛。"
+        ],
+        vocabNotes: [
+          { w: "let alone", pos: "高頻片語", grammar: "用於否定或 barely（幾乎不）之後，意為「更不用說、何況」", zh: "更別說、何況" },
+          { w: "territory", pos: "n.", grammar: "商務業務指「負責的業務轄區／市場區域」（sales territory）", zh: "業務轄區、領域" },
+          { w: "on the road", pos: "phr.", grammar: "業務與顧問聽力必考，意為「在外奔波／出差中」", zh: "出差在外、在旅途中" },
+          { w: "consequence", pos: "n.", grammar: "常搭複數 serious consequences（嚴重後果）；同義副詞 consequently（因此）", zh: "後果、結果" }
+        ],
+        trapAlert: "⚠️ 11/21 三人對話核心考點：barely A, let alone B（連 A 都勉強不夠，更別說 B）＋ lodging ＝ accommodations（住宿）同義替換！"
+      },
+      {
+        id: "p1121-03",
+        type: "listening",
+        label: "🎧 11/21 情境 ③（市區公車路線與投幣箱零錢）· Q3",
+        audioSrc: "",
+        audioScript: "W: Excuse me, does the Express 14 bus stop near the convention center?\nM: Yes, it stops right across from the east entrance—but please note that Express 14 doesn't operate on weekends.\nW: Oh, I'm going there today, so that works! Can I buy a one-way ticket with a ten-dollar bill?\nM: Unfortunately, drivers don't carry change, and the farebox only accepts exact change in coins or a prepaid transit card.",
+        audioZh: "女：請問 14 號快速公車有停靠會議中心附近嗎？\n男：有的，就在東側入口正對面——但請注意 14 號快車週末不行駛。\n女：喔，我是今天要去，所以沒問題！我可以用十元紙鈔買單程票嗎？\n男：很抱歉，司機不帶零錢找零，而且投幣箱只收剛好的硬幣零錢或預付交通卡。",
+        q: "What is required if the woman pays in cash on the bus?",
+        opts: [
+          "A. A ten-dollar bill",
+          "B. Exact change in coins",
+          "C. A weekend transfer pass",
+          "D. A printed reservation from the convention center"
+        ],
+        ans: 1,
+        optionDetails: [
+          "A. 一張十元紙鈔 — ❌ 男子明確說明司機不找零，無法使用十元紙鈔。",
+          "B. 剛好的硬幣零錢 — ✅ 正解！原文 the farebox only accepts exact change in coins 直接對應！",
+          "C. 週末轉乘券 — ❌ 14 號快車週末不行駛。",
+          "D. 會議中心的列印預約單 — ❌ 原文未提及。"
+        ],
+        vocabNotes: [
+          { w: "exact change", pos: "n. 片語", grammar: "交通／投幣機超高頻用語（不找零，請自備剛好零錢）", zh: "剛好的零錢" },
+          { w: "farebox", pos: "n.", grammar: "fare（車資、票價）＋ box（箱子）→ 公車投幣箱", zh: "投幣箱" },
+          { w: "operate", pos: "v.", grammar: "交通工具「行駛、營運」（doesn't operate on weekends 週末停駛）", zh: "營運、行駛；操作" }
+        ],
+        trapAlert: "⚠️ 交通聽力圖表題必考：one-way ticket（單程票）vs round-trip ticket（來回票）；bill 在美式英文指「紙鈔／帳單」！千萬別跟 change（零錢）搞混。"
+      },
+      {
+        id: "p1121-04",
+        type: "listening",
+        label: "🎧 11/21 情境 ④（秘書確認主管週行程調換）· Q4",
+        audioSrc: "",
+        audioScript: "W: Hi, Mr. Novak. I've finalized your schedule for next week and emailed you the updated contact list.\nM: Great, thanks! Did we keep my midday lunch with the legal advisor on Tuesday?\nW: Actually, his assistant called because he had a family commitment on Tuesday, so we swapped it to Thursday at 12:15 instead.\nM: Good catch—Thursday works even better for me since I'll have the contract draft ready by then.",
+        audioZh: "女：嗨 Novak 先生，我已經把您下週的行程定案了，也把更新後的聯絡人名單寄給您了。\n男：太好了，謝謝！我們週二中午跟法務顧問的午餐有保留嗎？\n女：其實他的助理打來說他週二有家庭事務要處理，所以我們把它調換到週四中午 12:15 了。\n男：處理得太好了——週四對我來說反而更適合，因為我到時候合約草稿也準備好了。",
+        q: "Why was the lunch meeting with the legal advisor moved to Thursday?",
+        opts: [
+          "A. Mr. Novak had not finished reviewing the contact list.",
+          "B. The legal advisor had a personal family matter on Tuesday.",
+          "C. The restaurant was fully booked at midday on Tuesday.",
+          "D. The contract draft was delayed until next Friday."
+        ],
+        ans: 1,
+        optionDetails: [
+          "A. Novak 先生沒看完聯絡人名單 — ❌ 名單是秘書剛寄出的，非改期原因。",
+          "B. 法務顧問週二有家庭事務 — ✅ 正解！原文 he had a family commitment on Tuesday 同義替換為 a personal family matter！",
+          "C. 餐廳週二中午客滿 — ❌ 原文未提及餐廳客滿。",
+          "D. 合約草稿延到下週五 — ❌ Novak 先生是說週四前就能準備好草稿。"
+        ],
+        vocabNotes: [
+          { w: "finalize", pos: "v.", grammar: "final（最終的）＋ -ize（使…化）→ 使定案、拍板（finalize a schedule / deal）", zh: "定案、最終確定" },
+          { w: "swap", pos: "v. / n.", grammar: "swap A for B / swap it to Thursday（調換時間／交換班表）", zh: "交換、調換" },
+          { w: "commitment", pos: "n.", grammar: "prior commitment / family commitment（既定行程／家庭事務，婉拒或改期常用）", zh: "承諾、既定事務" },
+          { w: "midday", pos: "n. / adj.", grammar: "＝ noon（正午 12 點前後）", zh: "正午、中午" }
+        ],
+        trapAlert: "⚠️ 多益改期題超愛考同義替換：family commitment（家庭事務）＝ personal matter；midday ＝ around noon（中午 12:00 左右）！"
+      },
+      {
+        id: "p1121-05",
+        type: "grammar",
+        label: "📖 11/21 文法實戰（餐廳翻修 · 物 + need + V-ing 表被動）· Q5",
+        q: "Although the three-week closure cost the bistro significant earnings, the outdated kitchen ventilation system urgently needed _______ before the peak tourist season.",
+        opts: [
+          "A. replace",
+          "B. replacing",
+          "C. replaced",
+          "D. replacement"
+        ],
+        ans: 1,
+        optionDetails: [
+          "A. replace — ❌ needed 後面不可直接接原形動詞。",
+          "B. replacing — ✅ 正解！11/21 與 12/05 課堂重複出現的超重點句型：物品（ventilation system）＋ need ＋ V-ing ＝ need to be p.p.（需要被更換）！",
+          "C. replaced — ❌ 缺少 to be，不可寫 needed replaced。",
+          "D. replacement — ❌ 雖為名詞，但在多益常考句型中「needed replacing / repairing / painting」為最道地標準的被動動名詞用法（且前面沒有冠詞 a）。"
+        ],
+        vocabNotes: [
+          { w: "物 + need + V-ing", pos: "高頻特殊被動", grammar: "主詞為物品時，need replacing ＝ need to be replaced（需要被更換）", zh: "需要被…" },
+          { w: "earnings", pos: "n. (恆複數)", grammar: "商務財報常用複數 earnings（營收、獲利）；cost sb earnings（讓某人損失營收）", zh: "營收、盈餘、收入" },
+          { w: "regular diners", pos: "n. 片語", grammar: "餐廳情境高頻字：regular customers / diners（常客、熟客）", zh: "餐廳常客" }
+        ],
+        trapAlert: "⚠️ 11/21 與 12/05 兩堂課都考到「物 + need + V-ing（表被動）」！記住經典例句：The oven needed replacing ＝ needed to be replaced！"
+      },
+      {
+        id: "p1121-06",
+        type: "reading",
+        label: "📄 11/21 閱讀實戰（研討會簡報回饋與案例應用）· Q6",
+        passageTitle: "會後電郵 · Feedback on Marketing Case Study",
+        passage: "<b>From:</b> Hannah Park &lt;hpark@meridianmedia.com&gt;<br><b>To:</b> Daniel Ortiz &lt;dortiz@meridianmedia.com&gt;<br><b>Subject:</b> Great presentation today!<br><br>Hi Daniel,<br>I just wanted to tell you how much I enjoyed your workshop this afternoon. The retail <b>case study</b> you walked us through was remarkably <b>practical</b>—I filled three pages taking notes! In fact, I already see two customer-retention strategies from your slides that I can <b>work into</b> my current product launch.<br><br>Could you share the slide deck before Friday? I'd love to review the budget layout with my design team before our next client check-in.",
+        q: "What does Hannah plan to do with the ideas from Daniel's presentation?",
+        opts: [
+          "A. Publish them in a retail textbook",
+          "B. Incorporate some of them into her ongoing launch project",
+          "C. Present the same slide deck to the finance department",
+          "D. Cancel her upcoming client check-in meeting"
+        ],
+        ans: 1,
+        optionDetails: [
+          "A. 出版到零售業教科書 — ❌ 原文未提及出版書籍。",
+          "B. 將其中幾個策略融入她目前的上市專案中 — ✅ 正解！原文 work into my current product launch（融入目前產品上市案）精準同義替換為 incorporate into her ongoing launch project！",
+          "C. 把同一份簡報報告給財務部 — ❌ 她是要和設計團隊（design team）一起看預算配置。",
+          "D. 取消即將到來的客戶確認會議 — ❌ 她是為了在會前準備好才索取簡報。"
+        ],
+        vocabNotes: [
+          { w: "work A into B", pos: "phr.", grammar: "商務簡報與專案管理必考同義組：work into ＝ incorporate into（將 A 融入 B 中）", zh: "將…融入／納入…" },
+          { w: "practical", pos: "adj.", grammar: "名詞 practicality（實用性）；常搭 practical advice / case study（實用的建議／案例研究）", zh: "實用的、切合實際的" },
+          { w: "layout", pos: "n.", grammar: "多益一字多義：1. 空間格局動線（餐廳/辦公室） 2. 頁面排版配置（簡報/型錄）", zh: "格局動線；版面配置" }
+        ],
+        trapAlert: "⚠️ 閱讀必考同義替換：work ... into（融入）＝ incorporate ... into；current（目前的）＝ ongoing（進行中的）！"
+      }
+    ]
   }
 ];
