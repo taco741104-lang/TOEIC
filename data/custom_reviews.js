@@ -1268,5 +1268,175 @@ window.CUSTOM_REVIEW_SETS = [
         trapAlert: "⚠️ 多益 G-10 必背片語：in the long run（從長遠來看）、For one thing（一來／舉例而言）、around the clock（全天候）！"
       }
     ]
+  },
+  {
+    id: "photos-20261120",
+    title: "實戰第 7 回（11/20 課堂 17 張照片完整主題擬真）· 6 題",
+    date: "2026-12-08",
+    sourceNote: "完整涵蓋 11/20 課堂 17 張照片的 6 大多益職場情境（3C 促銷附加條件、水電與保險理賠、商展攤位追蹤、飯店退房報修、音樂廳座位、跨國匯款傳真授權），每題附播放鍵與全選項詳解！",
+    driveLink: "",
+    questions: [
+      {
+        id: "p1120-01",
+        type: "listening",
+        label: "🎧 11/20 情境 ①（3C 門市促銷與會員條件）· Q1",
+        audioSrc: "",
+        audioScript: "M: Excuse me, I saw your ad offering 25 percent off laser printers this month. Does that apply to all models?\nW: It applies to our selected models displayed by the window. They aren't the newest releases, but they offer excellent value.\nM: Hmm, so what's the catch?\nW: No catch at all! You just need to register for a free business account, and I can fill out the form for you right here.",
+        audioZh: "男：請問，我看到你們廣告說這個月雷射印表機打七五折，所有型號都適用嗎？\n女：適用於窗邊展示區的精選型號。它們雖然不是最新款，但性價比非常高。\n男：嗯，那有什麼附加條件嗎？\n女：完全沒有陷阱！您只需要註冊一個免費的商業帳號，我現在就可以幫您填表。",
+        q: "What must the man do to receive the discount?",
+        opts: [
+          "A. Purchase the newest printer model",
+          "B. Bring a printed newspaper coupon",
+          "C. Open a free business account",
+          "D. Order at least two printers"
+        ],
+        ans: 2,
+        optionDetails: [
+          "A. 購買最新款印表機 — ❌ 店員明確說特價的是非最新款（aren't the newest releases）。",
+          "B. 帶報紙折價券 — ❌ 男子只是提到看到廣告，店員並未要求出示折價券。",
+          "C. 開立免費商業帳號 — ✅ 正解！原文 register for a free business account 對應 open a free business account。",
+          "D. 訂購至少兩台印表機 — ❌ 原文未提及最低購買數量。"
+        ],
+        vocabNotes: [
+          { w: "What's the catch?", pos: "聽力高頻慣用語", grammar: "購物／合約對話必考，意為「這優惠背後有什麼隱藏條件／陷阱嗎？」", zh: "有什麼附加條件／陷阱嗎？" },
+          { w: "excellent value", pos: "n. 片語", grammar: "商業購物常指「物超所值、CP 值高」", zh: "物超所值" }
+        ],
+        trapAlert: "⚠️ 多益聽力必背口語：What's the catch?（catch 在這裡不是「接球」，而是「隱藏的附加條件」！）"
+      },
+      {
+        id: "p1120-02",
+        type: "listening",
+        label: "🎧 11/20 情境 ②（水電維修與保險理賠）· Q2",
+        audioSrc: "",
+        audioScript: "M: I've finished fixing the leak for you. One of the pipes under the kitchen sink had a small crack, so I replaced it.\nW: Thank you for coming over so quickly. There was water all over the floor!\nM: No problem. Just sign at the bottom of this service form. Your home insurance gives you full coverage for this repair, so there's no charge today.",
+        audioZh: "男：我幫您把漏水修好了。廚房水槽下方有根水管出現小裂縫，所以我把它換掉了。\n女：謝謝你這麼快趕過來，剛剛地板上全是水！\n男：不客氣。請在這張維修單最下方簽名即可。您的居家保險對這次維修提供全額保障，所以今天不需要付費。",
+        q: "Who most likely is the man?",
+        opts: [
+          "A. A furniture delivery driver",
+          "B. A plumber",
+          "C. An insurance agent",
+          "D. A kitchen designer"
+        ],
+        ans: 1,
+        optionDetails: [
+          "A. 家具送貨司機 — ❌ 對話內容為修漏水與換水管，非送家具。",
+          "B. 水電工 — ✅ 正解！關鍵字 fixing the leak（修漏水）、pipes under the sink（水槽下水管）直接指向 plumber（水電工，注意 b 不發音！）。",
+          "C. 保險業務員 — ❌ 男子只是告知保險有涵蓋（full coverage），他是實際動手換水管的人。",
+          "D. 廚房設計師 — ❌ 男子是來緊急修繕，不是設計廚房。"
+        ],
+        vocabNotes: [
+          { w: "plumber", pos: "n.", grammar: "發音陷阱：字母 b 不發音（/ˈplʌm.ər/）！", zh: "水電工、管線維修工" },
+          { w: "full coverage", pos: "n. 片語", grammar: "保險與保固超高頻字；take out a policy（購買保單）", zh: "全額理賠／保障範圍" }
+        ],
+        trapAlert: "⚠️ 職業推論題必背關鍵字：leak / pipe / sink → plumber（水電工）；policy / coverage → insurance（保險）。"
+      },
+      {
+        id: "p1120-03",
+        type: "listening",
+        label: "🎧 11/20 情境 ③（商展攤位與飯店退房）· Q3",
+        audioSrc: "",
+        audioScript: "M: Welcome back, Susan! How did the trade show go last week? Was it busy?\nW: It was packed the entire time—over 3,000 attendees! Our booth was right in the center of the main hall, so the location couldn't have been better.\nM: Awesome. Did we land any confirmed orders?\nW: No firm orders yet, but I collected several promising contacts that I need to follow up on this week.",
+        audioZh: "男：歡迎回來 Susan！上週的貿易展進行得如何？人多嗎？\n女：全程都擠滿了人——超過三千位參觀者！我們的攤位就在主廳正中央，位置好得不能再好了。\n男：太棒了。有拿到確定的訂單嗎？\n女：還沒有正式訂單，但我收集了好幾位很有潛力的聯絡人，這週需要後續追蹤。",
+        q: "What does Susan plan to do this week?",
+        opts: [
+          "A. Relocate the company's trade-show booth",
+          "B. Contact potential clients she met at the event",
+          "C. Ship 3,000 product samples to the main hall",
+          "D. Cancel several firm orders"
+        ],
+        ans: 1,
+        optionDetails: [
+          "A. 移動商展攤位 — ❌ 展覽上週已經結束，而且她對攤位位置非常滿意。",
+          "B. 聯繫在展覽上認識的潛在客戶 — ✅ 正解！原文 follow up on several promising contacts（追蹤有潛力的聯絡人）對應 contact potential clients！",
+          "C. 寄出三千份樣品 — ❌ 3,000 是參觀人數（attendees），屬於數字張冠李戴陷阱。",
+          "D. 取消正式訂單 — ❌ 原文說目前還沒有正式訂單（No firm orders yet）。"
+        ],
+        vocabNotes: [
+          { w: "packed", pos: "adj.", grammar: "＝ extremely crowded（擠滿人的）；展場、餐廳聽力必考", zh: "人滿為患的、擠滿的" },
+          { w: "follow up on", pos: "phr.", grammar: "職場溝通高頻片語（follow up on contacts / an inquiry）", zh: "後續追蹤、跟進" },
+          { w: "firm order", pos: "n.", grammar: "firm 當名詞是「公司」，當形容詞指「確定的、穩固的」", zh: "正式確定的訂單" }
+        ],
+        trapAlert: "⚠️ 一字多義提醒：firm（n. 公司 / adj. 確定的）；couldn't have been better ＝「好得不能再好了（非常棒）」！"
+      },
+      {
+        id: "p1120-04",
+        type: "listening",
+        label: "🎧 11/20 情境 ④（跨國匯款與傳真號碼錯誤）· Q4",
+        audioSrc: "",
+        audioScript: "W: Hello, this is Gina from Pacific Securities. I'm calling about the overseas currency transfer to Tokyo we discussed yesterday. We're still waiting for your signed fax authorizing the payment.\nM: Really? I sent that fax right after our call yesterday. Didn't it come through?\nW: We have no record of it. Did you dial 555-9453?\nM: Hang on—9453? I think I dialed 9458 by mistake! I'll resend it right away.",
+        audioZh: "女：您好，我是太平洋證券的 Gina。打來確認昨天談到的東京跨國匯款。我們還在等您簽名授權付款的傳真。\n男：真的嗎？我昨天掛完電話就馬上傳過去了。你們沒收到嗎？\n女：我們這邊沒有紀錄。您是撥 555-9453 嗎？\n男：等等——9453？我好像不小心撥成 9458 了！我馬上重傳。",
+        q: "Why has the payment not been processed yet?",
+        opts: [
+          "A. The Tokyo bank is closed for a holiday.",
+          "B. The man sent the authorization fax to the wrong number.",
+          "C. The company lacks sufficient funds for the transfer.",
+          "D. Gina forgot to check the incoming fax machine."
+        ],
+        ans: 1,
+        optionDetails: [
+          "A. 東京銀行休假 — ❌ 原文未提及銀行休假。",
+          "B. 男子把授權傳真寄錯號碼了 — ✅ 正解！男子發現自己把 9453 誤撥成 9458（dialed 9458 by mistake）。",
+          "C. 公司資金不足 — ❌ 原文未提及資金不足。",
+          "D. Gina 忘記檢查傳真機 — ❌ 是男子撥錯號碼，並非 Gina 疏忽。"
+        ],
+        vocabNotes: [
+          { w: "come through", pos: "phr.", grammar: "傳真、電郵、匯款或批准「順利抵達／通過」", zh: "（訊息/款項）送達、接通" },
+          { w: "authorize", pos: "v.", grammar: "名詞 authority（權限／當局）、authorization（授權書）", zh: "授權、批准" },
+          { w: "hang on", pos: "phr.", grammar: "電話對話必考（＝ hold on / wait a moment）", zh: "等一下、別掛斷" }
+        ],
+        trapAlert: "⚠️ 電話與銀行聽力必背：currency transfer（外幣匯款）、come through（收到／通過）、by mistake（不小心、誤操作）。"
+      },
+      {
+        id: "p1120-05",
+        type: "grammar",
+        label: "📖 11/20 文法延伸（飯店報修與 sealed 被動語態）· Q5",
+        q: "The guest rooms on the upper floors are completely _______ to maintain a quiet indoor temperature.",
+        opts: [
+          "A. seal",
+          "B. sealing",
+          "C. sealed",
+          "D. sealant"
+        ],
+        ans: 2,
+        optionDetails: [
+          "A. seal — ❌ 動詞原形，be 動詞後不可直接接原形動詞。",
+          "B. sealing — ❌ 客房是「被密封」的，不用主動進行式。",
+          "C. sealed — ✅ 正解！be + 副詞 (completely) + 過去分詞 (sealed)，表示「完全密封的（窗戶無法打開）」。",
+          "D. sealant — ❌ 名詞「密封劑、填縫劑」。"
+        ],
+        vocabNotes: [
+          { w: "seal", pos: "v. / n.", grammar: "v. 密封（completely sealed）；n. 封條、印章（也指海豹）", zh: "密封；封條" },
+          { w: "pass ... on to", pos: "phr.", grammar: "飯店／客服必考：pass the message on to maintenance（轉告維修部）", zh: "將訊息轉達給…" }
+        ],
+        trapAlert: "⚠️ 對應 11/20 飯店退房題重點：Was everything to your satisfaction?（一切都讓您滿意嗎？）、pass the message on to（轉達訊息）。"
+      },
+      {
+        id: "p1120-06",
+        type: "reading",
+        label: "📄 11/20 閱讀延伸（音樂廳購票與入場須知）· Q6",
+        passageTitle: "票券須知 · Symphony Hall Seating & Entry Guide",
+        passage: "<b>Grand Symphony Hall — Guest Information</b><br>Your seat numbers are printed along the right margin of your ticket. Because security screening at the main entrance can take up to 20 minutes, guests are advised to arrive <b>well in advance</b> so you have plenty of time to make your way to your seats.<br><br>Seats in Row K (K20–K30) are located halfway back in the center section, offering an unobstructed view of the stage and balanced acoustics for the orchestra.",
+        q: "Why are guests encouraged to arrive early?",
+        opts: [
+          "A. To purchase discounted tickets at the box office",
+          "B. To allow enough time for entrance security checks and finding seats",
+          "C. To meet the orchestra conductor before the concert",
+          "D. To exchange their seats for the front row"
+        ],
+        ans: 1,
+        optionDetails: [
+          "A. 去售票口買折扣票 — ❌ 原文未提及折扣票。",
+          "B. 預留足夠時間通過安檢並找到座位 — ✅ 正解！原文 security screening ... can take up to 20 minutes + make your way to your seats，精準對應！",
+          "C. 演出前與指揮見面 — ❌ 原文未提及。",
+          "D. 更換到前排座位 — ❌ 原文僅說明 K 排位於中段視野極佳。"
+        ],
+        vocabNotes: [
+          { w: "well in advance", pos: "phr.", grammar: "well 在此當副詞加強語氣＝「大大地、提早很多」", zh: "提早很多、充分提前" },
+          { w: "make one's way to", pos: "phr.", grammar: "正式場合引導用語（＝ go / head to）", zh: "前往、走向" },
+          { w: "unobstructed", pos: "adj.", grammar: "字根 un(無) + ob(擋) + struct(建) → 無遮蔽的！", zh: "無遮蔽的、暢通無阻的" }
+        ],
+        trapAlert: "⚠️ 字根串聯複習：un-ob-struct-ed（un 無 + ob 阻擋 + struct 建造）＝ 視野無遮蔽的，正好對應 U8 字根庫的 struct 家族！"
+      }
+    ]
   }
 ];
