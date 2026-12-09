@@ -1960,5 +1960,318 @@ window.CUSTOM_REVIEW_SETS = [
         trapAlert: "⚠️ 12/04 消保報告三大必背高分語塊：prominently displayed（醒目展示）、in breach of regulations（違反規定）、keep you posted（隨時回報最新進展）！"
       }
     ]
+  },
+  {
+    id: "photos-20261205-a",
+    title: "實戰第 11 回（12/05 上半場：聽力弦外之音＋被動不定詞／動名詞）· 6 題",
+    date: "2026-12-09",
+    sourceNote: "整合 12/05（79 張照片）上半場精華：Part 3/4 弦外之音三大必考慣用語（out of my hands、blown away、believe it or not）＋ Azar Ch15 被動不定詞（to be p.p.）、被動動名詞（being p.p.）與使役動詞（make / get），100% 原創擬真考題！",
+    driveLink: "",
+    questions: [
+      {
+        id: "p1205a-01",
+        type: "listening",
+        label: "🎧 12/05 聽力弦外之音 ①（out of my hands 與帳單爭議轉接）· Q1",
+        audioSrc: "",
+        audioScript: "M: Hello, I'm calling about invoice #4821. I was charged a $45 late fee, even though I paid online two days before the deadline. Could you remove that charge?\nW: Let me pull up your account... I see your payment arrived on time, Mr. Park. Normally I could waive a fee like this, but since the billing cycle closed yesterday, the situation is out of my hands now.\nM: Oh, I see. Who can help me get it resolved?\nW: I'll transfer you directly to David in our Payment Options department—he has supervisor clearance to issue a credit.",
+        audioZh: "男：您好，我打來詢問 4821 號帳單。我明明在截止日前兩天就線上付款了，卻被收了 45 美元逾期費。請問可以幫我取消這筆費用嗎？\n女：我幫您調出帳號看看… Park 先生，我看到您的款項準時入帳了。平常這類費用我都能直接減免，但因為帳單週期昨天已經結算，這件事現在不在我的權限範圍內了。\n男：喔，原來如此。那請問誰能幫我處理？\n女：我直接幫您轉接付款方案部門的 David——他有主管權限可以開立折讓退費。",
+        q: "What does the woman mean when she says, \"the situation is out of my hands now\"?",
+        opts: [
+          "A. She lost the customer's payment receipt.",
+          "B. She no longer has the authority to fix the charge herself.",
+          "C. The late fee has already been refunded to his account.",
+          "D. She refuses to check the details of his invoice."
+        ],
+        ans: 1,
+        optionDetails: [
+          "A. 她弄丟了顧客的付款收據 — ❌ 她已清楚看到款項準時入帳。",
+          "B. 她已經沒有權限親自處理這筆費用 — ✅ 正解！out of my hands ＝「超出我的掌控／無能為力（has no control / authority over the matter）」，多益 Part 3 弦外之音超高頻！",
+          "C. 逾期費已經退還 — ❌ 還需要轉給 David 處理。",
+          "D. 她拒絕核對帳單 — ❌ 她已經查過帳號且態度積極協助轉接。"
+        ],
+        vocabNotes: [
+          { w: "out of one's hands", pos: "聽力高頻慣用語", grammar: "＝ beyond one's control（超出掌控、愛莫能助、不在權限內）", zh: "無法控制、不在權限內" },
+          { w: "waive a fee", pos: "v. 片語", grammar: "客服／銀行必考：waive（免除、放棄收取費用）", zh: "免除費用" }
+        ],
+        trapAlert: "⚠️ 12/05 講義必殺弦外之音：聽到 \"It's out of my hands\" 千萬別照字面翻「掉出我手心」，標準答案就是「no control / no authority」！ "
+      },
+      {
+        id: "p1205a-02",
+        type: "listening",
+        label: "🎧 12/05 聽力弦外之音 ②（blown away 與研討會場地技術準備）· Q2",
+        audioSrc: "",
+        audioScript: "M: Good afternoon, everyone, and welcome back from lunch! I hope you all enjoyed this morning's keynote talk on digital transformation—I was completely blown away by the live product demo. Before our 2:00 PM breakout sessions begin, please note one brief delay: our technical crew is still testing the microphones in Room 220, where the panel discussion \"Managing Workplace Change\" will take place. Please wait in the lobby for about ten minutes until we give the all-clear. All other workshops in Rooms 205 and 218 will start right on time.",
+        audioZh: "男：各位午安，歡迎午休回來！希望大家喜歡今天早上關於數位轉型的專題演講——我完全被現場的產品示範給驚豔到了。在下午 2:00 分組場次開始前，請注意一項短暫延誤：技術人員還在 220 室測試麥克風，該教室將舉行「管理職場變革」座談會。請先在大廳稍候約十分鐘，直到我們通知可以入場。205 室和 218 室的其他工作坊都將準時開始。",
+        q: "What does the speaker imply when he says he was \"blown away\"?",
+        opts: [
+          "A. He was confused by the technical terminology.",
+          "B. He was extremely impressed by the demonstration.",
+          "C. He was frustrated by the microphone delay.",
+          "D. He was unable to attend the morning keynote."
+        ],
+        ans: 1,
+        optionDetails: [
+          "A. 他對技術術語感到困惑 — ❌ 語氣是正向讚嘆，非困惑。",
+          "B. 他對這場示範感到極度驚豔佩服 — ✅ 正解！be blown away ＝「非常驚豔、大受震撼（very impressed）」，多益 Part 4 弦外之音經典考點！",
+          "C. 他對麥克風延誤感到沮喪 — ❌ blown away 是用來形容早上的 product demo。",
+          "D. 他沒參加早上演講 — ❌ 他親眼看了示範並大力稱讚。"
+        ],
+        vocabNotes: [
+          { w: "be blown away", pos: "聽力高頻慣用語", grammar: "＝ be amazed / very impressed（令人驚豔不已）", zh: "大感驚豔、佩服得五體投地" },
+          { w: "panel discussion", pos: "n.", grammar: "研討會四大常見場次：keynote（專題演講）、workshop（工作坊）、panel discussion（專家座談會）、breakout session（分組討論）", zh: "專家座談會、小組討論" }
+        ],
+        trapAlert: "⚠️ 12/05 手寫筆記重點：be blown away ≠ 被風吹走，在職場聽力幾乎一律考「very impressed（非常驚豔）」！"
+      },
+      {
+        id: "p1205a-03",
+        type: "listening",
+        label: "🎧 12/05 聽力弦外之音 ③（believe it or not 與演講決賽名單）· Q3",
+        audioSrc: "",
+        audioScript: "W: Welcome to the finals of the Annual Regional Public Speaking Competition! Tonight, four talented finalists will take the stage to present topics ranging from urban wildlife to the secrets of prime numbers. Believe it or not, all four of tonight's competitors are still full-time university students—even though their research rivals that of seasoned professionals. Up first tonight is Ashley Lin, who will open the evening with her talk on conserving endangered coastal birds. Please give her a warm round of applause!",
+        audioZh: "女：歡迎來到年度區域公開演講大賽總決賽！今晚四位才華洋溢的決賽選手將登台發表主題，範圍涵蓋都市野生動物到質數的奧秘。信不信由你，今晚四位參賽者全都是全職大學生——儘管他們的研究水準堪比資深專家。今晚第一位上場的是 Ashley Lin，她將以「保育瀕危海岸鳥類」為題揭開序幕。請給她熱烈掌聲！",
+        q: "Why does the speaker say \"believe it or not\"?",
+        opts: [
+          "A. To suggest that the competitors' research is unreliable",
+          "B. To introduce a surprising fact that is actually true",
+          "C. To remind the audience to vote honestly",
+          "D. To question whether the finalists are from the same university"
+        ],
+        ans: 1,
+        optionDetails: [
+          "A. 暗示研究不可靠 — ❌ 她稱讚研究水準堪比專家（rivals seasoned professionals）。",
+          "B. 引出一個令人驚訝但千真萬確的事實 — ✅ 正解！believe it or not 用來鋪陳「雖然很難相信，但真的是如此（true, but surprising）」！",
+          "C. 提醒觀眾誠實投票 — ❌ 原文未提及投票。",
+          "D. 質疑選手是否同校 — ❌ 原文只是驚訝他們全都是大學生。"
+        ],
+        vocabNotes: [
+          { w: "believe it or not", pos: "聽力高頻片語", grammar: "用於引導「令人意外的真實資訊」（true, but surprising）", zh: "信不信由你、說出來你可能不信" },
+          { w: "finalist", pos: "n.", grammar: "進入總決賽的入圍選手（final + -ist）", zh: "決賽選手、入圍者" },
+          { w: "seasoned", pos: "adj.", grammar: "形容職場人時指「經驗老到的、資深的」（seasoned professionals）", zh: "資深的、老練的" }
+        ],
+        trapAlert: "⚠️ 看到弦外之音題問 \"believe it or not\"，標準正解結構就是「something that is true, but surprising」！"
+      },
+      {
+        id: "p1205a-04",
+        type: "grammar",
+        label: "📖 12/05 文法實戰（Azar Ch15-4 被動不定詞 to be + p.p.）· Q4",
+        q: "After submitting her updated portfolio, Ms. Gomez hopes _______ for the newly created creative director position.",
+        opts: [
+          "A. to consider",
+          "B. to be considered",
+          "C. considering",
+          "D. being considered"
+        ],
+        ans: 1,
+        optionDetails: [
+          "A. to consider — ❌ 主動不定詞，後方沒有受詞；Ms. Gomez 是希望「被納入考量」。",
+          "B. to be considered — ✅ 正解！12/05 第 5 週講義重點：hope / want / expect / be supposed ＋ 被動不定詞 to be + p.p.（希望被考慮）！",
+          "C. considering — ❌ hope 後面只接不定詞（to V），不接動名詞。",
+          "D. being considered — ❌ hope 後不接動名詞。"
+        ],
+        vocabNotes: [
+          { w: "hope / want / expect + to be p.p.", pos: "被動不定詞", grammar: "主詞是「動作承受者」時，不定詞必須改為被動 to be + p.p.（例：is supposed to be delivered）", zh: "希望／預期被…" }
+        ],
+        trapAlert: "⚠️ 12/05 講義解題 2 步驟：① 先看前面動詞配 to V 還是 V-ing（hope → to V） ② 再看空格後有沒有受詞：沒受詞表被動 → 立刻選 to be + p.p.！"
+      },
+      {
+        id: "p1205a-05",
+        type: "grammar",
+        label: "📖 12/05 文法實戰（Azar Ch15-4 被動動名詞 being + p.p.）· Q5",
+        q: "During quarterly board reviews, the chief financial officer does not appreciate _______ in the middle of his revenue presentation.",
+        opts: [
+          "A. interrupting",
+          "B. to interrupt",
+          "C. being interrupted",
+          "D. to be interrupted"
+        ],
+        ans: 2,
+        optionDetails: [
+          "A. interrupting — ❌ 主動動名詞，意思是「打斷別人」，但財務長是不喜歡「被打斷」。",
+          "B. to interrupt — ❌ appreciate 只接動名詞 V-ing，不接不定詞 to V。",
+          "C. being interrupted — ✅ 正解！appreciate ＋ 被動動名詞 being + p.p.（不喜歡被插話打斷），12/05 講義 Practice 6 核心題型！",
+          "D. to be interrupted — ❌ appreciate 後不可接不定詞。"
+        ],
+        vocabNotes: [
+          { w: "appreciate / mind / avoid + being p.p.", pos: "被動動名詞", grammar: "同樣適用於介系詞後：in danger of being canceled / kept her from being admitted", zh: "（不喜歡／介意／避免）被…" }
+        ],
+        trapAlert: "⚠️ 同樣 2 步驟秒殺：appreciate / mind / 介系詞（from / of / instead of）後面必接 V-ing → 語意是被動 → 直接鎖定 being + p.p.！"
+      },
+      {
+        id: "p1205a-06",
+        type: "grammar",
+        label: "📖 12/05 文法實戰（使役動詞 get vs make ＆ stop 用法）· Q6",
+        q: "Before the regional audit began, the branch manager got the senior accountant _______ every expense receipt from the third quarter.",
+        opts: [
+          "A. verify",
+          "B. to verify",
+          "C. verifying",
+          "D. verified"
+        ],
+        ans: 1,
+        optionDetails: [
+          "A. verify — ❌ make / have / let + 人 + 原形 V；但使役動詞 get + 人 必須接 to V！",
+          "B. to verify — ✅ 正解！12/05 講義 Ch15 經典陷阱：get + 人 + to V（請／說服某人去做某事），如 got Barbara to let me borrow！",
+          "C. verifying — ❌ get + 人 不接現在分詞表請託任務。",
+          "D. verified — ❌ 後方已有受詞 every expense receipt，代表會計師是「主動去核對」，不用被動 p.p.。"
+        ],
+        vocabNotes: [
+          { w: "get + 人 + to V", pos: "使役動詞必考對比", grammar: "① make / have / let + 人 + 原形 V ② get + 人 + to V ③ have / get + 物 + p.p.", zh: "請／說服某人去做…" }
+        ],
+        trapAlert: "⚠️ 12/05 講義 Ch15 使役黃金鐵三角：make/have/let 人＋原V；get 人＋to V；have/get 物＋p.p.！背熟這三條保證不掉坑！"
+      }
+    ]
+  },
+  {
+    id: "photos-20261205-b",
+    title: "實戰第 12 回（12/05 下半場：三大子句總複習・185 張照片完美收官！）· 6 題",
+    date: "2026-12-09",
+    sourceNote: "整合 12/05（79 張照片）下半場壓軸精華：Azar Ch13 非限定關代（逗號後禁用 that）、Ch12 名詞子句（whether or not 放句首、whoever vs whomever）、Ch16–19 連接詞與副詞（otherwise、in spite of、in the event that）＋機場航班異動閱讀，185 張課堂照片 100% 圓滿收官！",
+    driveLink: "",
+    questions: [
+      {
+        id: "p1205b-01",
+        type: "grammar",
+        label: "📖 12/05 文法實戰（Ch13-10 非限定關代：逗號後絕不用 that）· Q1",
+        q: "A research grant of $1.5 million was awarded to Dr. Patel, _______ has spent a decade developing biodegradable packaging.",
+        opts: [
+          "A. that",
+          "B. whom",
+          "C. who",
+          "D. which"
+        ],
+        ans: 2,
+        optionDetails: [
+          "A. that — ❌ 多益三大鐵律之一：逗號後面（非限定用法）絕對不能用 that！",
+          "B. whom — ❌ 空格後直接接動詞 has spent，缺少的是主詞，應選主格 who 而非受格 whom。",
+          "C. who — ✅ 正解！先行詞 Dr. Patel 是專有名詞（人），逗號後補述說明且缺主詞，唯一正解 who！",
+          "D. which — ❌ which 指事物，不能指人 Dr. Patel。"
+        ],
+        vocabNotes: [
+          { w: ", who / , which", pos: "非限定關係子句", grammar: "逗號後的關代「禁用 that、不可省略」；指人用 who/whom，指物或整句話用 which", zh: "（逗號後補述）關係代名詞" }
+        ],
+        trapAlert: "⚠️ 12/05 講義 Chart 13-10 秒殺鐵律：看到空格前面有逗號「,」，立刻先把 that 劃掉！再看先行詞是人（who）還是物（which）。"
+      },
+      {
+        id: "p1205b-02",
+        type: "grammar",
+        label: "📖 12/05 文法實戰（Ch12 名詞子句放句首：Whether or not）· Q2",
+        q: "_______ an applicant has prior overseas experience is one of the key factors the hiring committee evaluates.",
+        opts: [
+          "A. If",
+          "B. Whether or not",
+          "C. That whether",
+          "D. What"
+        ],
+        ans: 1,
+        optionDetails: [
+          "A. If — ❌ 表「是否」的名詞子句放在「句首當主詞」時，絕對不能用 If！",
+          "B. Whether or not — ✅ 正解！12/05 講義 Ch12 重點：Whether (or not) + 完整子句 可以放句首當主詞，且視為單數（配單數動詞 is）！",
+          "C. That whether — ❌ 兩個從屬連接詞不可重複疊用。",
+          "D. What — ❌ 後方子句 an applicant has prior overseas experience 主詞受詞完整，不缺名詞，不能用 What。"
+        ],
+        vocabNotes: [
+          { w: "Whether (or not) + S + V", pos: "名詞子句主詞", grammar: "放句首當主詞只能用 Whether，不可用 If；整個子句當單數主詞配單數動詞", zh: "無論是否…" }
+        ],
+        trapAlert: "⚠️ 12/05 講義 Ch12 必考對比：表「是否」當受詞時 if / whether 皆可，但「放句首當主詞」或「介系詞後面」只能用 Whether！"
+      },
+      {
+        id: "p1205b-03",
+        type: "grammar",
+        label: "📖 12/05 文法實戰（Ch12 名詞子句：whoever vs whomever）· Q3",
+        q: "The scholarship foundation does not grant funding simply to _______ submits an application first; every proposal must pass a peer review.",
+        opts: [
+          "A. whoever",
+          "B. whomever",
+          "C. who",
+          "D. whichever"
+        ],
+        ans: 0,
+        optionDetails: [
+          "A. whoever — ✅ 正解！超高難度必考題！雖然前面有介系詞 to，但空格在後面子句「___ submits an application first」裡擔任「主詞」，所以必須選主格 whoever（＝ anyone who）！",
+          "B. whomever — ❌ 最大視覺陷阱！看到介系詞 to 別衝動選受格，必須看空格在「後面子句」的格位（缺主詞 → whoever）。",
+          "C. who — ❌ 語意上需要「無論是誰（anyone who）」的複合關代 whoever。",
+          "D. whichever — ❌ 用於有限範圍內的選擇（哪一個），此處泛指任何人。"
+        ],
+        vocabNotes: [
+          { w: "whoever vs whomever", pos: "複合關係代名詞", grammar: "口訣「看後面不看前面」：後面直接接動詞（缺主詞）→ whoever；後面有主詞＋及物動詞（缺受詞）→ whomever", zh: "無論是誰、任何…的人" }
+        ],
+        trapAlert: "⚠️ 12/05 講義 Ch12 Q19 魔王題口訣：介系詞後遇 whoever / whomever，「只看後面子句缺什麼」——後面直接是動詞 submits，缺主詞就大膽選 whoever！"
+      },
+      {
+        id: "p1205b-04",
+        type: "grammar",
+        label: "📖 12/05 文法實戰（Ch16-19 連接副詞：Otherwise 否則）· Q4",
+        q: "All lab technicians must seal the chemical storage drums immediately after use; _______, the samples will lose their stability within minutes.",
+        opts: [
+          "A. consequently",
+          "B. otherwise",
+          "C. nonetheless",
+          "D. furthermore"
+        ],
+        ans: 1,
+        optionDetails: [
+          "A. consequently — ❌ 「因此、結果」（順向因果），語意相反。",
+          "B. otherwise — ✅ 正解！連接副詞「否則、不然的話」，放分號後＋逗號前（; otherwise,），引出沒做到前句條件的負面後果！",
+          "C. nonetheless — ❌ 「儘管如此」（轉折讓步，＝ nevertheless），語意不合。",
+          "D. furthermore — ❌ 「此外、而且」（遞進補充），語意不合。"
+        ],
+        vocabNotes: [
+          { w: "otherwise", pos: "連接副詞", grammar: "標點辨識：前有分號或句號、後有逗號（; otherwise,）；表「否則」", zh: "否則、不然的話" },
+          { w: "nonetheless / nevertheless", pos: "連接副詞", grammar: "兩者完全同義，皆表「儘管如此、然而」", zh: "儘管如此、然而" }
+        ],
+        trapAlert: "⚠️ 12/05 講義 Ch16–19 連接詞辨識：看到「必須做 A；___，就會發生壞事 B」→ 秒選 otherwise（否則）！"
+      },
+      {
+        id: "p1205b-05",
+        type: "grammar",
+        label: "📖 12/05 文法實戰（Ch16-19 介系詞 vs 連接詞：In spite of / Unless / In the event that）· Q5",
+        q: "_______ the severe winter storm warning along the northern highway, our regional logistics team decided not to cancel the morning delivery.",
+        opts: [
+          "A. Even though",
+          "B. In spite of",
+          "C. Unless",
+          "D. In the event that"
+        ],
+        ans: 1,
+        optionDetails: [
+          "A. Even though — ❌ 從屬連接詞「雖然」，後面必須接完整句子（S + V），但逗號前只有名詞片語 the severe winter storm warning（無動詞）！",
+          "B. In spite of — ✅ 正解！介系詞片語「儘管（＝ Despite）」，後面直接接名詞片語，與後句「決定不取消配送」形成讓步轉折！",
+          "C. Unless — ❌ 連接詞「除非」，後接句子且語意不合。",
+          "D. In the event that — ❌ 連接詞「萬一、如果」（＝ if），後接完整句子，非名詞片語。"
+        ],
+        vocabNotes: [
+          { w: "In spite of / Despite + N", pos: "讓步介系詞", grammar: "切記：Despite 後面絕不加 of！In spite of ＝ Despite", zh: "儘管、雖然" },
+          { w: "in the event that + S + V", pos: "條件連接詞", grammar: "對比多益 G：in the event of + N（介系詞）vs in the event that + S + V（連接詞）", zh: "萬一、如果" }
+        ],
+        trapAlert: "⚠️ 12/05 講義 Practice 17 終極鐵律：先看逗號前有沒有動詞！沒動詞 → 找介系詞（In spite of / Despite / Because of）；有動詞 → 找連接詞（Even though / Unless / In the event that）！"
+      },
+      {
+        id: "p1205b-06",
+        type: "reading",
+        label: "📄 12/05 閱讀實戰（機場航班延誤與登機門異動公告）· Q6",
+        passageTitle: "機場旅客公告 · Departure Gate & Flight Delay Notice",
+        passage: "<b>Pacific Air — Passenger Advisory (Terminal 2)</b><br>We sincerely apologize for the delay to <b>Flight ML952</b> bound for Sydney, originally scheduled to board at 10:15 AM. Due to an extended aircraft inspection, boarding has been rescheduled to 11:05 AM.<br><br><b>Updated Gate Assignment:</b><br>• Flight MA527 (Bangkok) — Gate 16 (On Time)<br>• <b>Flight ML952 (Sydney) — Gate 12 (Delayed; moved from Gate 14)</b><br>• Flight LM599 (Singapore) — Gate 19 (Boarding Now)<br><br>All passengers traveling on Flight ML952 are requested to <b>check the overhead display screens</b> periodically and listen for further announcements. Complimentary refreshment vouchers are available at the Gate 12 service desk.",
+        q: "According to the notice, what are passengers on Flight ML952 asked to do?",
+        opts: [
+          "A. Proceed to Gate 19 immediately for boarding",
+          "B. Monitor the departure display screens and listen for updates",
+          "C. Rebook their tickets for Flight MA527 to Bangkok",
+          "D. Return to the main check-in counter at Terminal 1"
+        ],
+        ans: 1,
+        optionDetails: [
+          "A. 立刻前往 19 號登機門登機 — ❌ Gate 19 是飛新加坡的 LM599，張冠李戴陷阱！",
+          "B. 留意航班顯示螢幕並聽取最新廣播 — ✅ 正解！原文 check the overhead display screens periodically and listen for further announcements 精準對應！",
+          "C. 改訂飛曼谷的 MA527 — ❌ 原文未要求改訂其他航線。",
+          "D. 回到第一航廈報到櫃檯 — ❌ 免費餐券是在第二航廈的 Gate 12 服務台領取。"
+        ],
+        vocabNotes: [
+          { w: "bound for", pos: "adj. 片語", grammar: "航空／鐵路必考：Flight ML952 bound for Sydney（飛往雪梨的班機）", zh: "開往…、飛往…" },
+          { w: "overhead display screen", pos: "n.", grammar: "機場聽力與閱讀必備字（航班資訊螢幕）", zh: "上方資訊顯示螢幕" },
+          { w: "complimentary", pos: "adj.", grammar: "多益必背字：免費贈送的（complimentary refreshment vouchers 免費點心券）", zh: "免費的、贈送的" }
+        ],
+        trapAlert: "⚠️ 恭喜完成 185 張課堂照片全系列！機場表格題防雷要訣：先對準「航班號碼（ML952）→ 對應登機門（Gate 12）」，千萬別看錯行誤選成隔壁航班！"
+      }
+    ]
   }
 ];
