@@ -1787,5 +1787,178 @@ window.CUSTOM_REVIEW_SETS = [
         trapAlert: "⚠️ 11/27 閱讀課大絕招「抓極端字避雷」：Part 7 推論題選項若出現 every / never / always / immediately，90% 是以偏概全的陷阱選項，優先回原文核對限定詞（many / several / preliminary）！"
       }
     ]
+  },
+  {
+    id: "photos-20261204",
+    title: "實戰第 10 回（12/04 課堂 24 張照片完整主題擬真）· 6 題",
+    date: "2026-12-09",
+    sourceNote: "完整涵蓋 12/04 課堂 24 張照片的 6 大 Part 4 必考題材（城市導覽行程對調、製造工廠噪音安全規定、財經新聞工業產出、房地產客服語音、健康與法規片語 in line with / be of help、消費者假特價調查報告），100% 原創擬真考題！",
+    driveLink: "",
+    questions: [
+      {
+        id: "p1204-01",
+        type: "listening",
+        label: "🎧 12/04 Part 4 導覽公告（城市導覽與下午行程對調）· Q1",
+        audioSrc: "",
+        audioScript: "M: Good morning, everyone, and welcome to our historic harbor tour! I'm passing around the printed itinerary for today. We'll begin at the Old Customs House, a nineteenth-century landmark that survived the great storm of 1894, and then stroll along Harbor Avenue past several flagship stores. Please note one switch to our afternoon schedule: because several guests suggested avoiding a boat ride right after lunch, we've moved the harbor cruise from 1:00 PM to 3:30 PM, and we'll tour the Maritime Gallery at 1:00 PM instead. The cruise will conveniently finish right by the Pier Ferris Wheel.",
+        audioZh: "男：各位早安，歡迎參加我們的歷史港灣導覽！我現在發下今天的紙本行程表。我們會從十九世紀的地標「舊海關大樓」出發——它是 1894 年大風暴中倖存的建築——接著沿著港灣大道散步經過幾家旗艦店。請注意下午行程有一項更動：因為有幾位貴賓建議避免剛吃完午餐就搭船，我們把港灣遊船從下午 1:00 改到下午 3:30，下午 1:00 改為參觀海事藝廊。遊船結束地點剛好就在碼頭摩天輪旁邊，非常方便。",
+        q: "Why did the tour guide change the afternoon schedule?",
+        opts: [
+          "A. The Old Customs House is closed for repairs.",
+          "B. Some participants preferred not to ride the boat immediately after lunch.",
+          "C. The Pier Ferris Wheel is only open after 3:30 PM.",
+          "D. The flagship stores along Harbor Avenue are holding a private sale."
+        ],
+        ans: 1,
+        optionDetails: [
+          "A. 舊海關大樓維修關閉 — ❌ 舊海關大樓是上午第一站，照常參觀。",
+          "B. 部分團員不想剛吃完午餐就搭船 — ✅ 正解！原文 several guests suggested avoiding a boat ride right after lunch 精準對應！",
+          "C. 碼頭摩天輪只在 3:30 後開放 — ❌ 只是說明遊船結束在摩天輪旁很方便。",
+          "D. 旗艦店舉辦私人特賣 — ❌ 原文未提及特賣活動。"
+        ],
+        vocabNotes: [
+          { w: "itinerary", pos: "n.", grammar: "旅遊／商務出差必背單字（printed itinerary 紙本行程表）", zh: "行程表、旅行計畫" },
+          { w: "flagship store", pos: "n.", grammar: "品牌規模最大、最具代表性的門市（retail 高頻字）", zh: "旗艦店" },
+          { w: "switch", pos: "n. / v.", grammar: "＝ change / swap（行程對調、切換）", zh: "更動、對調、切換" }
+        ],
+        trapAlert: "⚠️ 順便複習 11/27 動名詞文法：suggest + V-ing 與 avoid + V-ing 同時出現（suggested avoiding taking...）！"
+      },
+      {
+        id: "p1204-02",
+        type: "listening",
+        label: "🎧 12/04 Part 4 廠區廣播（工廠機房噪音防護與強制規定）· Q2",
+        audioSrc: "",
+        audioScript: "W: Attention, all floor staff. Due to elevated noise levels inside the assembly machine room, every employee entering the area must wear the foam earplugs provided. Earplugs are stocked in the blue containers by each entrance and must be kept on at all times. Additionally, anyone remaining in the machine room for longer than 30 minutes is required to wear heavy-duty earmuffs, which are stored in the red containers next to the main door. These noise-control measures have been put in place to prevent hearing loss and are strictly mandatory.",
+        audioZh: "女：各位現場同仁請注意。由於組裝機房內噪音分貝偏高，每位進入該區域的員工都必須配戴公司提供的泡棉耳塞。耳塞放在各入口處的藍色容器內，且必須全程配戴。此外，在機房內停留超過 30 分鐘的人員，必須配戴高效能耳罩，耳罩存放在主入口旁的紅色容器內。這些噪音管制措施是為了預防聽力受損而設立，屬於嚴格的強制規定。",
+        q: "Where do the listeners most likely work?",
+        opts: [
+          "A. At a retail department store",
+          "B. At a manufacturing plant",
+          "C. At a medical clinic",
+          "D. At a travel agency"
+        ],
+        ans: 1,
+        optionDetails: [
+          "A. 百貨零售業 — ❌ 不會有組裝機房與高分貝耳罩規定。",
+          "B. 製造工廠 — ✅ 正解！關鍵字 assembly machine room（組裝機房）、floor staff（產線人員）、earplugs / earmuffs（防噪音護具）直接指向 Manufacturing（製造業）！",
+          "C. 醫療診所 — ❌ 原文只是提到預防聽力受損（prevent hearing loss），並非醫療機構。",
+          "D. 旅行社 — ❌ 情境完全不符。"
+        ],
+        vocabNotes: [
+          { w: "put ... in place", pos: "phr.", grammar: "商務政策必考（put safety measures in place 實施／建立安全措施）", zh: "實施、建立（制度／措施）" },
+          { w: "mandatory", pos: "adj.", grammar: "＝ compulsory / required（強制性的、必須的），反義詞 optional（選填的）", zh: "強制的、規定的" },
+          { w: "at all times", pos: "phr.", grammar: "安全規定超高頻片語（＝ always，全程、隨時）", zh: "隨時、全程" }
+        ],
+        trapAlert: "⚠️ 12/04 產業推論題必考：聽到 assembly / machine room / earplugs / noise control → 秒選 Manufacturing（製造業）；同時分清藍色箱（耳塞）vs 紅色箱（超過 30 分鐘戴耳罩）！"
+      },
+      {
+        id: "p1204-03",
+        type: "listening",
+        label: "🎧 12/04 Part 4 財經新聞（工業產出回升與消費需求）· Q3",
+        audioSrc: "",
+        audioScript: "W: In tonight's business bulletin, our top story is a welcome rebound in industrial production, which climbed 2.4 percent from the previous month. The latest figures from the National Economic Statistics Bureau bring relief to domestic manufacturers struggling with softer overseas exports. Marking the first monthly increase in half a year, the report lifted market confidence, with corporate bond prices recovering slightly by the closing bell. Analysts expect the upward trend to hold ahead of next week's global trade summit, in line with rising consumer demand heading into the year-end holiday season.",
+        audioZh: "女：今晚財經快訊的頭條新聞，是工業產出迎來令人欣喜的反彈，較上月攀升 2.4%。國家經濟統計局最新數據，讓飽受海外出口疲軟所苦的國內製造商鬆了一口氣。這份報告創下半年來首次月增長，提振了市場信心，公司債價格在收盤時微幅回升。分析師預期在下週全球貿易高峰會前，這股上升趨勢將持續維持，並與年底假期旺季攀升的消費需求一致。",
+        q: "What is the news bulletin mainly about?",
+        opts: [
+          "A. A merger between two overseas exporters",
+          "B. A recent increase in industrial output",
+          "C. The cancellation of next week's trade summit",
+          "D. A sharp drop in year-end holiday shopping"
+        ],
+        ans: 1,
+        optionDetails: [
+          "A. 兩家海外出口商的合併 — ❌ 原文未提及併購（merger）。",
+          "B. 工業產出近期出現成長 — ✅ 正解！開頭第一句 top story is a welcome rebound in industrial production（industrial production ＝ industrial output）直接破題！",
+          "C. 下週貿易高峰會取消 — ❌ 高峰會如期舉行（ahead of next week's summit）。",
+          "D. 年底假期消費暴跌 — ❌ 原文說是 rising consumer demand（消費需求攀升）。"
+        ],
+        vocabNotes: [
+          { w: "industrial production", pos: "n. 片語", grammar: "財經新聞必考同義詞：production ＝ output（產出、產量）", zh: "工業產出" },
+          { w: "ahead of", pos: "prep.", grammar: "時間上「在…之前」（ahead of next week's summit）；進度上「超前」（ahead of schedule）", zh: "在…之前；超前" },
+          { w: "in line with", pos: "prep. 片語", grammar: "多益 Part 5/6/7 超高頻片語（＝ consistent with 符合、與…一致）", zh: "符合、與…一致" }
+        ],
+        trapAlert: "⚠️ Part 4 新聞主旨題黃金法則：90% 的主旨答案就在開頭前兩句（our top story is...）！記住同義替換：production ＝ output、climbed / rebound ＝ increase。"
+      },
+      {
+        id: "p1204-04",
+        type: "listening",
+        label: "🎧 12/04 Part 4 客服語音（房地產仲介服務與等候指示）· Q4",
+        audioSrc: "",
+        audioScript: "W: Thank you for calling Crestview Realty, the region's trusted partner for residential and commercial property services. Whether you are looking to buy or rent a home, or hoping to sell or lease office space, our award-winning team is here to assist you. You can find answers to frequently asked questions, locate a nearby branch, or book an appointment online anytime at crestviewrealty.com. Alternatively, if your inquiry is urgent and you prefer to speak with an agent right away, please continue to hold and the next available representative will be with you shortly.",
+        audioZh: "女：感謝您致電 Crestview 房產公司，本區最值得信賴的住宅與商用不動產服務夥伴。無論您想買房、租屋，或是出售、出租辦公空間，我們屢獲殊榮的團隊都竭誠為您服務。您隨時可上 crestviewrealty.com 查詢常見問題、尋找鄰近分行或線上預約。或者，若您的詢問非常緊急且希望立刻與專員通話，請繼續在線上等候，下一位有空的專員將盡快為您接聽。",
+        q: "What should a caller with an urgent question do?",
+        opts: [
+          "A. Visit the nearest branch in person",
+          "B. Leave a voicemail after the tone",
+          "C. Wait on the line for an agent",
+          "D. Send an inquiry through the website"
+        ],
+        ans: 2,
+        optionDetails: [
+          "A. 親自前往最近的分行 — ❌ 網站可查分行地址，但緊急詢問並非叫他跑一趟。",
+          "B. 嗶聲後留言 — ❌ 原文未提及語音信箱留言。",
+          "C. 在線上繼續等候專員接聽 — ✅ 正解！原文 if your inquiry is urgent... please continue to hold 完美同義替換為 wait on the line！",
+          "D. 透過網站寄送詢問 — ❌ 網站是給一般常見問題與預約用的，緊急者請直接線上等候。"
+        ],
+        vocabNotes: [
+          { w: "lease", pos: "v. / n.", grammar: "不動產必考字：v. 出租／承租（lease office space）；n. 租約（sign a lease）", zh: "出租、租賃；租約" },
+          { w: "Alternatively", pos: "adv.", grammar: "轉折副詞放句首，用來提出「另一個替代方案」（＝ Or instead）", zh: "或者、作為另一種選擇" },
+          { w: "continue to hold", pos: "phr.", grammar: "電話用語超高頻同義組：hold / stay on the line ＝ wait on the line（請稍候別掛斷）", zh: "繼續線上等候" }
+        ],
+        trapAlert: "⚠️ 看到 property services / buy, rent, sell, or lease → 立刻判斷是 Real Estate Agency（房地產公司）；聽到 continue to hold → 秒選 wait on the line！"
+      },
+      {
+        id: "p1204-05",
+        type: "grammar",
+        label: "📖 12/04 文法實戰（of + 抽象名詞 ＝ 形容詞＆健康飲食字彙）· Q5",
+        q: "According to the corporate wellness seminar, restricting the daily intake of processed sugars can be _______ great help in maintaining steady energy levels.",
+        opts: [
+          "A. of",
+          "B. for",
+          "C. with",
+          "D. at"
+        ],
+        ans: 0,
+        optionDetails: [
+          "A. of — ✅ 正解！多益正式書信與報告必考結構：be of (great) help ＝ be (very) helpful（大有幫助）！同理 be of importance ＝ be important、be of value ＝ be valuable！",
+          "B. for — ❌ 無法構成「非常有幫助的」修飾語結構。",
+          "C. with — ❌ 介系詞搭配錯誤。",
+          "D. at — ❌ 介系詞搭配錯誤。"
+        ],
+        vocabNotes: [
+          { w: "be of + 抽象名詞", pos: "高分必考結構", grammar: "of great help (＝ very helpful) / of great importance (＝ very important) / of no use (＝ useless)", zh: "非常有幫助／重要性／價值" },
+          { w: "restrict the intake of", pos: "v. 片語", grammar: "健康報告高頻搭配：restrict（限制）＋ intake（攝取量）", zh: "限制…的攝取量" },
+          { w: "processed food", pos: "n.", grammar: "形容詞 processed（經過加工處理的）", zh: "加工食品" }
+        ],
+        trapAlert: "⚠️ 12/04 講義亮點結構：看到「be ___ great help / importance / value / benefit」，直接秒選介系詞 of！"
+      },
+      {
+        id: "p1204-06",
+        type: "reading",
+        label: "📄 12/04 閱讀實戰（消保組織調查超市「假特價」報告）· Q6",
+        passageTitle: "消費調查簡報 · Consumer Watch Six-Month Pricing Audit",
+        passage: "<b>Consumer Watch Bulletin — Are Supermarket \"Bargains\" Really Cheaper?</b><br>We have just concluded a six-month investigation monitoring prices across five major supermarket chains, and our findings show that not all discounts are what they appear. In several cases, \"family-size value packs\" of cooking oil cost 18 percent more per liter than standard bottles, and certain \"two-for-one\" promotions priced items higher than buying two units separately a month earlier.<br><br>In one notable example, a frozen meal brand quietly raised its regular price for four weeks, then lowered it slightly while <b>prominently displaying</b> bright \"Special Offer\" tags—still above its original price. Because misleading discount claims may be <b>in breach of</b> federal consumer regulations, we are submitting our full report to the Fair Trade Commission this week. We'll <b>keep you posted</b> on their response.",
+        q: "What action will Consumer Watch take next?",
+        opts: [
+          "A. Launch its own chain of discount supermarkets",
+          "B. Forward its investigation findings to a government regulatory agency",
+          "C. Offer refunds to shoppers who bought family-size cooking oil",
+          "D. Ask frozen-meal brands to redesign their bright price tags"
+        ],
+        ans: 1,
+        optionDetails: [
+          "A. 開設自己的折扣超市 — ❌ 原文未提及。",
+          "B. 將調查結果提交給政府監管機構 — ✅ 正解！原文 submitting our full report to the Fair Trade Commission（公平交易委員會）精準對應 forward findings to a regulatory agency！",
+          "C. 退款給買大包裝油的顧客 — ❌ 消保組織負責監測與通報，並非退款單位。",
+          "D. 要求冷凍食品重設標籤顏色 — ❌ 重點是虛假降價違反法規，非標籤顏色設計。"
+        ],
+        vocabNotes: [
+          { w: "prominently displayed", pos: "adv. + p.p.", grammar: "廣告／賣場超高頻搭配：prominently（醒目地、顯眼地）", zh: "醒目地展示／張貼" },
+          { w: "in breach of", pos: "prep. 片語", grammar: "＝ in violation of（違反法規／合約），法律與消保閱讀必考！", zh: "違反（法規／合約）" },
+          { w: "keep sb posted", pos: "phr.", grammar: "商務電郵與新聞結尾超常用（＝ keep sb updated / informed）", zh: "隨時向某人更新最新消息" }
+        ],
+        trapAlert: "⚠️ 12/04 消保報告三大必背高分語塊：prominently displayed（醒目展示）、in breach of regulations（違反規定）、keep you posted（隨時回報最新進展）！"
+      }
+    ]
   }
 ];
