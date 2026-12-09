@@ -1614,5 +1614,178 @@ window.CUSTOM_REVIEW_SETS = [
         trapAlert: "⚠️ 閱讀必考同義替換：work ... into（融入）＝ incorporate ... into；current（目前的）＝ ongoing（進行中的）！"
       }
     ]
+  },
+  {
+    id: "photos-20261127",
+    title: "實戰第 9 回（11/27 課堂 27 張照片完整主題擬真）· 6 題",
+    date: "2026-12-09",
+    sourceNote: "完整涵蓋 11/27 課堂 27 張照片的 6 大多益核心考點（Part 4 年度聚餐條件篩選、新影印機卡紙與培訓公告、語音客服分機轉接、旅遊廣告 cut corners 與 party 團體義、動名詞必背動詞表、閱讀防「以偏概全」陷阱），100% 原創擬真考題！",
+    driveLink: "",
+    questions: [
+      {
+        id: "p1127-01",
+        type: "listening",
+        label: "🎧 11/27 Part 4 公告（年度聚餐場地篩選與預算上限）· Q1",
+        audioSrc: "",
+        audioScript: "W: Before we wrap up, let's finalize the venue for next Friday's quarterly team dinner. Thank you for nominating four local restaurants: Harbor Bistro ($48), Spice Garden ($30), Olive Terrace ($34), and Oakwood Kitchen ($32). Our company policy says dinner cannot exceed $38 a head, so Harbor Bistro is out. Also, several colleagues aren't too big on spicy dishes, and Olive Terrace doesn't offer a private room for our awards toast. That leaves us with a clear winner! Please email my assistant Kevin by Wednesday afternoon so we can get the final reservation done.",
+        audioZh: "女：在結束會議前，我們先定案下週五季度團隊聚餐的地點。謝謝大家提名四家當地餐廳：Harbor Bistro（$48）、Spice Garden（$30）、Olive Terrace（$34）和 Oakwood Kitchen（$32）。公司規定聚餐每人不能超過 38 美元，所以 Harbor Bistro 出局。此外，好幾位同事不太吃辣，而 Olive Terrace 沒有包廂可以讓我們頒獎敬酒。這樣冠軍就非常明確了！請在週三下午前寄信給我的助理 Kevin，方便我們盡快完成訂位。",
+        q: "Which restaurant will the team choose for the dinner?",
+        opts: [
+          "A. Harbor Bistro",
+          "B. Spice Garden",
+          "C. Olive Terrace",
+          "D. Oakwood Kitchen"
+        ],
+        ans: 3,
+        optionDetails: [
+          "A. Harbor Bistro — ❌ 每人 $48，超過公司 $38 上限（cannot exceed $38 a head）。",
+          "B. Spice Garden — ❌ 許多同事不太喜歡辛辣料理（aren't too big on spicy dishes）。",
+          "C. Olive Terrace — ❌ 沒有提供頒獎用的獨立包廂（doesn't offer a private room）。",
+          "D. Oakwood Kitchen — ✅ 正解！價位 $32 在預算內，且沒有上述兩項限制，為唯一留下來的選項！"
+        ],
+        vocabNotes: [
+          { w: "exceed $38 a head", pos: "phr.", grammar: "exceed（超過）；a head ＝ per person（每人、按人頭計算）", zh: "超過每人 38 美元" },
+          { w: "not big on + N", pos: "聽力口語片語", grammar: "商務對話委婉表達「不太喜歡某事物」（aren't too big on spicy food）", zh: "不太喜歡、不熱衷於…" },
+          { w: "nominate", pos: "v.", grammar: "提名（候選人／獎項／聚餐地點）；名詞 nomination", zh: "提名、推薦" }
+        ],
+        trapAlert: "⚠️ 11/27 經典 Part 4 圖表刪去題：聽到「預算上限（cannot exceed）→ 飲食偏好（not big on）→ 設施限制（doesn't have）」，邊聽邊刪選項就能秒殺！"
+      },
+      {
+        id: "p1127-02",
+        type: "listening",
+        label: "🎧 11/27 Part 4 職場公告（新影印機與員工種子培訓）· Q2",
+        audioSrc: "",
+        audioScript: "M: I have one quick update before we close today's briefing. We've finally ordered a replacement for our main office copier. As you all know, the current model is quite outdated—the paper constantly jams on double-sided jobs, and it has to be restarted several times a week. The new machine should arrive in two weeks. Because it's fairly sophisticated, the supplier is sending a technician to install it and demonstrate its features. Elena from Operations has volunteered to get trained first, and she'll pass on her knowledge to each department the following week.",
+        audioZh: "男：在今天簡報結束前我有一則快訊。我們終於訂購了辦公室主影印機的替換機型。大家都很清楚，目前這台非常老舊——印雙面文件時老是卡紙，而且每週都得重開機好幾次。新機器預計兩週後到貨。因為功能相當精密先進，供應商會派技術人員過來安裝並示範操作。營運部的 Elena 已經自願先接受培訓，並在隔週把所學傳授給各部門。",
+        q: "What does the speaker say about Elena?",
+        opts: [
+          "A. She repaired the double-sided feeder on the old copier.",
+          "B. She will learn how to use the new machine and train other teams.",
+          "C. She works as an outside technician for the supplier.",
+          "D. She requested that the delivery be delayed by two weeks."
+        ],
+        ans: 1,
+        optionDetails: [
+          "A. 她修好了舊影印機的雙面進紙器 — ❌ 舊影印機是直接訂購新機汰換。",
+          "B. 她將學習操作新機器並培訓其他團隊 — ✅ 正解！原文 volunteered to get trained first, and she'll pass on her knowledge to each department 精準對應！",
+          "C. 她是供應商的外部技師 — ❌ Elena 是公司內部營運部（Operations）同仁。",
+          "D. 她要求交貨延後兩週 — ❌ 新機器原本就預計兩週後到貨（arrive in two weeks）。"
+        ],
+        vocabNotes: [
+          { w: "jam", pos: "v. / n.", grammar: "辦公室機器必考：paper tends to jam（容易卡紙）；traffic jam（塞車）", zh: "卡住、塞住" },
+          { w: "sophisticated", pos: "adj.", grammar: "形容設備／軟體時指「精密先進、高階複雜的」", zh: "精密的、先進的" },
+          { w: "pass on", pos: "phr.", grammar: "pass on knowledge / a message（傳授知識／轉達訊息）", zh: "傳承、轉交、轉達" }
+        ],
+        trapAlert: "⚠️ 辦公室設備公告常考「三段式結構」：① 舊機痛點（jam / restart）→ ② 新機到貨＋技師安裝 → ③ 內部員工先受訓再教大家（pass on knowledge）！"
+      },
+      {
+        id: "p1127-03",
+        type: "listening",
+        label: "🎧 11/27 Part 4 語音留言（公用事業客服自動分機選單）· Q3",
+        audioSrc: "",
+        audioScript: "W: Thank you for calling Metro Grid Utilities. All of our customer service representatives are currently busy assisting other callers. If you know the four-digit extension of the person you are trying to reach, please dial it now. To help us direct your call, please select from the following menu: press 1 for electricity outages, press 2 for natural gas service, press 3 for smart-meter upgrades, press 4 for billing inquiries, or for all other questions—including online account setup—press 5 to speak with an operator.",
+        audioZh: "女：感謝您致電都會電網公用事業。目前所有客服專員都在忙線中。若您知道要聯繫對象的四位數分機號碼，請現在直撥。為了協助我們轉接您的來電，請從以下選單選擇：停電通報請按 1，天然氣服務請按 2，智慧電表升級請按 3，帳單查詢請按 4；所有其他問題——包含線上帳號設定——請按 5 由專員為您服務。",
+        q: "Why is a caller hearing this recorded message?",
+        opts: [
+          "A. The utility office is closed for a national holiday.",
+          "B. The caller dialed an invalid extension number.",
+          "C. All customer service agents are occupied with other calls.",
+          "D. The online billing portal is undergoing emergency maintenance."
+        ],
+        ans: 2,
+        optionDetails: [
+          "A. 公司因國定假日休假 — ❌ 並非休假，只是專員目前全數忙線。",
+          "B. 來電者撥錯分機 — ❌ 錄音只是提醒「若知道分機可直接撥」。",
+          "C. 所有客服專員都在忙於其他來電 — ✅ 正解！原文 All of our customer service representatives are currently busy assisting other callers 完美對應 occupied with other calls！",
+          "D. 線上帳單網站緊急維護 — ❌ 原文僅說明線上帳號設定問題可按 5 找專員。"
+        ],
+        vocabNotes: [
+          { w: "extension", pos: "n.", grammar: "電話語境指「分機號碼」（dial the extension）；合約語境指「展延、延長」", zh: "分機號碼；延長" },
+          { w: "direct a call", pos: "v. 片語", grammar: "客服系統必考（＝ route / transfer a call 轉接電話）", zh: "轉接來電、引導" },
+          { w: "billing inquiry", pos: "n. 片語", grammar: "inquiry（查詢、詢問，動詞為 inquire）", zh: "帳單查詢" }
+        ],
+        trapAlert: "⚠️ 語音選單題必考同義替換：busy assisting other callers ＝ occupied / nobody is available to take the call；遇到「選單裡沒列出的雜項」通常都歸在 press 5 (all other inquiries)！"
+      },
+      {
+        id: "p1127-04",
+        type: "listening",
+        label: "🎧 11/27 Part 4 廣播廣告（旅行社方案與 party 一字多義）· Q4",
+        audioSrc: "",
+        audioScript: "W: Meetings, deadlines, emails—you work hard day in, day out! So when it's finally time for a getaway, don't cut corners. Visit Horizon Travel Agency! Our experienced advisors are ready to plan the trip of your dreams. Choose from five-day coastal cruises starting at $420 per person, week-long mountain ski packages, or two-night, fully inclusive city escapes from just $119. Located at the corner of Pine Street and Second Avenue, Horizon Travel has proudly served local travelers for over six years. Ask about our special group rates for parties of eight or more!",
+        audioZh: "女：開會、截稿、回信——你日復一日辛苦工作！所以終於要出門度假時，千萬別省過頭委屈自己。快來地平線旅行社！我們經驗豐富的顧問隨時準備好為你規劃夢幻旅程。五天海岸郵輪每人 420 美元起、一週滑雪套裝行程，或兩晚全包式城市輕旅行只要 119 美元起。地平線旅行社位於松樹街與第二大道轉角，在地服務超過六年。八人以上同行還可洽詢團體優惠價！",
+        q: "Who qualifies for special discounted rates at Horizon Travel Agency?",
+        opts: [
+          "A. Travelers who book flights six months ahead",
+          "B. Groups consisting of at least eight people",
+          "C. Residents who live along Pine Street",
+          "D. Customers purchasing a second ski package"
+        ],
+        ans: 1,
+        optionDetails: [
+          "A. 提前六個月訂機票的旅客 — ❌ 六年是旅行社在地服務年資（over six years），非提前六個月。",
+          "B. 至少八人組成的團體 — ✅ 正解！原文 special group rates for parties of eight or more（party ＝ 同行團體）精準對應！",
+          "C. 住在松樹街的居民 — ❌ 松樹街是旅行社地址。",
+          "D. 購買第二套滑雪行程的顧客 — ❌ 原文未提及第二套折扣。"
+        ],
+        vocabNotes: [
+          { w: "cut corners", pos: "高頻慣用語", grammar: "字面「切掉轉角走捷徑」→ 為了省錢／省時間而「偷工減料、敷衍省過頭」", zh: "偷工減料、省過頭" },
+          { w: "party", pos: "n. (一字多義)", grammar: "餐廳／旅遊必考：① 團體、一行人（a party of eight） ② 合約當事方（both parties） ③ 派對", zh: "一行人／團體；當事方；派對" },
+          { w: "day in, day out", pos: "phr.", grammar: "＝ every single day continuously（日復一日地）", zh: "日復一日、每天不斷" },
+          { w: "fully inclusive", pos: "adj.", grammar: "旅遊／報價超高頻（＝ all-inclusive 費用全包的）", zh: "全包式的、包含一切費用的" }
+        ],
+        trapAlert: "⚠️ 11/27 廣告超愛考的兩大地雷：① don't cut corners（別偷工減料／別太省） ② parties of eight or more（不是「八場派對」，而是「八人以上的團體」！）"
+      },
+      {
+        id: "p1127-05",
+        type: "grammar",
+        label: "📖 11/27 文法實戰（Azar 動名詞清單 · 只接 V-ing 的高頻動詞）· Q5",
+        q: "Because the shipping forecast predicts heavy storms along the coast, the logistics director recommended _______ the overseas shipment until Monday.",
+        opts: [
+          "A. postpone",
+          "B. to postpone",
+          "C. postponing",
+          "D. postponed"
+        ],
+        ans: 2,
+        optionDetails: [
+          "A. postpone — ❌ recommend 後面若無受詞（人），不可接原形動詞。",
+          "B. to postpone — ❌ recommend / suggest / consider / avoid / delay / postpone 都是「只接動名詞 V-ing」、絕不接 to V 的多益必考動詞！",
+          "C. postponing — ✅ 正解！11/27 文法講義 Chart 14-11 核心規則：recommend + V-ing（建議延後…）。",
+          "D. postponed — ❌ 過去分詞無法帶受詞 the overseas shipment。"
+        ],
+        vocabNotes: [
+          { w: "只接 V-ing 的高頻動詞", pos: "必背清單", grammar: "admit / anticipate / appreciate / avoid / consider / delay / deny / enjoy / finish / mind / postpone / recommend / suggest / risk + V-ing", zh: "動名詞專屬動詞" },
+          { w: "postpone", pos: "v.", grammar: "同義片語：put off（延後、推遲）；後面同樣接 V-ing！", zh: "延後、推遲" }
+        ],
+        trapAlert: "⚠️ 11/27 講義 Chart 14-11 必殺口訣：建議（recommend/suggest）、考慮（consider）、避免（avoid）、延後（delay/postpone）、感激（appreciate）→ 後面一律直接配 V-ing！"
+      },
+      {
+        id: "p1127-06",
+        type: "reading",
+        label: "📄 11/27 閱讀實戰（破解「以偏概全 Overgeneralization」選項陷阱）· Q6",
+        passageTitle: "培訓評估摘要 · Internal Pilot Report on Self-Paced E-Learning",
+        passage: "<b>Training &amp; Development Brief — Q3 Pilot Findings</b><br>Over the past quarter, 60 employees across two regional offices participated in a pilot program comparing self-paced online workshops with traditional classroom sessions. Preliminary feedback indicates that <b>many participants appreciated the flexible schedule</b> of online modules, particularly those working in field sales. However, completion rates varied across departments, and several trainees noted that hands-on software troubleshooting remained easier in person.<br><br><b>Next Steps:</b> Because the sample size was limited to two branches, HR recommends conducting a broader trial next quarter before making any permanent changes to company-wide training policies.",
+        q: "What can be inferred from the report?",
+        opts: [
+          "A. Every employee prefers online workshops over classroom sessions.",
+          "B. Online training never helps staff learn technical software skills.",
+          "C. HR wants more data before permanently revising training policies.",
+          "D. Traditional classroom sessions will be discontinued immediately."
+        ],
+        ans: 2,
+        optionDetails: [
+          "A. 每位員工都偏好線上工作坊 — ❌ 經典「以偏概全（Overgeneralization）」陷阱！原文只說 many participants appreciated（許多人喜歡），絕非 Every（每個人）。",
+          "B. 線上培訓從來無法幫助學習軟體技能 — ❌ 過度武斷陷阱（never）！原文只說實作排錯在實體課比較容易（easier），不是從來沒用。",
+          "C. 人資部在永久修改培訓政策前希望蒐集更多數據 — ✅ 正解！原文 Because the sample size was limited... recommends conducting a broader trial next quarter 精準對應！",
+          "D. 傳統實體課程將立即停辦 — ❌ 原文明確表示尚未要做任何永久變更（before making any permanent changes）。"
+        ],
+        vocabNotes: [
+          { w: "overgeneralization", pos: "閱讀解題概念", grammar: "多益 Part 7 錯誤選項最常藏著極端字眼：always / never / every / all / completely / no one", zh: "以偏概全、過度推論" },
+          { w: "preliminary", pos: "adj.", grammar: "preliminary findings / results（初步研究結果）", zh: "初步的、預備的" },
+          { w: "hands-on", pos: "adj.", grammar: "hands-on training / experience（實作的、親身動手的）", zh: "實作的、親自參與的" }
+        ],
+        trapAlert: "⚠️ 11/27 閱讀課大絕招「抓極端字避雷」：Part 7 推論題選項若出現 every / never / always / immediately，90% 是以偏概全的陷阱選項，優先回原文核對限定詞（many / several / preliminary）！"
+      }
+    ]
   }
 ];
