@@ -12,6 +12,7 @@
   <script src="data/photos_deep_1127.js"></script>
   <script src="data/photos_deep_1204.js"></script>
   <script src="data/photos_deep_1205.js"></script>
+  <script src="data/deep_enrich_1205.js"></script>
   <style>
     .audio-bar {
       display: flex;
@@ -239,21 +240,39 @@
           let detailHtml = "";
           if (showDetail) {
             const scriptBlock = q.audioScript ? `
-              <div class="deep-sec-title">🎧 聽力原文與翻譯</div>
+              <div class="deep-sec-title">🎧 聽力全文原文與中文翻譯</div>
               <div class="note" style="margin:4px 0 10px;font-size:.88rem">
                 <div style="color:var(--text);white-space:pre-line">${q.audioScript}</div>
                 <div style="margin-top:6px;white-space:pre-line">${q.audioZh || ""}</div>
               </div>
             ` : "";
 
+            const zhBlock = (q.passageZh || q.qZh) ? `
+              <div class="deep-sec-title">🌐 全文／題幹完整中文翻譯</div>
+              <div class="note" style="margin:4px 0 10px;font-size:.89rem;border-left-color:var(--accent)">
+                ${q.passageZh ? `<div style="margin-bottom:6px;line-height:1.75">${q.passageZh}</div>` : ""}
+                ${q.qZh ? `<div style="color:var(--text);line-height:1.75">${q.qZh}</div>` : ""}
+              </div>
+            ` : "";
+
             const optList = (q.optionDetails || []).map(line => `<li>${line}</li>`).join("");
+            const forecastBlock = q.examForecast ? `
+              <div class="deep-sec-title">🎯 多益考場可能怎麼考（命題變形預測）</div>
+              <div class="note ok" style="margin:4px 0 10px;font-size:.88rem;line-height:1.75">${q.examForecast}</div>
+            ` : "";
+
+            const confusableBlock = q.confusableGrammar ? `
+              <div class="deep-sec-title">⚖️ 文法易混淆對比提醒</div>
+              <div class="note" style="margin:4px 0 10px;font-size:.88rem;border-left-color:var(--purple);line-height:1.75">${q.confusableGrammar}</div>
+            ` : "";
+
             const vocabCards = (q.vocabNotes || []).map(v => `
               <div class="vocab-mini-item">
                 <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap">
                   <div><strong style="color:var(--text);font-size:.98rem">${v.w}</strong> <span style="color:var(--accent);font-size:.8rem">${v.pos}</span> — <b>${v.zh}</b></div>
                   <button class="btn sm" data-say="${v.w.replace(/"/g, "&quot;")}">🔊 發音</button>
                 </div>
-                <div style="color:var(--text-dim);margin-top:3px">語法／用法：${v.grammar}</div>
+                <div style="color:var(--text-dim);margin-top:3px">語法／考點提醒：${v.grammar}</div>
               </div>
             `).join("");
 
@@ -263,10 +282,14 @@
                   ${picked === undefined ? "📢 正解與完整解析" : isOk ? "✅ 答對了！以下是完整複習解析：" : "❌ 答錯了！快看每個選項拆解與陷阱："}
                 </div>
                 ${scriptBlock}
+                ${zhBlock}
                 <div class="deep-sec-title">📌 逐選項詳細解答</div>
                 <ul class="opt-detail-list">${optList}</ul>
 
-                <div class="deep-sec-title">📚 重要字彙詞性與語法說明</div>
+                ${forecastBlock}
+                ${confusableBlock}
+
+                <div class="deep-sec-title">📚 常考高頻字彙・詞性與語法提醒</div>
                 <div class="vocab-mini-grid">${vocabCards}</div>
 
                 ${q.trapAlert ? `<div class="note warn" style="margin:12px 0 0;font-size:.88rem">${q.trapAlert}</div>` : ""}
