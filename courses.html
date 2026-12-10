@@ -6,6 +6,18 @@
   <title>U4 · 家教班 F & G 專屬資源整合中心</title>
   <link rel="stylesheet" href="assets/style.css">
   <script src="assets/app.js"></script>
+  <style>
+    .h-tabs { display:flex; flex-wrap:wrap; gap:8px; margin:12px 0 16px; }
+    .h-tab { padding:8px 14px; border-radius:10px; border:1px solid var(--border); background:var(--surface); color:var(--text-dim); font-weight:700; font-size:.9rem; cursor:pointer; }
+    .h-tab:hover { border-color:var(--accent); color:var(--text); }
+    .h-tab.active { background:var(--accent); color:#fff; border-color:var(--accent); }
+    .h-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:12px; }
+    .h-card { background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:14px; }
+    .h-card h4 { margin:0 0 8px; font-size:.96rem; color:var(--text); }
+    .h-card ul { margin:0; padding-left:18px; font-size:.88rem; color:var(--text-dim); line-height:1.72; }
+    .h-chip { display:inline-flex; align-items:center; gap:4px; padding:3px 8px; margin:2px 4px 2px 0; border-radius:7px; background:var(--bg-elev); border:1px solid var(--border); font-size:.82rem; cursor:pointer; }
+    .h-chip:hover { border-color:var(--accent); color:var(--accent); }
+  </style>
 </head>
 <body>
   <div id="progress-bar"></div>
@@ -33,6 +45,7 @@
 
       <div class="toc-group">課程導覽</div>
       <a class="toc-link" href="#method"><span>🎯 國中程度高效複習法</span></a>
+      <a class="toc-link" href="#shaun-handouts"><span>📖 尚老師 E/F/G 講義直讀</span></a>
       <a class="toc-link" href="#cloud-key"><span>📂 多益考試重點總覽</span></a>
       <a class="toc-link" href="#toeic-f"><span>📘 多益 F（家教班二期）</span></a>
       <a class="toc-link" href="#toeic-g"><span>📗 多益 G（家教班三期）</span></a>
@@ -76,7 +89,7 @@
 
         <div class="grid-2">
           <div class="card live">
-            <div class="meta"><span class="wk">📚 4 本神級工具書＋8 份技巧 PDF</span><span class="badge ok">已盤點建檔</span></div>
+            <div class="meta"><span class="wk">📚 4 本神級工具書＋8 份技巧 PDF</span><span class="badge ok">已整理進 U9</span></div>
             <div class="ttl">文法／字彙聖經與 Part 1–7 攻略</div>
             <div class="alt">
               • <code>740372874-旋元佑文法.pdf</code>（打通長難句與句型結構）<br>
@@ -85,10 +98,13 @@
               • <code>粉絲專屬-多益必備單字大全.pdf</code>（考前衝刺字表）<br>
               • <code>PAR1-PART7 題型介紹 + 高分技巧</code>（8 份完整 PDF）
             </div>
+            <div class="acts">
+              <a class="btn pri sm" href="guides.html">📖 免跳轉直接站內看重點 (U9)</a>
+            </div>
           </div>
 
           <div class="card live">
-            <div class="meta"><span class="wk">🎙️ 11 份課堂錄音檔＋185 張習題照</span><span class="badge accent">可分批轉 U7 考題</span></div>
+            <div class="meta"><span class="wk">🎙️ 11 份課堂錄音檔＋185 張習題照</span><span class="badge ok">已轉 164 題上線</span></div>
             <div class="ttl">近期課堂聽力實錄與照片紀錄</div>
             <div class="alt">
               • <b>11/20–11/21</b>：55 張習題照 ＋ 4 份錄音（<code>p.70–79</code>、<code>11.21 review test</code>）<br>
@@ -96,10 +112,23 @@
               • <b>12/04–12/05</b>：103 張習題照 ＋ 2 份錄音（<code>p.108–112</code>、<code>30題連續測驗</code>）
             </div>
             <div class="acts">
-              <a class="btn pri sm" href="review.html">🎧 練習 12/04 主題考題 (U7)</a>
+              <a class="btn pri sm" href="review.html">🎧 進入 U7 刷全 19 回 212 題</a>
             </div>
           </div>
         </div>
+      </section>
+
+      <!-- 尚老師 E / F / G 上課講義站內直讀專區 -->
+      <section id="shaun-handouts" style="margin-top:26px">
+        <h2>📖 尚老師 E／F／G 上課講義完整重點（免跳轉站內直讀）</h2>
+        <p class="sub">把你家教班 <b>多益 E（13 堂）、多益 F（F-1～F-12）、多益 G（G-1～G-12）</b> 雲端講義與筆記精華直接整理在下方——點切換頁籤即可站內閱讀，點單字標籤可直接播放發音 🔊！</p>
+
+        <div class="h-tabs" id="handout-tabs">
+          <button class="h-tab active" data-htab="f">📗 多益 F（F-1～F-12 全冊重點）</button>
+          <button class="h-tab" data-htab="g">📕 多益 G（G-1～G-12 全冊重點）</button>
+          <button class="h-tab" data-htab="e">📘 多益 E（13 堂基礎筆記精華）</button>
+        </div>
+        <div id="handout-stage"></div>
       </section>
 
       <!-- 多益 F -->
@@ -278,6 +307,145 @@
       ng.value = notes.g || "";
       nf.addEventListener("input", () => { notes.f = nf.value; S.set("course_notes", notes); });
       ng.addEventListener("input", () => { notes.g = ng.value; S.set("course_notes", notes); });
+
+      // Shaun E / F / G In-Page Handout Viewer
+      const HANDOUTS = {
+        f: {
+          title: "📗 多益 F（家教班二期 · F-1～F-12 全 12 堂講義＆筆記精華）",
+          cards: [
+            {
+              h: "📌 講義核心文法公式（F-1～F-12 必考）",
+              items: [
+                "<b>介系詞 to + V-ing 三天王（F-4）</b>：<code>be dedicated to</code> / <code>be committed to</code> / <code>look forward to</code> 後面絕不接原形動詞，必接 V-ing！",
+                "<b>關代結構 those who（F-11）</b>：<code>those who + 複數動詞</code> ＝ 凡是…的人（絕不寫 they who）。",
+                "<b>時間／條件子句現在式代未來（F-7/10）</b>：<code>once / when / before / after / until / as soon as</code> 後方子句絕不可用 will！",
+                "<b>正式時間介系詞 upon + V-ing（F-12）</b>：<code>upon returning the vehicle</code> ＝ 還車當下立即…（＝ as soon as you return）。",
+                "<b>代理與利益片語（F-11）</b>：<code>on behalf of</code>（＝ represent 代表某人）、<code>in one's best interest</code>（為了某人的最大利益）。"
+              ]
+            },
+            {
+              h: "⚖️ 尚老師點名易混淆＆一字多義（F 班重點）",
+              items: [
+                "<b>installment（分期付款）vs installation（安裝架設）</b>：看到 <code>interest-free monthly ___ plan</code> 秒選 <b>installment</b>！",
+                "<b>assess（雙 s：評估／課徵收費）vs access（雙 c：進入／存取）</b>：<code>A $20 fee will be assessed</code>（收取 20 元手續費）。",
+                "<b>review 忘掉「複習」</b>：多益幾乎只考 ① <b>檢閱（＝ go over / look over）</b> ② <b>評論（＝ comment）</b>！",
+                "<b>degree 一字多義</b>：① 學位（pursue a degree） ② 程度 ③ 溫度。",
+                "<b>interest 一字多義</b>：① 利息（interest-free） ② 利益 ③ 興趣。"
+              ]
+            },
+            {
+              h: "🎧 聽力與閱讀解題陷阱（F 班實戰）",
+              items: [
+                "<b>職務交接對話</b>：記熟 <code>take over client accounts</code>（接管客戶帳務）vs <code>hand over</code>（移交）。",
+                "<b>租車／退費日期陷阱（F-12）</b>：看到 <code>refunded immediately upon returning</code> 別誤以為更改當天就退，要對準「修改後的新還車日」！",
+                "<b>費用條款關鍵字</b>：<code>be subject to a fee</code>（須繳交費用）、<code>24 hours in advance</code>（提前 24 小時）。"
+              ]
+            }
+          ],
+          words: [
+            ["dedicated", "專用的；致力於"], ["installment", "分期付款"], ["assess", "評估；收取費用"],
+            ["on behalf of", "代表"], ["go over", "仔細檢閱"], ["pursue a degree", "攻讀學位"],
+            ["exclusive", "獨家的、專屬的"], ["upfront", "預先支付的"], ["be subject to", "須受…約束／繳費"]
+          ]
+        },
+        g: {
+          title: "📕 多益 G（家教班三期 · G-1～G-12 全 12 堂講義＆筆記精華）",
+          cards: [
+            {
+              h: "📌 講義核心文法公式（G-1～G-12 進階高分）",
+              items: [
+                "<b>Under 固定介系詞家族（G-4）</b>：<code>under the guidance / supervision / leadership of</code>（在…指導下）、<code>under construction / warranty / review</code>。",
+                "<b>萬一條件四胞胎（G-10）</b>：<code>in the event of + N</code>（介系詞）vs <code>in the event that + S+V</code>（連接詞）；同場必背 <code>by means of</code>（藉由）、<code>in compliance with</code>（遵守）。",
+                "<b>Until + 現在完成被動代未來（G-10）</b>：<code>Until the heating system has been fixed, ...</code> 強調「直到已經徹底修好為止」，絕不放 will！",
+                "<b>目的子句 so that（G-6）</b>：看到空格後有 <code>主詞 + can / could / may + 原V</code>，秒選 <b>so that</b>（以便…）。",
+                "<b>詞性與不規則複數（G-8）</b>：<code>analytical skills</code>（形容詞修飾 skills）；<code>analysis → analyses</code>、<code>basis → bases</code>。"
+              ]
+            },
+            {
+              h: "⚖️ 尚老師點名熟詞僻義＆高難度字（G 班重點）",
+              items: [
+                "<b>retire 一字多義（G-4）</b>：除了指人退休，及物用法 <code>retire an old logo / fleet</code> 意為「<b>停用、淘汰、讓…退役</b>」！",
+                "<b>remainder vs remains（G-10）</b>：<code>the remainder</code>（單數，配 is：餘款／剩餘部分）vs <code>remains</code>（複數，配 are：遺跡／剩菜）。",
+                "<b>feasibility study（G-10）</b>：可行性研究；搭配 <code>initial expenditure</code>（初期支出 ＝ upfront cost）。",
+                "<b>Part 6 轉折與片語</b>：<code>For one thing</code>（一來、舉例而言）、<code>in the long run</code>（從長遠來看）、<code>around the clock</code>（全天候 24 小時）。"
+              ]
+            },
+            {
+              h: "📄 閱讀實戰與配速強化（G 班衝刺）",
+              items: [
+                "<b>科技導入／提案電郵</b>：先找缺點（high initial expenditure），再找長期優點（save substantially / work around the clock without errors）。",
+                "<b>付款條款閱讀</b>：40% <code>deposit</code>（訂金）at booking ＋ <code>remainder</code>（餘款）due upon completion（完工時到期）。",
+                "<b>銜接 U7 模擬實戰</b>：讀完講義立刻去 U7「實戰第 6 回（多益 G 全冊總複習）」做 8 題檢核！"
+              ]
+            }
+          ],
+          words: [
+            ["under the guidance of", "在…指導下"], ["in the event of", "萬一發生"], ["retire a logo", "停用舊商標"],
+            ["remainder", "餘款／剩餘部分"], ["feasibility", "可行性"], ["expenditure", "支出經費"],
+            ["around the clock", "全天候地"], ["in the long run", "從長遠來看"], ["analytical", "分析的"]
+          ]
+        },
+        e: {
+          title: "📘 多益 E（家教班一期 · 13 堂基礎打底筆記精華）",
+          cards: [
+            {
+              h: "📌 基礎核心詞性與句型打底（E-1～E-13）",
+              items: [
+                "<b>詞性黃金定位</b>：冠詞／所有格＋(副詞)＋<b>形容詞</b>＋<b>名詞</b>；修飾動詞、形容詞或整句話一律用<b>副詞 (-ly)</b>。",
+                "<b>五大句型基本功</b>：分清及物動詞（後面接名詞受詞）與不及物動詞（須加介系詞才能接名詞，如 <code>arrive at / comply with / listen to</code>）。",
+                "<b>基本時態時間軸</b>：<code>yesterday / ago / last</code> → 過去式；<code>since / for / over the past...</code> → 現在完成式；<code>next / tomorrow</code> → 未來式。"
+              ]
+            },
+            {
+              h: "🎧 基礎聽力與日常職場高頻詞",
+              items: [
+                "<b>職場必背動作</b>：<code>reschedule</code>（改期）、<code>confirm</code>（確認）、<code>postpone</code>（延後）、<code>reimburse</code>（報帳退費）、<code>distribute</code>（發放）。",
+                "<b>辦公室常見場所與人員</b>：<code>reception desk</code>（櫃檯）、<code>conference room</code>（會議室）、<code>human resources</code>（人資部）、<code>maintenance</code>（維修部）。",
+                "<b>單字卡完整對接</b>：多益 E 全 13 堂的 44 個核心高頻字已完整收錄進 <b>U2 單字卡</b>，可直接翻卡聽發音！"
+              ]
+            }
+          ],
+          words: [
+            ["reschedule", "重新排程改期"], ["reimburse", "報帳退費"], ["distribute", "分發、配送"],
+            ["confirm", "確認"], ["maintenance", "維修保養"], ["postpone", "延後推遲"],
+            ["reception", "接待櫃檯"], ["colleague", "同事"], ["supervisor", "主管"]
+          ]
+        }
+      };
+
+      const hTabs = document.querySelectorAll("#handout-tabs .h-tab");
+      const hStage = document.getElementById("handout-stage");
+      function renderHandout(key) {
+        const d = HANDOUTS[key] || HANDOUTS.f;
+        hTabs.forEach(b => b.classList.toggle("active", b.dataset.htab === key));
+        hStage.innerHTML = `
+          <div class="panel-box" style="background:var(--bg-elev);border:1px solid var(--border);border-radius:14px;padding:18px">
+            <h3 style="margin:0 0 12px;font-size:1.08rem">${d.title}</h3>
+            <div class="h-grid">
+              ${d.cards.map(c => `
+                <div class="h-card">
+                  <h4>${c.h}</h4>
+                  <ul>${c.items.map(i => `<li>${i}</li>`).join("")}</ul>
+                </div>
+              `).join("")}
+            </div>
+            <div style="margin-top:14px;padding-top:12px;border-top:1px solid var(--border)">
+              <div style="font-weight:800;font-size:.88rem;color:var(--accent);margin-bottom:6px">🔊 本期必背高頻字彙（點擊發音＋中英字幕）</div>
+              <div>${d.words.map(([w, zh]) => `<button class="h-chip" data-hw="${w}" data-hzh="${zh}">🔊 <b>${w}</b> <span style="color:var(--text-dim)">${zh}</span></button>`).join("")}</div>
+            </div>
+            <div style="margin-top:12px;display:flex;gap:8px;flex-wrap:wrap">
+              <a class="btn pri sm" href="review.html">🎧 前往 U7 刷多益 F / G 總複習考題</a>
+              <a class="btn sm" href="vocab.html">🃏 前往 U2 刷完整 E+F+G 單字卡</a>
+            </div>
+          </div>
+        `;
+      }
+      hTabs.forEach(b => b.addEventListener("click", () => renderHandout(b.dataset.htab)));
+      hStage.addEventListener("click", e => {
+        const btn = e.target.closest(".h-chip");
+        if (btn) window.speakWithSubtitle(btn.dataset.hw, btn.dataset.hzh, 0.9);
+      });
+      renderHandout("f");
 
       updateProgress();
     });
