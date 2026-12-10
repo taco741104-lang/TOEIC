@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>U9 · 四大神級工具書＆Part 1–7 攻略寶典</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/app.js"></script>
+  <style>
+    .book-tabs, .part-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 14px 0 18px;
+    }
+    .tab-btn {
+      padding: 8px 14px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-dim);
+      font-weight: 700;
+      font-size: 0.9rem;
+      cursor: pointer;
+      transition: all .15s ease;
+    }
+    .tab-btn:hover { border-color: var(--accent); color: var(--text); }
+    .tab-btn.active {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+    .panel-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px;
+      margin-bottom: 18px;
+    }
+    .kpi-strip {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 10px;
+      margin: 12px 0 16px;
+    }
+    .kpi-pill {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 12px;
+    }
+    .kpi-pill .kl { font-size: .78rem; color: var(--text-faint); }
+    .kpi-pill .kv { font-size: 1.05rem; font-weight: 800; color: var(--accent); margin-top: 2px; }
+    .chapter-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 12px;
+      margin-top: 12px;
+    }
+    .ch-card {
+      background: var(--bg-elev);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px;
+    }
+    .ch-card h4 { margin: 0 0 8px; font-size: 0.96rem; color: var(--text); }
+    .ch-card ul { margin: 0; padding-left: 18px; font-size: 0.88rem; color: var(--text-dim); line-height: 1.7; }
+    .sprint-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 10px;
+      margin-top: 10px;
+    }
+    .sprint-card {
+      background: var(--bg-elev);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px;
+      font-size: 0.88rem;
+    }
+    .word-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 4px 9px;
+      margin: 3px 4px 3px 0;
+      border-radius: 8px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      font-size: 0.84rem;
+      cursor: pointer;
+    }
+    .word-chip:hover { border-color: var(--accent); color: var(--accent); }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+  <div id="progress-bar"></div>
+  <div class="mobile-bar">
+    <button class="pill-btn" data-toggle-side>☰ 攻略目錄</button>
+    <strong>U9 · 工具書＆攻略寶典</strong>
+    <a class="pill-btn" href="index.html">回首頁</a>
+  </div>
+
+  <div class="lesson-wrap">
+    <nav class="side">
+      <div class="brand"><span class="dot"></span>U9 · 工具書＆攻略寶典</div>
+      <div class="brandsub">4 本神級工具書＋8 份 Part 1–7 PDF<br>一鍵點選直看核心重點與配速</div>
+      <div class="side-tools">
+        <a class="pill-btn" href="index.html">← 目錄</a>
+        <button class="pill-btn" data-toggle-theme>☀️ 淺色</button>
+        <button class="pill-btn" data-fs-btn="s">A-</button>
+        <button class="pill-btn" data-fs-btn="m">A</button>
+        <button class="pill-btn" data-fs-btn="l">A+</button>
+      </div>
+
+      <div class="toc-group">📚 四大神級工具書</div>
+      <a class="toc-link" href="#books-hub" data-jump-book="xuan-grammar"><span>📘 旋元佑文法（25 章地圖）</span></a>
+      <a class="toc-link" href="#books-hub" data-jump-book="xuan-solve"><span>🧠 旋元佑文法解題（破題心法）</span></a>
+      <a class="toc-link" href="#books-hub" data-jump-book="xuan-vocab"><span>🔤 旋元佑英文字匯（字首字根）</span></a>
+      <a class="toc-link" href="#books-hub" data-jump-book="fan-vocab"><span>⚡ 多益必備單字大全（考前衝刺）</span></a>
+
+      <div class="toc-group">🎯 Part 1–7 攻略（8 份 PDF）</div>
+      <a class="toc-link" href="#parts-hub" data-jump-part="p1"><span>📷 測驗簡介＆Part 1 照片</span></a>
+      <a class="toc-link" href="#parts-hub" data-jump-part="p2"><span>💬 Part 2 應答問題</span></a>
+      <a class="toc-link" href="#parts-hub" data-jump-part="p3"><span>🗣️ Part 3 簡短對話</span></a>
+      <a class="toc-link" href="#parts-hub" data-jump-part="p4"><span>📢 Part 4 簡短獨白</span></a>
+      <a class="toc-link" href="#parts-hub" data-jump-part="p5"><span>✏️ Part 5 單句填空</span></a>
+      <a class="toc-link" href="#parts-hub" data-jump-part="p6"><span>📝 Part 6 短文填空</span></a>
+      <a class="toc-link" href="#parts-hub" data-jump-part="p7s"><span>📄 Part 7 單篇閱讀</span></a>
+      <a class="toc-link" href="#parts-hub" data-jump-part="p7m"><span>📑 Part 7 多篇閱讀</span></a>
+
+      <div class="toc-group">快速實戰去</div>
+      <a class="toc-link" href="review.html"><span>→ U7 雲端深度考場 (212題)</span></a>
+      <a class="toc-link" href="roots.html"><span>→ U8 字根字尾記憶庫</span></a>
+      <a class="toc-link" href="vocab.html"><span>→ U2 常考字彙與易混淆</span></a>
+    </nav>
+
+    <main class="content">
+      <div class="kicker">UNIT 9 · REFERENCE BIBLES &amp; PART 1–7 STRATEGY HUB</div>
+      <h1>4 本神級工具書＋Part 1–7 攻略寶典</h1>
+      <p class="sub">把你電腦裡的 <b>4 本工具書 PDF</b>（旋元佑文法／文法解題／英文字匯＋多益必備單字大全）與 <b>8 份尚老師 Part 1–7 高分技巧 PDF</b> 全部系統化拆解成「一點就看重點」的互動速查庫！</p>
+
+      <!-- ===================== SECTION 1: 4 BOOKS ===================== -->
+      <section id="books-hub" style="margin-top:20px">
+        <h2>📚 第一部：四大神級工具書精華速查（點選書名立即展開）</h2>
+        <div class="book-tabs" id="book-tabs">
+          <button class="tab-btn active" data-book="xuan-grammar">📘 旋元佑文法 (651p)</button>
+          <button class="tab-btn" data-book="xuan-solve">🧠 旋元佑文法解題 (643p)</button>
+          <button class="tab-btn" data-book="xuan-vocab">🔤 旋元佑英文字匯 (649p)</button>
+          <button class="tab-btn" data-book="fan-vocab">⚡ 多益必備單字大全 (4p)</button>
+        </div>
+
+        <!-- Book 1: 旋元佑文法 -->
+        <div class="panel-box book-panel" id="book-xuan-grammar">
+          <div class="meta"><span class="wk">740372874-旋元佑文法.pdf · 651 頁</span><span class="badge accent">打通長難句與句型結構</span></div>
+          <h3 style="margin:6px 0 8px">📘 《旋元佑文法》全書 3 大部曲・25 章核心邏輯地圖</h3>
+          <p style="color:var(--text-dim);margin:0 0 12px">全書不靠死背零散規則，而是用「<b>單句（五大句型）→ 複合句（三大子句）→ 減化子句（省略主詞與 be 動詞）</b>」一條龍貫穿英文所有長難句！</p>
+
+          <div class="chapter-grid">
+            <div class="ch-card">
+              <h4>Part 1 單句（Ch 01–15）</h4>
+              <ul>
+                <li><b>Ch01 基本句型</b>：5 大句型核心就在「動詞決定後面有沒有受詞／補語」（如 <code>find O + adj.</code>）。</li>
+                <li><b>Ch02–05 名詞／代名詞／形／副</b>：名詞片語＝限定詞＋形容詞＋名詞；分辨不可數名詞與主詞一致。</li>
+                <li><b>Ch06–07 比較與介系詞</b>：比較級結構對稱、介系詞精準空間／時間意象。</li>
+                <li><b>Ch08–14 時態／語態／分詞／動名詞／不定詞</b>：<code>V-ing</code> 表進行或主動、<code>p.p.</code> 表完成或被動、<code>to V</code> 表未來或目的（一招打通 80% 動狀詞題！）。</li>
+              </ul>
+            </div>
+            <div class="ch-card">
+              <h4>Part 2 複合句（Ch 16–20）</h4>
+              <ul>
+                <li><b>Ch16 對等子句</b>：<code>and / but / or / so</code> 連接兩套獨立主詞動詞，務必維持前後「平行對稱」。</li>
+                <li><b>Ch17 名詞子句</b>：整句話當名詞（主詞／受詞），由 <code>that / whether / what / 疑問詞</code> 引導，語序維持直述句。</li>
+                <li><b>Ch18 副詞子句</b>：表時間、條件、讓步、因果（<code>when / unless / although / because</code>），時間條件子句用現在式代未來。</li>
+                <li><b>Ch19 關係子句</b>：限定（無逗號）vs 非限定（有逗號禁用 <code>that</code>）；所有格 <code>whose</code>、關係副詞 <code>where / when</code>。</li>
+                <li><b>Ch20 主詞動詞一致</b>：刪掉介系詞片語雜訊，鎖定真正主詞（<code>Each of the + 複數N + 單數V</code>）。</li>
+              </ul>
+            </div>
+            <div class="ch-card">
+              <h4>Part 3 減化子句與倒裝（Ch 21–25）</h4>
+              <ul>
+                <li><b>Ch21 倒裝句</b>：否定副詞放句首（<code>Never / Rarely / Not only</code>）或省略 <code>If</code> 的假設句（<code>Had we known... / Should you need...</code>）。</li>
+                <li><b>Ch22–23 關係子句減化</b>：省略「關代＋be 動詞」，留下 <b>V-ing / p.p. / 同位語名詞片語</b>（Part 5 最愛考！）。</li>
+                <li><b>Ch24 名詞子句減化</b>：簡化為 <code>to V</code> 或 <code>V-ing</code>（如 <code>how to operate</code>）。</li>
+                <li><b>Ch25 副詞子句減化</b>：前後主詞相同時省略主詞與 be 動詞（如 <code>When reviewing the report...</code> / <code>Completed on time, the project...</code>）。</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="note ok" style="margin-top:14px">
+            <b>🎯 多益考生讀這本的黃金順序：</b>先看 <b>Ch01（基本句型）→ Ch08–10（分詞／時態／語態）→ Ch17–20（三大子句＋主詞一致）→ Ch23 &amp; Ch25（減化子句）</b>，就能涵蓋多益 90% 以上文法考題！
+          </div>
+          <div style="margin-top:12px;display:flex;gap:8px;flex-wrap:wrap">
+            <a class="btn pri sm" href="grammar.html">📘 前往 U1 互動文法講義</a>
+            <a class="btn sm" href="review.html">🎧 前往 U7 刷旋元佑＆Azar 文法題</a>
+          </div>
+        </div>
+
+        <!-- Book 2: 旋元佑文法解題 -->
+        <div class="panel-box book-panel hidden" id="book-xuan-solve">
+          <div class="meta"><span class="wk">740372869-旋元佑文法解題.pdf · 643 頁</span><span class="badge warn">進階文法實戰解析</span></div>
+          <h3 style="margin:6px 0 8px">🧠 《旋元佑文法解題》考場 5 步快速破題法</h3>
+          <p style="color:var(--text-dim);margin:0 0 12px">這本與《旋元佑文法》章節完全一一對應（Ch01–25），專門教你「<b>看到四選一考題時，如何在 15 秒內拆解句構、排除誘答陷阱</b>」！</p>
+
+          <div class="chapter-grid">
+            <div class="ch-card">
+              <h4>① 先數「動詞引擎」與「連接詞」</h4>
+              <ul>
+                <li>公式：<b>動詞數量 ＝ 連接詞（含關代）數量 ＋ 1</b>。</li>
+                <li>全句已有主要動詞、又沒連接詞 → 空格絕不能再選動詞，立刻鎖定<b>分詞（V-ing / p.p.）或介系詞</b>！</li>
+              </ul>
+            </div>
+            <div class="ch-card">
+              <h4>② 劃掉介系詞片語，找出真主詞</h4>
+              <ul>
+                <li>看到 <code>of / in / on / with / for / between</code> 開頭的片語先括號起來。</li>
+                <li>例：<code>The list (of updated safety rules) ___ posted.</code> → 主詞是單數 <code>list</code>，選 <b>was</b>！</li>
+              </ul>
+            </div>
+            <div class="ch-card">
+              <h4>③ 看「空格後方」判斷詞性與主被動</h4>
+              <ul>
+                <li>空格後直接有名詞受詞 → 優先選<b>主動（V / V-ing）</b>。</li>
+                <li>空格後是介系詞（<code>by / to / in / for</code>）或句點 → 優先選<b>被動（p.p.）</b>。</li>
+              </ul>
+            </div>
+            <div class="ch-card">
+              <h4>④ 遇到減化子句，一秒「還原」檢驗</h4>
+              <ul>
+                <li>分詞構句放句首（<code>___ by the delay, ...</code>）→ 把逗號後的<b>主詞抓回前面</b>檢查主動或被動！</li>
+                <li>同位語兩逗號夾心（<code>Mr. Chen, ___, will lead...</code>）→ 省略了 <code>who is</code>，直接選名詞片語！</li>
+              </ul>
+            </div>
+            <div class="ch-card">
+              <h4>⑤ 介系詞 vs 連接詞 vs 副詞秒分</h4>
+              <ul>
+                <li>後接名詞片語 → 介系詞（<code>Despite / Due to / During</code>）。</li>
+                <li>後接完整句子 → 連接詞（<code>Although / Because / While</code>）。</li>
+                <li>前分號／句號、後逗號 → 連接副詞（<code>; however, / ; otherwise,</code>）。</li>
+              </ul>
+            </div>
+            <div class="ch-card">
+              <h4>⑥ 附錄心法：廣讀學英文</h4>
+              <ul>
+                <li>文法解題熟練後，每天閱讀 1–2 篇商務短文或新聞，讓「句型結構感」內化成直覺，Part 7 閱讀速度自然翻倍！</li>
+              </ul>
+            </div>
+          </div>
+          <div style="margin-top:12px;display:flex;gap:8px;flex-wrap:wrap">
+            <a class="btn pri sm" href="hacks.html">🔥 搭配 U6 名師破題秘笈</a>
+            <a class="btn sm" href="review.html">🎧 進入 U7 第 3 / 17 / 18 回實戰</a>
+          </div>
+        </div>
+
+        <!-- Book 3: 旋元佑英文字匯 -->
+        <div class="panel-box book-panel hidden" id="book-xuan-vocab">
+          <div class="meta"><span class="wk">740372883-旋元佑英文字匯.pdf · 649 頁</span><span class="badge purple">字首＋字根邏輯擴充</span></div>
+          <h3 style="margin:6px 0 8px">🔤 《旋元佑英文字匯》兩大架構：字首分類 × 字根家族</h3>
+          <p style="color:var(--text-dim);margin:0 0 12px">用「<b>字首（方向／態度）＋字根（核心動作）＋字尾（詞性）</b>」取代死背字母排列，一次串記一整串多益高頻商務字！</p>
+
+          <div class="chapter-grid">
+            <div class="ch-card">
+              <h4>第 1 章：5 大高頻字首系統</h4>
+              <ul>
+                <li><b>否定字首</b>：<code>un- / in-(im-,ir-) / dis- / non- / contra-(反)</code>（如 <code>unavailable, irregular, discontinue</code>）。</li>
+                <li><b>方位字首</b>：<code>pre-(前) / post-(後) / sub-(下) / super-(上) / trans-(跨) / inter-(之間) / ex-(出)</code>。</li>
+                <li><b>好壞字首</b>：<code>bene-(好: benefit) / mal-(壞: malfunction 故障)</code>。</li>
+                <li><b>數量與數字</b>：<code>multi-(多) / semi-(半) / uni-(一) / bi-(二: biannual) / tri-(三)</code>。</li>
+              </ul>
+            </div>
+            <div class="ch-card">
+              <h4>第 2 章：多益最常考 8 大字根家族</h4>
+              <ul>
+                <li><b>拿與放（cap / cept / pos / pon）</b>：<code>accept, receipt, postpone, deposit, proposal</code>。</li>
+                <li><b>攜帶與送（port / fer / mit）</b>：<code>export, transport, transfer, conference, submit, permit</code>。</li>
+                <li><b>看與說（spect / vis / dict）</b>：<code>inspect, prospect, supervise, revise, predict, indicate</code>。</li>
+                <li><b>推拉與來去（pel / tract / ced / ven）</b>：<code>contract, attract, proceed, exceed, revenue, convention</code>。</li>
+                <li><b>建造與破壞（struct / rupt）</b>：<code>construct, instruct, unobstructed, disrupt, abrupt, bankrupt</code>。</li>
+                <li><b>寫與記號（scrib / sign）</b>：<code>subscribe, prescribe, assign, designate, resign</code>。</li>
+              </ul>
+            </div>
+            <div class="ch-card">
+              <h4>全書學習心法：如何有效學單字</h4>
+              <ul>
+                <li><b>不要孤立背中文</b>：永遠連同「詞性＋常見搭配詞（collocation）」一起記（如記 <code>comply</code> 就直接背 <code>comply with regulations</code>）。</li>
+                <li><b>善用詞性字尾</b>：名詞 <code>-tion/-ment/-ity/-ance</code>、形容詞 <code>-al/-ive/-able/-ous</code>、動詞 <code>-ize/-ify/-ate</code>、副詞 <code>-ly</code>。</li>
+              </ul>
+            </div>
+          </div>
+          <div style="margin-top:12px;display:flex;gap:8px;flex-wrap:wrap">
+            <a class="btn pri sm" href="roots.html">🧩 直接進入 U8 字根字尾互動記憶庫（含 10 題速測）</a>
+          </div>
+        </div>
+
+        <!-- Book 4: 粉絲專屬-多益必備單字大全 -->
+        <div class="panel-box book-panel hidden" id="book-fan-vocab">
+          <div class="meta"><span class="wk">粉絲專屬-多益必備單字大全.pdf · 考前精華速查</span><span class="badge ok">考前 10 分鐘衝刺字表</span></div>
+          <h3 style="margin:6px 0 8px">⚡ 《多益必備單字大全》六大商務情境考前衝刺（點擊單字立即發音 🔊）</h3>
+          <p style="color:var(--text-dim);margin:0 0 10px">精選考前最容易瞬間提分的六大職場高頻字群，點任一單字即可播放標準美式發音並顯示中英對照！</p>
+
+          <div class="sprint-grid" id="sprint-vocab-grid"></div>
+
+          <div style="margin-top:14px;display:flex;gap:8px;flex-wrap:wrap">
+            <a class="btn pri sm" href="vocab.html">🃏 前往 U2 完整 236 字彙卡＋46 組易混淆字</a>
+            <a class="btn sm" href="review.html">🎧 進入 U7 第 3 回刷單字實戰</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== SECTION 2: PART 1-7 ===================== -->
+      <section id="parts-hub" style="margin-top:32px">
+        <h2>🎯 第二部：Part 1–7 題型介紹＋高分技巧（8 份 PDF 完整濃縮）</h2>
+        <p style="color:var(--text-dim);margin:0 0 10px">點選任一大題頁籤，直接查看<b>題數配速、基本題 vs 進階換字陷阱、考場實戰心法、常見痛點解方</b>！</p>
+
+        <div class="part-tabs" id="part-tabs">
+          <button class="tab-btn active" data-part="p1">📷 簡介＆Part 1</button>
+          <button class="tab-btn" data-part="p2">💬 Part 2</button>
+          <button class="tab-btn" data-part="p3">🗣️ Part 3</button>
+          <button class="tab-btn" data-part="p4">📢 Part 4</button>
+          <button class="tab-btn" data-part="p5">✏️ Part 5</button>
+          <button class="tab-btn" data-part="p6">📝 Part 6</button>
+          <button class="tab-btn" data-part="p7s">📄 Part 7 單篇</button>
+          <button class="tab-btn" data-part="p7m">📑 Part 7 多篇</button>
+        </div>
+
+        <div id="part-stage"></div>
+      </section>
+
+      <footer>U9 · 工具書＆Part 1–7 攻略寶典 · 整合自你的 4 本工具書 PDF 與 8 份尚老師高分技巧 PDF</footer>
+    </main>
+  </div>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      // 1) Book Tabs
+      const bookBtns = document.querySelectorAll("#book-tabs .tab-btn");
+      const bookPanels = document.querySelectorAll(".book-panel");
+      function openBook(id) {
+        bookBtns.forEach(b => b.classList.toggle("active", b.dataset.book === id));
+        bookPanels.forEach(p => p.classList.toggle("hidden", p.id !== "book-" + id));
+      }
+      bookBtns.forEach(b => b.addEventListener("click", () => openBook(b.dataset.book)));
+      document.querySelectorAll("[data-jump-book]").forEach(a => {
+        a.addEventListener("click", () => openBook(a.dataset.jumpBook));
+      });
+
+      // 2) Sprint Vocab Chips for Book 4
+      const SPRINT_GROUPS = [
+        {
+          title: "🏢 人事招募與職場管理",
+          words: [
+            ["applicant", "應徵者"], ["qualifications", "資格條件"], ["probationary", "試用期的"],
+            ["appraisal", "績效考核"], ["remuneration", "薪酬福利"], ["layoff", "裁員"],
+            ["promote", "升遷／促銷"], ["resign", "辭職"], ["substitute", "替代人員"]
+          ]
+        },
+        {
+          title: "💰 財務會計與合約法務",
+          words: [
+            ["invoice", "請款單／發票"], ["reimbursement", "報帳退費"], ["installment", "分期付款"],
+            ["deposit", "訂金／押金"], ["remainder", "餘款"], ["exempt", "免除（稅費）"],
+            ["breach", "違約／違規"], ["comply with", "遵守"], ["binding", "具約束力的"]
+          ]
+        },
+        {
+          title: "📦 採購物流與設備維修",
+          words: [
+            ["procurement", "採購"], ["merchandise", "商品"], ["inventory", "庫存"],
+            ["expedite", "加急處理"], ["defective", "有瑕疵的"], ["refurbish", "翻新裝修"],
+            ["outdated", "過時的"], ["warranty", "保固"], ["malfunction", "故障"]
+          ]
+        },
+        {
+          title: "✈️ 商務差旅與會議活動",
+          words: [
+            ["itinerary", "行程表"], ["complimentary", "免費贈送的"], ["unobstructed", "無遮蔽的"],
+            ["panel discussion", "專家座談"], ["keynote", "專題演講"], ["finalize", "定案"],
+            ["postpone", "延後"], ["venue", "活動場地"], ["caterer", "外燴業者"]
+          ]
+        },
+        {
+          title: "📊 行銷簡報與商業成長",
+          words: [
+            ["campaign", "行銷活動"], ["projection", "預測數據"], ["feasibility", "可行性"],
+            ["outperform", "表現超越"], ["thriving", "蓬勃發展的"], ["merger", "企業併購"],
+            ["subsidy", "政府補助"], ["retention", "留客率"], ["implement", "實施執行"]
+          ]
+        },
+        {
+          title: "⚠️ 考場超高頻一字多義",
+          words: [
+            ["review", "檢閱／評論"], ["address", "處理問題／演說"], ["retire", "停用商標／退休"],
+            ["party", "同行團體／合約方"], ["line", "產品線／排隊"], ["firm", "公司／確定的"],
+            ["assess", "收費／評估"], ["clear", "通過審核／清理"], ["cover", "涵蓋／支付費用"]
+          ]
+        }
+      ];
+      const sg = document.getElementById("sprint-vocab-grid");
+      sg.innerHTML = SPRINT_GROUPS.map(g => `
+        <div class="sprint-card">
+          <div style="font-weight:800;margin-bottom:8px;color:var(--text)">${g.title}</div>
+          <div>${g.words.map(([w, zh]) => `<button class="word-chip" data-w="${w}" data-zh="${zh}">🔊 <b>${w}</b> <span style="color:var(--text-dim)">${zh}</span></button>`).join("")}</div>
+        </div>
+      `).join("");
+      sg.addEventListener("click", e => {
+        const btn = e.target.closest(".word-chip");
+        if (btn) window.speakWithSubtitle(btn.dataset.w, btn.dataset.zh, 0.9);
+      });
+
+      // 3) Part 1-7 Strategy Data (Synthesized from the 8 Shaun PDFs)
+      const PARTS = {
+        p1: {
+          file: "多益測驗簡介及第一大題高分技巧.pdf (5p)",
+          title: "📷 多益測驗總覽 ＆ Part 1 照片描述",
+          kpis: [
+            ["題數／題號", "6 題（Q1–Q6）"],
+            ["總測驗結構", "聽力 100 題(45分)＋閱讀 100 題(75分)"],
+            ["口音比例", "美、英、加、澳四國口音"],
+            ["目標正確率", "力拚 6/6 全拿！"]
+          ],
+          types: [
+            "<b>單人／多人照片（佔多數）</b>：重點抓人物「動作（be + V-ing）、衣著配件、視線與互動」。",
+            "<b>景物／無人照片（高難度陷阱！）</b>：畫面沒人時，聽到 <b>being + p.p.</b>（正在被…）幾乎 99% 是錯的，要找表「狀態」的 <b>has been p.p. / is p.p. / There are...</b>！"
+          ],
+          tips: [
+            "<b>播音前 5 秒先掃圖</b>：心裡默念畫面主角是誰、在做什麼動作、背景有哪些關鍵名詞（如 ladder, railing, merchandise, stacked）。",
+            "<b>三指刪去法（消去法）</b>：邊聽 A–D 邊用手勢保留可能選項，不確定時果斷刪掉明顯錯誤（如無人圖卻說 is being repaired）。",
+            "<b>小心相似音陷阱</b>：<code>walking vs working</code>、<code>copying vs coffee</code>、<code>board vs boat</code>，必須聽完整個動詞＋受詞結構。",
+            "<b>動作狀態必背字</b>：<code>trying on（試穿）vs wearing（穿著）</code>、<code>leaning against（倚靠）</code>、<code>stacked / piled（堆疊著）</code>、<code>arranged / displayed（陳列著）</code>。"
+          ],
+          pitfalls: "最常卡關在「景物圖的被動進行式（is being + p.p.）」與「不熟日常物品單字（如 awning 遮雨棚、podium 講台、railing 欄杆）」。",
+          cta: { href: "mock.html", label: "📝 前往 U3 模擬試題練耳感" }
+        },
+        p2: {
+          file: "第二大題題型介紹與高分技巧.pdf (3p)",
+          title: "💬 Part 2 應答問題（純聽力無題本）",
+          kpis: [
+            ["題數／題號", "25 題（Q7–Q31）"],
+            ["選項數", "每題僅 3 選項 (A/B/C)"],
+            ["練習建議倍速", "平時練 1.1x～1.2x"],
+            ["核心原則", "實力為主＋三指刪去法"]
+          ],
+          types: [
+            "<b>傳統 5 大問句</b>：WH 疑問題（Who/When/Where/Why/How）、Yes/No 問句、否定疑問句（Didn't you...?）、附加問句（..., aren't you?）、直述句（I don't think we can make it.）。",
+            "<b>真正兩大分類</b>：① <b>基本題</b>（聽開頭疑問詞即可秒殺）② <b>進階題（間接回答！）</b>（不正面答 Yes/No 或地點，而是用反問、推託、轉介回答，如「I haven't checked yet / Ask Tina」）。"
+          ],
+          tips: [
+            "<b>死盯開頭前 2 個字</b>：WH 疑問句「<b>絕不會</b>」有 Yes / No 開頭的選項（聽到直接刪！）。",
+            "<b>三指神功刪去法</b>：左手三根手指對應 A/B/C，聽到明顯答非所問立刻收指，避免聽到 C 時忘記 A 說什麼。",
+            "<b>避開「同字／相似音陷阱」</b>：選項中出現跟問句「一模一樣的字」或「諧音字」（如 <code>suit</code> 換義、<code>order</code> 換義），80% 是干擾陷阱！",
+            "<b>分清 When vs Where</b>：無論語速多快，<code>when</code> 尾音的 <b>n</b> 會有鼻音收尾感，<code>where</code> 則帶捲舌 r 音；務必練到 1.2x 也能秒辨！",
+            "<b>萬用神答清單</b>：<code>I'm not sure / It hasn't been decided yet / Let me check my schedule / You should ask...</code> 幾乎都是進階題正解！"
+          ],
+          pitfalls: "「看文字全懂但用聽的跟不上」＋「被英澳口音卡住」→ 解法：每題錯題必做「不看字幕跟讀 3 遍（Shadowing）」並用 1.2x 加速習慣考場節奏。",
+          cta: { href: "mock.html", label: "🎧 前往 U3 Part 2 純聽力實戰" }
+        },
+        p3: {
+          file: "第三大題題型介紹 + 高分技巧.pdf (3p)",
+          title: "🗣️ Part 3 簡短對話（2 人或 3 人）",
+          kpis: [
+            ["題數／題號", "39 題（Q32–Q70）"],
+            ["題組結構", "13 組對話 × 每組 3 題"],
+            ["必考新制", "三人對話＋圖表題＋弦外之音"],
+            ["黃金節奏", "先掃題目 → 邊聽邊答！"]
+          ],
+          types: [
+            "<b>四大題型</b>：① WH 細節題 ② <b>釋義／弦外之音題</b>（依上下文判斷一句話真正意思，如 \"out of my hands\"、\"No way!\"）③ <b>圖表整合題</b>（對照價格表／行程表／樓層圖）④ <b>三人對話</b>（區分男 1、男 2、女的立場）。",
+            "<b>基本題 vs 進階題</b>：進階題不會重複音檔原字，而是考「<b>同義換字（Paraphrasing）</b>」（如 <code>can't find</code> → <code>misplaced</code>；<code>keep it short</code> → <code>concise / brief</code>）。"
+          ],
+          tips: [
+            "<b>絕對不要閉眼聽！必須「先讀題目＋選項」</b>：利用上一組唸題目的空檔，先把下一組 3 題題幹與重點選項掃完，鎖定要聽「男生」還是「女生」。",
+            "<b>邊聽邊答（一心多用）</b>：3 題順序幾乎與對話進度一致（Q1 在前段、Q2 在中段、Q3 在尾段），聽到答案立刻畫卡，絕不等整段唸完才回想！",
+            "<b>緊盯「轉折語與強調詞」之後</b>：聽到 <code>Actually / However / Unfortunately / The only problem is / By the way</code> 後面 90% 緊接考點答案！",
+            "<b>練習速度調快至 1.1x～1.2x</b>：平時在 U7 按「⚡ 考場加速 (1.2x)」練耳，考場 1.0x 就會覺得游刃有餘。"
+          ],
+          pitfalls: "「題目還沒看完對話就開始了」→ 解法：一旦某題沒聽懂立刻猜一個果斷放手，把時間留給下一組搶先預讀，絕不骨牌效應連環崩潰！",
+          cta: { href: "review.html", label: "🎧 前往 U7 刷 Part 3 完整 3 題組（第 13–14 回）" }
+        },
+        p4: {
+          file: "第四大題題型介紹 + 高分技巧.pdf (3p)",
+          title: "📢 Part 4 簡短獨白（廣播／留言／演講）",
+          kpis: [
+            ["題數／題號", "30 題（Q71–Q100）"],
+            ["題組結構", "10 組獨白 × 每組 3 題"],
+            ["常見題材", "語音留言、機場/車站廣播、導覽、廣告、新聞"],
+            ["黃金節奏", "預讀題幹 → 三段式抓重點"]
+          ],
+          types: [
+            "<b>三段式出題規律</b>：① <b>開頭前兩句</b>常考「主旨／聽眾身份／講者職業／地點」② <b>中段</b>常考「問題原因／細節／圖表對照／弦外之音」③ <b>結尾最後兩句</b>常考「接下來做什麼（Call to Action）」。",
+            "<b>進階同義換字</b>：例如 <code>government subsidy</code> ↔ <code>financial assistance</code>、<code>four weeks</code> ↔ <code>one month</code>、<code>signal failure</code> ↔ <code>malfunction</code>。"
+          ],
+          tips: [
+            "<b>播音前必看「題幹關鍵詞＋圖表標題」</b>：特別是圖表題，先看表格裡有哪幾欄（例如品項 vs 數量、航班 vs 登機門），聽到對照項目立刻眼手連動！",
+            "<b>邊聽邊答不回頭</b>：獨白沒有換人停頓，資訊更密集，聽到關鍵資訊直接畫卡。",
+            "<b>抓住「強調與轉折訊號」</b>：<code>Please note that... / Unfortunately... / However... / In addition... / Finally...</code> 後面幾乎必出題！",
+            "<b>熟悉常見廣播套路</b>：語音選單（按 5 找專員）、導覽（下一站去哪）、廣告（最後邀請參加 Open House 或享團體優惠）。"
+          ],
+          pitfalls: "單人獨白資訊密度高、沒有對話輪替喘息空間 → 平時多用 U7 第 15–16 回（12 組完整 Part 4 三題組）搭配 1.2x 加速訓練！",
+          cta: { href: "review.html", label: "🎧 前往 U7 刷 Part 4 完整 3 題組（第 15–16 回）" }
+        },
+        p5: {
+          file: "第五大題題型介紹與高分技巧.pdf (2p)",
+          title: "✏️ Part 5 單句填空（文法與字彙）",
+          kpis: [
+            ["題數／題號", "30 題（Q101–Q130）"],
+            ["黃金配速", "每題 20～30 秒（共 10–12 分鐘）"],
+            ["秒殺題比例", "約 50% 可靠結構 10 秒秒殺"],
+            ["核心目標", "省下時間留給 Part 7！"]
+          ],
+          types: [
+            "<b>三大類「可快速秒殺」的題目</b>：① <b>詞性題</b>（四選項同字根不同字尾，只看空格前後兩三個字即可！）② <b>代名詞格位題</b>（he/him/his/himself）③ <b>時態／主被動／介系詞固定搭配題</b>（看時間副詞、by、of、to）。",
+            "<b>必須看句意的「實力題」</b>：四個選項詞性完全相同、字義不同（字彙題、連接詞邏輯題），必須讀懂前後文語意才能選。"
+          ],
+          tips: [
+            "<b>第一步永遠「先看 ABCD 選項」！</b>：光看選項就能在 2 秒內決定「這題要不要看整句」——同字根就看空格前後秒殺，不同字義才讀全句！",
+            "<b>只看必要資訊，忽略裝飾雜訊</b>：與答案無關的長串人名、公司名、介系詞片語直接略過，鎖定主詞、動詞與空格周邊結構。",
+            "<b>高頻必考鐵律背成反射</b>：<code>介系詞+V-ing</code>、<code>逗號後禁用 that</code>、<code>時間條件子句現在式代未來</code>、<code>make/have/let 人 原V vs get 人 to V</code>、<code>物+need+V-ing</code>。"
+          ],
+          pitfalls: "每題從第一個字慢慢翻譯，結果 Part 5 花了 25 分鐘導致 Part 7 最後 20 題全用猜的！務必嚴格控制 12 分鐘內收工。",
+          cta: { href: "review.html", label: "📖 前往 U7 刷 Azar 36 題 Part 5 題海（第 17–18 回）" }
+        },
+        p6: {
+          file: "第六大題題型介紹與高分技巧.pdf (2p)",
+          title: "📝 Part 6 短文填空（克漏字）",
+          kpis: [
+            ["題數／題號", "16 題（Q131–Q146）"],
+            ["篇數結構", "4 篇文章 × 每篇 4 個空格"],
+            ["黃金配速", "每篇 2 分鐘（8 分鐘內完成！）"],
+            ["必考新題型", "每篇必有 1 題「整句插入題」"]
+          ],
+          types: [
+            "<b>3 題字詞／文法填空</b>：與 Part 5 類似，但「<b>時態、代名詞、轉折副詞（However / Therefore / Otherwise）</b>」必須看前一句甚至前一段才能判斷！",
+            "<b>1 題整句插入題（Sentence Insertion）</b>：四個完整句子選一句填入空格，專考前後文連貫邏輯（代名詞指稱 <code>it / this / these</code>、因果承接）。"
+          ],
+          tips: [
+            "<b>先看選項決定需不需要讀全段</b>：純詞性題一樣看該句即可；遇到轉折詞、時態或整句插入題，才精讀「空格前一句＋空格後一句」。",
+            "<b>整句插入題 2 招秒殺</b>：① 檢查選項裡的代名詞（<code>This policy / They / Such changes</code>）前面有沒有提到對應名詞 ② 檢查空格後面那句是否承接該選項的話題。",
+            "<b>平時培養閱讀實力心法</b>：不要過度依賴中文逐字詳解，練習自己抓「主詞 S ＋ 動詞 V」快速順讀語意，除了 S 與 V 盡量不做繁瑣句子分析！"
+          ],
+          pitfalls: "只看空格那一句就選時態或轉折詞，忽略前一句已經切換成過去式或負面轉折！",
+          cta: { href: "hacks.html", label: "🔥 前往 U6 看 Part 5/6 破題心法" }
+        },
+        p7s: {
+          file: "單篇閱讀題型介紹 + 高分技巧.pdf (2p)",
+          title: "📄 Part 7 單篇閱讀（Single Passages）",
+          kpis: [
+            ["題數／題號", "29 題（Q147–Q175）"],
+            ["篇數結構", "9～10 篇文章 × 每篇 2–4 題"],
+            ["黃金配速", "每題 1 分鐘（2 題篇 2 分鐘內）"],
+            ["難度曲線", "越前面越短越簡單，越後面越長"]
+          ],
+          types: [
+            "<b>6 大必考題型</b>：① WH 細節題 ② <b>釋義題</b>（問某句話在語境中的真正意思）③ <b>NOT / TRUE 題</b>（耗時，放該篇最後寫）④ <b>推論題（inferred / suggested）</b> ⑤ <b>句子插入題（[1][2][3][4]）</b> ⑥ <b>字彙同義題</b>（closest in meaning to）。"
+          ],
+          tips: [
+            "<b>先看文章標題／體裁＋第 1 題題幹</b>：知道這是電郵、公告、對話紀錄還是廣告，心裡先有地圖再掃描原文！",
+            "<b>題目順序大多對應文章段落順序</b>：第 1 題通常在前段（主旨／目的），最後一題通常在尾段（後續行動／附件）。",
+            "<b>避開「以偏概全（Overgeneralization）」選項</b>：推論題選項出現 <code>always / never / every / all / immediately</code> 時高度警戒！",
+            "<b>平時建立每天閱讀習慣</b>：Part 7 篇數極多，平時不習慣讀長文在考場容易產生「厭世感」而專注力崩潰。"
+          ],
+          pitfalls: "在單篇裡遇到 1 題 NOT 題或句子插入題死磕 4 分鐘，導致後面大失血 → 嚴守 1 題 1 分鐘節奏！",
+          cta: { href: "review.html", label: "📄 前往 U7 切換「文章閱讀」分類刷題" }
+        },
+        p7m: {
+          file: "多篇閱讀題型介紹 + 高分技巧.pdf (2p)",
+          title: "📑 Part 7 多篇閱讀（雙篇＋三篇閱讀）",
+          kpis: [
+            ["題數／題號", "25 題（Q176–Q200）"],
+            ["篇數結構", "2 組雙篇（10 題）＋ 3 組三篇（15 題）"],
+            ["理想配速", "每組 5 題約 5 分鐘（共 25–30 分）"],
+            ["尚老師殺手策略", "建議「先寫多篇閱讀」避免寫不完！"]
+          ],
+          types: [
+            "<b>跨篇整合推理題（核心高分區）</b>：單看一篇找不到答案！例如第一篇是「活動價格表」、第二篇是「顧客訂單電郵」、第三篇是「退款政策」→ 必須把 2～3 篇線索拼起來（如找出訂單編號 → 查金額 → 對照折扣資格）！"
+          ],
+          tips: [
+            "<b>考場順序黃金策略（防寫不完！）</b>：閱讀測驗時間極緊，很多考生寫到 Q176 時只剩 10 分鐘被迫全猜。建議依尚老師策略：寫完 Part 5/6 後<b>直接跳到 Q176 先攻多篇閱讀</b>（頭腦最清醒時拿高分），再回頭寫單篇閱讀！",
+            "<b>先看 2～3 篇文章的「標題與彼此關係」</b>：3 秒鐘搞懂誰寫給誰、時間先後順序（例如 5/10 訂單 → 5/12 客訴信 → 5/14 客服回覆）。",
+            "<b>跨篇定位兩大錨點</b>：抓「<b>人名／訂單號／日期／金額</b>」作為穿梭兩三篇文章的橋樑！",
+            "<b>每題只讀相關段落，不盲目重頭精讀三遍</b>：先掃 5 題題幹標出關鍵詞，一次掃描同時收割 2–3 題答案。"
+          ],
+          pitfalls: "把多篇閱讀留到最後 15 分鐘才寫，體力耗盡又焦慮導致連環錯！考前模考一定要練過「先寫 Q176–200」的配速手感。",
+          cta: { href: "mock.html", label: "📝 前往 U3 體驗計時模擬考配速" }
+        }
+      };
+
+      const partBtns = document.querySelectorAll("#part-tabs .tab-btn");
+      const partStage = document.getElementById("part-stage");
+      function renderPart(key) {
+        const d = PARTS[key] || PARTS.p1;
+        partBtns.forEach(b => b.classList.toggle("active", b.dataset.part === key));
+        partStage.innerHTML = `
+          <div class="panel-box">
+            <div class="meta"><span class="wk">${d.file}</span><span class="badge accent">尚老師高分技巧精華</span></div>
+            <h3 style="margin:6px 0 10px">${d.title}</h3>
+            <div class="kpi-strip">
+              ${d.kpis.map(([k, v]) => `<div class="kpi-pill"><div class="kl">${k}</div><div class="kv">${v}</div></div>`).join("")}
+            </div>
+            <div class="chapter-grid">
+              <div class="ch-card">
+                <h4>📌 題型結構與出題邏輯</h4>
+                <ul>${d.types.map(t => `<li>${t}</li>`).join("")}</ul>
+              </div>
+              <div class="ch-card">
+                <h4>🔥 考場實戰高分技巧</h4>
+                <ul>${d.tips.map(t => `<li>${t}</li>`).join("")}</ul>
+              </div>
+            </div>
+            <div class="note warn" style="margin-top:14px">
+              <b>⚠️ 常見卡關痛點與突破法：</b>${d.pitfalls}
+            </div>
+            <div style="margin-top:14px;display:flex;gap:8px;flex-wrap:wrap">
+              <a class="btn pri sm" href="${d.cta.href}">${d.cta.label}</a>
+              <a class="btn sm" href="courses.html">🎓 查看 U4 家教班完整影片清單</a>
+            </div>
+          </div>
+        `;
+      }
+      partBtns.forEach(b => b.addEventListener("click", () => renderPart(b.dataset.part)));
+      document.querySelectorAll("[data-jump-part]").forEach(a => {
+        a.addEventListener("click", () => renderPart(a.dataset.jumpPart));
+      });
+      renderPart("p1");
+    });
+  </script>
+</body>
+</html>
