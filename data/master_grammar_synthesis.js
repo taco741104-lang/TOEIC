@@ -215,7 +215,8 @@ window.MASTER_SYNTHESIS_TOPICS = [
     voices: [
       { who: "📘 旋元佑（語感區分法）", text: "不定詞 <code>to V</code> 其實就是助動詞 will/should 的縮寫，帶有「還沒發生、未來計畫」的色彩（plan to / expect to / hope to）；動名詞 <code>V-ing</code> 則像名詞一樣指稱一件事或過往經驗（admit / deny / enjoy / finish）！" },
       { who: "📝 Azar 11/27 & 12/05 講義", text: "必考黃金對比：<code>expect + to V</code> vs <code>anticipate + V-ing</code>（都是預期，搭配完全不同！）；<code>refuse + to V</code> vs <code>deny + V-ing</code>；動名詞當主詞配單數動詞（<code>Checking emails leads to...</code>）！" },
-      { who: "🎓 尚老師（介系詞 to 大地雷）", text: "看到 <code>look forward to / be dedicated to / be committed to / be used to / get around to</code>，裡面的 <b>to 是介系詞</b>，後面 100% 選 <b>V-ing</b>！" }
+      { who: "🎓 尚老師（介系詞 to 大地雷）", text: "看到 <code>look forward to / be dedicated to / be committed to / be used to / get around to</code>，裡面的 <b>to 是介系詞</b>，後面 100% 選 <b>V-ing</b>！" },
+      { who: "🔥 羅拉老師（Part 5 to V / V-ing 大魔王）", text: "三大必殺判斷：① 句首有逗號＋新主詞表目的 → <b>To V</b>（無逗號直接接動詞才選 V-ing）② <code>allow / permit / advise</code> 沒受詞人接 <b>V-ing</b>、有人才接 <b>to V</b> ③ <code>object to / contribute to / be accustomed to</code> 全配 <b>V-ing</b>！<a href='https://youtu.be/1ZibYabAbnw' target='_blank' rel='noopener'>▶ 羅拉老師原片 ↗</a>" }
     ],
     exampleEn: "We truly appreciate your reviewing the contract and recommend postponing the launch to avoid facing unexpected delays.",
     exampleZh: "我們由衷感謝您審閱合約，並建議延後上市以避免面臨意外延誤。",

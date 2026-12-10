@@ -17,6 +17,7 @@
   <script src="data/deep_enrich_sets7_12.js"></script>
   <script src="data/deep_enrich_sets13_14.js"></script>
   <script src="data/deep_enrich_sets15_16.js"></script>
+  <script src="data/yt_new_1211.js"></script>
   <style>
     .audio-bar {
       display: flex;
@@ -110,6 +111,13 @@
       <h1 id="set-title">雲端習題＆聽力深度複習考場</h1>
       <p class="sub" id="set-sub"></p>
 
+      <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:12px 0;padding:12px 14px;background:var(--bg-elev);border:1px solid var(--accent);border-radius:12px">
+        <strong style="font-size:.9rem;color:var(--accent)">📖 純閱讀專攻模式（不含聽力）：</strong>
+        <button class="btn pri sm" id="btn-all-reading">📖 全庫純閱讀總題庫（文法＋文章）</button>
+        <button class="btn sm" id="btn-all-grammar">✏️ 只刷全庫 Part 5/6 文法</button>
+        <button class="btn sm" id="btn-all-passage">📄 只刷全庫 Part 7 文章閱讀</button>
+      </div>
+
       <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:space-between;margin:14px 0;padding:12px 14px;background:var(--surface);border:1px solid var(--border);border-radius:12px">
         <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">
           <label class="pill-btn" style="user-select:none">
@@ -132,13 +140,40 @@
 
   <script>
     document.addEventListener("DOMContentLoaded", () => {
-      const SETS = window.CUSTOM_REVIEW_SETS || [];
+      const RAW_SETS = window.CUSTOM_REVIEW_SETS || [];
+      const ALL_READING_QS = RAW_SETS.flatMap(st =>
+        (st.questions || []).filter(q => q.type === "grammar" || q.type === "reading")
+      );
+      const ALL_READING_SET = {
+        id: "all-reading-bank",
+        title: `📖 全庫純閱讀總題庫（不含聽力：文法＋文章閱讀）· ${ALL_READING_QS.length} 題`,
+        date: "2026-12-11",
+        sourceNote: `自動彙整資料庫內全部 ${RAW_SETS.length} 回的純閱讀題目（共 ${ALL_READING_QS.filter(q=>q.type==="grammar").length} 題 Part 5/6 文法 ＋ ${ALL_READING_QS.filter(q=>q.type==="reading").length} 題 Part 7 文章閱讀，完全排除聽力題！），每題皆附 6 大深度解析與作答自動存檔！`,
+        driveLink: "",
+        questions: ALL_READING_QS
+      };
+      const SETS = [ALL_READING_SET].concat(RAW_SETS);
       const S = window.TOEICStore;
-      let curSetIdx = 0;
+      const params = new URLSearchParams(location.search);
+      let curSetIdx = params.get("mode") === "reading_all" ? 0 : 1;
       let typeFilter = "all";
       let answers = S.get("custom_review_ans", {});
       let revealedSets = S.get("custom_review_revealed", {});
       let activeAudio = null;
+
+      function switchToPureReading(filterType) {
+        curSetIdx = 0;
+        typeFilter = filterType || "all";
+        stopAllAudio();
+        document.querySelectorAll("[data-type-filter]").forEach(x => {
+          x.classList.toggle("active", x.dataset.typeFilter === typeFilter);
+        });
+        renderSetNav();
+        renderStage();
+      }
+      document.getElementById("btn-all-reading").addEventListener("click", () => switchToPureReading("all"));
+      document.getElementById("btn-all-grammar").addEventListener("click", () => switchToPureReading("grammar"));
+      document.getElementById("btn-all-passage").addEventListener("click", () => switchToPureReading("reading"));
 
       function getSet() { return SETS[curSetIdx] || SETS[0]; }
 
