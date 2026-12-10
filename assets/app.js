@@ -126,7 +126,7 @@
     if (!document.getElementById("global-nav")) {
       const page = (location.pathname.split("/").pop() || "index.html").toLowerCase();
       const links = [
-        { href: "index.html", label: "🏠 多益備考平台 1210" },
+        { href: "index.html", label: "🏠 多益備考平台 1211" },
         { href: "grammar.html", label: "📘 文法 (U1)" },
         { href: "vocab.html", label: "🃏 字彙 (U2)" },
         { href: "roots.html", label: "🧩 字根字尾 (U8)" },

@@ -6,7 +6,24 @@
   <title>U9 · 四大神級工具書＆Part 1–7 攻略寶典</title>
   <link rel="stylesheet" href="assets/style.css">
   <script src="assets/app.js"></script>
+  <script src="data/master_grammar_synthesis.js"></script>
   <style>
+    .syn-acc { display:flex; flex-direction:column; gap:10px; margin-top:12px; }
+    .syn-item { border:1px solid var(--border); border-radius:12px; background:var(--bg-elev); overflow:hidden; }
+    .syn-head {
+      width:100%; text-align:left; background:transparent; border:none; padding:13px 16px;
+      display:flex; align-items:center; justify-content:space-between; gap:10px;
+      cursor:pointer; color:var(--text); font-weight:800; font-size:0.98rem;
+    }
+    .syn-head:hover { background:var(--surface-2); }
+    .syn-body { display:none; padding:0 16px 16px; border-top:1px solid var(--border); }
+    .syn-item.open .syn-body { display:block; }
+    .syn-item.open .syn-arrow { transform:rotate(180deg); }
+    .syn-arrow { transition:transform .15s ease; color:var(--accent); font-size:.85rem; }
+    .voice-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:10px; margin:10px 0; }
+    .voice-card { background:var(--surface); border:1px solid var(--border); border-left:3px solid var(--accent); border-radius:10px; padding:10px 12px; font-size:.87rem; line-height:1.7; color:var(--text-dim); }
+    .voice-card .vw { font-weight:800; color:var(--text); margin-bottom:4px; }
+    .formula-list { margin:6px 0 10px; padding-left:18px; font-size:.89rem; color:var(--text); line-height:1.75; }
     .book-tabs, .part-tabs {
       display: flex;
       flex-wrap: wrap;
@@ -114,9 +131,8 @@
         <button class="pill-btn" data-fs-btn="l">A+</button>
       </div>
 
-      <div class="toc-group">📚 四大神級工具書</div>
-      <a class="toc-link" href="#books-hub" data-jump-book="xuan-grammar"><span>📘 旋元佑文法（25 章地圖）</span></a>
-      <a class="toc-link" href="#books-hub" data-jump-book="xuan-solve"><span>🧠 旋元佑文法解題（破題心法）</span></a>
+      <div class="toc-group">📚 融會貫通工具書寶典</div>
+      <a class="toc-link" href="#books-hub" data-jump-book="xuan-grammar"><span>📘 文法×解題 15 大精髓</span></a>
       <a class="toc-link" href="#books-hub" data-jump-book="xuan-vocab"><span>🔤 旋元佑英文字匯（字首字根）</span></a>
       <a class="toc-link" href="#books-hub" data-jump-book="fan-vocab"><span>⚡ 多益必備單字大全（考前衝刺）</span></a>
 
@@ -143,114 +159,23 @@
 
       <!-- ===================== SECTION 1: 4 BOOKS ===================== -->
       <section id="books-hub" style="margin-top:20px">
-        <h2>📚 第一部：四大神級工具書精華速查（點選書名立即展開）</h2>
+        <h2>📚 第一部：文法・解題・字彙融會貫通寶典（不重複、點開直讀！）</h2>
         <div class="book-tabs" id="book-tabs">
-          <button class="tab-btn active" data-book="xuan-grammar">📘 旋元佑文法 (651p)</button>
-          <button class="tab-btn" data-book="xuan-solve">🧠 旋元佑文法解題 (643p)</button>
+          <button class="tab-btn active" data-book="xuan-grammar">📘 文法×解題 15 大精髓（旋元佑25章＋名師整合）</button>
           <button class="tab-btn" data-book="xuan-vocab">🔤 旋元佑英文字匯 (649p)</button>
           <button class="tab-btn" data-book="fan-vocab">⚡ 多益必備單字大全 (4p)</button>
         </div>
 
-        <!-- Book 1: 旋元佑文法 -->
+        <!-- Master Unified Synthesis: 旋元佑文法 25章 × 文法解題 × 尚老師 × 羅拉/Coach × Azar -->
         <div class="panel-box book-panel" id="book-xuan-grammar">
-          <div class="meta"><span class="wk">740372874-旋元佑文法.pdf · 651 頁</span><span class="badge accent">打通長難句與句型結構</span></div>
-          <h3 style="margin:6px 0 8px">📘 《旋元佑文法》全書 3 大部曲・25 章核心邏輯地圖</h3>
-          <p style="color:var(--text-dim);margin:0 0 12px">全書不靠死背零散規則，而是用「<b>單句（五大句型）→ 複合句（三大子句）→ 減化子句（省略主詞與 be 動詞）</b>」一條龍貫穿英文所有長難句！</p>
-
-          <div class="chapter-grid">
-            <div class="ch-card">
-              <h4>Part 1 單句（Ch 01–15）</h4>
-              <ul>
-                <li><b>Ch01 基本句型</b>：5 大句型核心就在「動詞決定後面有沒有受詞／補語」（如 <code>find O + adj.</code>）。</li>
-                <li><b>Ch02–05 名詞／代名詞／形／副</b>：名詞片語＝限定詞＋形容詞＋名詞；分辨不可數名詞與主詞一致。</li>
-                <li><b>Ch06–07 比較與介系詞</b>：比較級結構對稱、介系詞精準空間／時間意象。</li>
-                <li><b>Ch08–14 時態／語態／分詞／動名詞／不定詞</b>：<code>V-ing</code> 表進行或主動、<code>p.p.</code> 表完成或被動、<code>to V</code> 表未來或目的（一招打通 80% 動狀詞題！）。</li>
-              </ul>
-            </div>
-            <div class="ch-card">
-              <h4>Part 2 複合句（Ch 16–20）</h4>
-              <ul>
-                <li><b>Ch16 對等子句</b>：<code>and / but / or / so</code> 連接兩套獨立主詞動詞，務必維持前後「平行對稱」。</li>
-                <li><b>Ch17 名詞子句</b>：整句話當名詞（主詞／受詞），由 <code>that / whether / what / 疑問詞</code> 引導，語序維持直述句。</li>
-                <li><b>Ch18 副詞子句</b>：表時間、條件、讓步、因果（<code>when / unless / although / because</code>），時間條件子句用現在式代未來。</li>
-                <li><b>Ch19 關係子句</b>：限定（無逗號）vs 非限定（有逗號禁用 <code>that</code>）；所有格 <code>whose</code>、關係副詞 <code>where / when</code>。</li>
-                <li><b>Ch20 主詞動詞一致</b>：刪掉介系詞片語雜訊，鎖定真正主詞（<code>Each of the + 複數N + 單數V</code>）。</li>
-              </ul>
-            </div>
-            <div class="ch-card">
-              <h4>Part 3 減化子句與倒裝（Ch 21–25）</h4>
-              <ul>
-                <li><b>Ch21 倒裝句</b>：否定副詞放句首（<code>Never / Rarely / Not only</code>）或省略 <code>If</code> 的假設句（<code>Had we known... / Should you need...</code>）。</li>
-                <li><b>Ch22–23 關係子句減化</b>：省略「關代＋be 動詞」，留下 <b>V-ing / p.p. / 同位語名詞片語</b>（Part 5 最愛考！）。</li>
-                <li><b>Ch24 名詞子句減化</b>：簡化為 <code>to V</code> 或 <code>V-ing</code>（如 <code>how to operate</code>）。</li>
-                <li><b>Ch25 副詞子句減化</b>：前後主詞相同時省略主詞與 be 動詞（如 <code>When reviewing the report...</code> / <code>Completed on time, the project...</code>）。</li>
-              </ul>
-            </div>
+          <div class="meta"><span class="wk">旋元佑文法 25 章 × 文法解題 × 尚老師 × 羅拉／Coach × Azar</span><span class="badge ok">零重複・全站融會貫通</span></div>
+          <h3 style="margin:6px 0 8px">📘 15 大核心文法主題精讀手冊（點開任一章直讀白話教學、名師觀點、發音例句與陷阱）</h3>
+          <p style="color:var(--text-dim);margin:0 0 10px">將《旋元佑文法》全部 25 章與《旋元佑文法解題》、尚老師 F/G 講義、羅拉／TOEIC Coach YT 秒殺口訣及 Azar 課堂必錯題<b>徹底融會貫通</b>——同一個文法只看這裡一次，就能同時懂「底層結構邏輯＋各名師考場口訣＋高頻字彙」！</p>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px">
+            <button class="btn sm" id="syn-expand-all">📂 全部展開</button>
+            <button class="btn sm" id="syn-collapse-all">📁 全部收合</button>
           </div>
-
-          <div class="note ok" style="margin-top:14px">
-            <b>🎯 多益考生讀這本的黃金順序：</b>先看 <b>Ch01（基本句型）→ Ch08–10（分詞／時態／語態）→ Ch17–20（三大子句＋主詞一致）→ Ch23 &amp; Ch25（減化子句）</b>，就能涵蓋多益 90% 以上文法考題！
-          </div>
-          <div style="margin-top:12px;display:flex;gap:8px;flex-wrap:wrap">
-            <a class="btn pri sm" href="grammar.html">📘 前往 U1 互動文法講義</a>
-            <a class="btn sm" href="review.html">🎧 前往 U7 刷旋元佑＆Azar 文法題</a>
-          </div>
-        </div>
-
-        <!-- Book 2: 旋元佑文法解題 -->
-        <div class="panel-box book-panel hidden" id="book-xuan-solve">
-          <div class="meta"><span class="wk">740372869-旋元佑文法解題.pdf · 643 頁</span><span class="badge warn">進階文法實戰解析</span></div>
-          <h3 style="margin:6px 0 8px">🧠 《旋元佑文法解題》考場 5 步快速破題法</h3>
-          <p style="color:var(--text-dim);margin:0 0 12px">這本與《旋元佑文法》章節完全一一對應（Ch01–25），專門教你「<b>看到四選一考題時，如何在 15 秒內拆解句構、排除誘答陷阱</b>」！</p>
-
-          <div class="chapter-grid">
-            <div class="ch-card">
-              <h4>① 先數「動詞引擎」與「連接詞」</h4>
-              <ul>
-                <li>公式：<b>動詞數量 ＝ 連接詞（含關代）數量 ＋ 1</b>。</li>
-                <li>全句已有主要動詞、又沒連接詞 → 空格絕不能再選動詞，立刻鎖定<b>分詞（V-ing / p.p.）或介系詞</b>！</li>
-              </ul>
-            </div>
-            <div class="ch-card">
-              <h4>② 劃掉介系詞片語，找出真主詞</h4>
-              <ul>
-                <li>看到 <code>of / in / on / with / for / between</code> 開頭的片語先括號起來。</li>
-                <li>例：<code>The list (of updated safety rules) ___ posted.</code> → 主詞是單數 <code>list</code>，選 <b>was</b>！</li>
-              </ul>
-            </div>
-            <div class="ch-card">
-              <h4>③ 看「空格後方」判斷詞性與主被動</h4>
-              <ul>
-                <li>空格後直接有名詞受詞 → 優先選<b>主動（V / V-ing）</b>。</li>
-                <li>空格後是介系詞（<code>by / to / in / for</code>）或句點 → 優先選<b>被動（p.p.）</b>。</li>
-              </ul>
-            </div>
-            <div class="ch-card">
-              <h4>④ 遇到減化子句，一秒「還原」檢驗</h4>
-              <ul>
-                <li>分詞構句放句首（<code>___ by the delay, ...</code>）→ 把逗號後的<b>主詞抓回前面</b>檢查主動或被動！</li>
-                <li>同位語兩逗號夾心（<code>Mr. Chen, ___, will lead...</code>）→ 省略了 <code>who is</code>，直接選名詞片語！</li>
-              </ul>
-            </div>
-            <div class="ch-card">
-              <h4>⑤ 介系詞 vs 連接詞 vs 副詞秒分</h4>
-              <ul>
-                <li>後接名詞片語 → 介系詞（<code>Despite / Due to / During</code>）。</li>
-                <li>後接完整句子 → 連接詞（<code>Although / Because / While</code>）。</li>
-                <li>前分號／句號、後逗號 → 連接副詞（<code>; however, / ; otherwise,</code>）。</li>
-              </ul>
-            </div>
-            <div class="ch-card">
-              <h4>⑥ 附錄心法：廣讀學英文</h4>
-              <ul>
-                <li>文法解題熟練後，每天閱讀 1–2 篇商務短文或新聞，讓「句型結構感」內化成直覺，Part 7 閱讀速度自然翻倍！</li>
-              </ul>
-            </div>
-          </div>
-          <div style="margin-top:12px;display:flex;gap:8px;flex-wrap:wrap">
-            <a class="btn pri sm" href="hacks.html">🔥 搭配 U6 名師破題秘笈</a>
-            <a class="btn sm" href="review.html">🎧 進入 U7 第 3 / 17 / 18 回實戰</a>
-          </div>
+          <div class="syn-acc" id="syn-accordion"></div>
         </div>
 
         <!-- Book 3: 旋元佑英文字匯 -->
@@ -343,6 +268,63 @@
       bookBtns.forEach(b => b.addEventListener("click", () => openBook(b.dataset.book)));
       document.querySelectorAll("[data-jump-book]").forEach(a => {
         a.addEventListener("click", () => openBook(a.dataset.jumpBook));
+      });
+
+      // 1b) Render 15-Topic Master Synthesis Accordion
+      const synAcc = document.getElementById("syn-accordion");
+      const TOPICS = window.MASTER_SYNTHESIS_TOPICS || [];
+      synAcc.innerHTML = TOPICS.map((t, idx) => `
+        <div class="syn-item ${idx === 0 ? "open" : ""}" id="syn-${t.id}">
+          <button class="syn-head" type="button">
+            <span><span class="badge accent" style="margin-right:8px;font-size:.75rem">${t.badge}</span>${t.title}</span>
+            <span class="syn-arrow">▼</span>
+          </button>
+          <div class="syn-body">
+            <p style="margin:12px 0 8px;color:var(--text);line-height:1.75"><b>💡 白話核心觀念：</b>${t.core}</p>
+            <div style="font-weight:800;font-size:.88rem;color:var(--accent);margin-top:10px">📐 必背句型公式</div>
+            <ul class="formula-list">${t.formulas.map(f => `<li>${f}</li>`).join("")}</ul>
+
+            <div style="font-weight:800;font-size:.88rem;color:var(--accent);margin-top:10px">🎙️ 各大名師／工具書觀點融會貫通</div>
+            <div class="voice-grid">
+              ${t.voices.map(v => `<div class="voice-card"><div class="vw">${v.who}</div><div>${v.text}</div></div>`).join("")}
+            </div>
+
+            <div class="note" style="margin:10px 0;border-left-color:var(--ok)">
+              <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:4px">
+                <strong style="color:var(--ok)">💬 多益原創實戰例句</strong>
+                <button class="btn sm pri" data-ex-en="${t.exampleEn.replace(/"/g, "&quot;")}" data-ex-zh="${t.exampleZh.replace(/"/g, "&quot;")}">🔊 朗讀例句＋中英字幕</button>
+              </div>
+              <div style="color:var(--text);font-weight:600;line-height:1.65">${t.exampleEn}</div>
+              <div style="color:var(--text-dim);font-size:.88rem;margin-top:3px">${t.exampleZh}</div>
+            </div>
+
+            <div class="note warn" style="margin:10px 0;font-size:.88rem;line-height:1.7">
+              <b>⚖️ 考場變形＆易混淆陷阱：</b>${t.traps}
+            </div>
+
+            <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:10px">
+              <div>
+                ${t.vocab.map(([w, zh]) => `<button class="word-chip" data-w="${w}" data-zh="${zh}">🔊 <b>${w}</b> <span style="color:var(--text-dim)">${zh}</span></button>`).join("")}
+              </div>
+              <a class="btn pri sm" href="${t.drillLink}">${t.drillLabel}</a>
+            </div>
+          </div>
+        </div>
+      `).join("");
+
+      synAcc.addEventListener("click", e => {
+        const head = e.target.closest(".syn-head");
+        if (head) { head.closest(".syn-item").classList.toggle("open"); return; }
+        const exBtn = e.target.closest("[data-ex-en]");
+        if (exBtn) { window.speakWithSubtitle(exBtn.dataset.exEn, exBtn.dataset.exZh, 0.9); return; }
+        const wBtn = e.target.closest(".word-chip");
+        if (wBtn) { window.speakWithSubtitle(wBtn.dataset.w, wBtn.dataset.zh, 0.9); }
+      });
+      document.getElementById("syn-expand-all").addEventListener("click", () => {
+        synAcc.querySelectorAll(".syn-item").forEach(el => el.classList.add("open"));
+      });
+      document.getElementById("syn-collapse-all").addEventListener("click", () => {
+        synAcc.querySelectorAll(".syn-item").forEach(el => el.classList.remove("open"));
       });
 
       // 2) Sprint Vocab Chips for Book 4
