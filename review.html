@@ -25,6 +25,7 @@
   <script src="data/azar_1205_extra_2.js"></script>
   <script src="data/yt46_extra_20.js"></script>
   <script src="data/toeic_fg_extra_20.js"></script>
+  <script src="data/shaun_listening_test1_30.js"></script>
   <style>
     .audio-bar {
       display: flex;
@@ -119,8 +120,9 @@
       <p class="sub" id="set-sub"></p>
 
       <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:12px 0;padding:12px 14px;background:var(--bg-elev);border:1px solid var(--accent);border-radius:12px">
-        <strong style="font-size:.9rem;color:var(--accent)">📖 純閱讀專攻模式（不含聽力）：</strong>
+        <strong style="font-size:.9rem;color:var(--accent)">🎯 一鍵專攻模式（聽讀分離）：</strong>
         <button class="btn pri sm" id="btn-all-reading">📖 全庫純閱讀總題庫（文法＋文章）</button>
+        <button class="btn pri sm" id="btn-all-listening">🎧 全庫純聽力總題庫（不含閱讀）</button>
         <button class="btn sm" id="btn-all-grammar">✏️ 只刷全庫 Part 5/6 文法</button>
         <button class="btn sm" id="btn-all-passage">📄 只刷全庫 Part 7 文章閱讀</button>
       </div>
@@ -151,6 +153,9 @@
       const ALL_READING_QS = RAW_SETS.flatMap(st =>
         (st.questions || []).filter(q => q.type === "grammar" || q.type === "reading")
       );
+      const ALL_LISTENING_QS = RAW_SETS.flatMap(st =>
+        (st.questions || []).filter(q => q.type === "listening")
+      );
       const ALL_READING_SET = {
         id: "all-reading-bank",
         title: `📖 全庫純閱讀總題庫（不含聽力：文法＋文章閱讀）· ${ALL_READING_QS.length} 題`,
@@ -159,17 +164,26 @@
         driveLink: "",
         questions: ALL_READING_QS
       };
-      const SETS = [ALL_READING_SET].concat(RAW_SETS);
+      const ALL_LISTENING_SET = {
+        id: "all-listening-bank",
+        title: `🎧 全庫純聽力總題庫（不含閱讀：Part 1–4 語音實戰）· ${ALL_LISTENING_QS.length} 題`,
+        date: "2026-12-11",
+        sourceNote: `自動彙整資料庫內全部 ${RAW_SETS.length} 回的純聽力題目（共 ${ALL_LISTENING_QS.length} 題，涵蓋尚老師模擬聽力 Part 1–4、11/20–12/05 課堂三題組與多益 F 聽力，完全排除閱讀題！），每題支援 0.8x / 1.0x / 1.2x 播放與 6 大深度解析！`,
+        driveLink: "",
+        questions: ALL_LISTENING_QS
+      };
+      const SETS = [ALL_READING_SET, ALL_LISTENING_SET].concat(RAW_SETS);
       const S = window.TOEICStore;
       const params = new URLSearchParams(location.search);
-      let curSetIdx = params.get("mode") === "reading_all" ? 0 : 1;
+      const modeParam = params.get("mode");
+      let curSetIdx = modeParam === "reading_all" ? 0 : (modeParam === "listening_all" ? 1 : 2);
       let typeFilter = "all";
       let answers = S.get("custom_review_ans", {});
       let revealedSets = S.get("custom_review_revealed", {});
       let activeAudio = null;
 
-      function switchToPureReading(filterType) {
-        curSetIdx = 0;
+      function switchToPureMode(idx, filterType) {
+        curSetIdx = idx;
         typeFilter = filterType || "all";
         stopAllAudio();
         document.querySelectorAll("[data-type-filter]").forEach(x => {
@@ -178,9 +192,10 @@
         renderSetNav();
         renderStage();
       }
-      document.getElementById("btn-all-reading").addEventListener("click", () => switchToPureReading("all"));
-      document.getElementById("btn-all-grammar").addEventListener("click", () => switchToPureReading("grammar"));
-      document.getElementById("btn-all-passage").addEventListener("click", () => switchToPureReading("reading"));
+      document.getElementById("btn-all-reading").addEventListener("click", () => switchToPureMode(0, "all"));
+      document.getElementById("btn-all-listening").addEventListener("click", () => switchToPureMode(1, "all"));
+      document.getElementById("btn-all-grammar").addEventListener("click", () => switchToPureMode(0, "grammar"));
+      document.getElementById("btn-all-passage").addEventListener("click", () => switchToPureMode(0, "reading"));
 
       function getSet() { return SETS[curSetIdx] || SETS[0]; }
 
