@@ -27,6 +27,8 @@
   <script src="data/toeic_fg_extra_20.js"></script>
   <script src="data/shaun_listening_test1_30.js"></script>
   <script src="data/shaun_listening_test2_30.js"></script>
+  <script src="data/part7_single_double_1218.js"></script>
+  <script src="data/part7_triple_passages_1218.js"></script>
   <style>
     .audio-bar {
       display: flex;
@@ -160,7 +162,7 @@
       const ALL_READING_SET = {
         id: "all-reading-bank",
         title: `📖 全庫純閱讀總題庫（不含聽力：文法＋文章閱讀）· ${ALL_READING_QS.length} 題`,
-        date: "2026-12-11",
+        date: "2026-12-18",
         sourceNote: `自動彙整資料庫內全部 ${RAW_SETS.length} 回的純閱讀題目（共 ${ALL_READING_QS.filter(q=>q.type==="grammar").length} 題 Part 5/6 文法 ＋ ${ALL_READING_QS.filter(q=>q.type==="reading").length} 題 Part 7 文章閱讀，完全排除聽力題！），每題皆附 6 大深度解析與作答自動存檔！`,
         driveLink: "",
         questions: ALL_READING_QS
@@ -168,7 +170,7 @@
       const ALL_LISTENING_SET = {
         id: "all-listening-bank",
         title: `🎧 全庫純聽力總題庫（不含閱讀：Part 1–4 語音實戰）· ${ALL_LISTENING_QS.length} 題`,
-        date: "2026-12-11",
+        date: "2026-12-18",
         sourceNote: `自動彙整資料庫內全部 ${RAW_SETS.length} 回的純聽力題目（共 ${ALL_LISTENING_QS.length} 題，涵蓋尚老師模擬聽力 Part 1–4、11/20–12/05 課堂三題組與多益 F 聽力，完全排除閱讀題！），每題支援 0.8x / 1.0x / 1.2x 播放與 6 大深度解析！`,
         driveLink: "",
         questions: ALL_LISTENING_QS
